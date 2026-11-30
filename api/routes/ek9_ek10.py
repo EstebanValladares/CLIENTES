@@ -8,13 +8,37 @@ import io
 import json
 import os
 import re
+import subprocess
+import sys
 import threading
 import unicodedata
 from datetime import date, datetime
 from typing import Any, Dict, List, Optional
 
-import openpyxl
-from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+try:
+    import openpyxl
+    from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+except ImportError:
+    openpyxl = None
+    Alignment = Border = Font = PatternFill = Side = None
+
+
+def _asegurar_openpyxl():
+    global openpyxl, Alignment, Border, Font, PatternFill, Side
+    if openpyxl is not None:
+        return openpyxl
+    try:
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "openpyxl"])
+        import openpyxl as _oxl
+        from openpyxl.styles import Alignment as _Al, Border as _Bo, Font as _Fo, PatternFill as _Pf, Side as _Si
+        openpyxl = _oxl
+        Alignment, Border, Font, PatternFill, Side = _Al, _Bo, _Fo, _Pf, _Si
+        return openpyxl
+    except Exception as exc:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Falta la librería 'openpyxl'. Instálala con: pip install openpyxl ({exc})",
+        )
 from fastapi import APIRouter, File, HTTPException, Query, UploadFile
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
@@ -340,6 +364,7 @@ def _procesar_bytes_xlsx(
     drive_url: str = "",
 ) -> Dict[str, Any]:
     """Parsea los bytes de un XLSX y guarda la sesión interactiva EK9 - EK10."""
+    _asegurar_openpyxl()
     try:
         wb = openpyxl.load_workbook(io.BytesIO(contenido), data_only=True)
     except Exception as exc:
@@ -882,6 +907,7 @@ def exportar_xlsx_ek9_ek10():
         detalle = data.get("detalle", [])
         nombre_orig = data.get("archivo_nombre") or "EK9_EK10.xlsx"
 
+    _asegurar_openpyxl()
     cc_principal = str(ordenes[0].get("CC") or "EY0").strip().upper() if ordenes else "EY0"
 
     wb = openpyxl.Workbook()
