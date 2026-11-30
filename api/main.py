@@ -13,7 +13,12 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse, JSONResponse, HTMLResponse
 
-from api.routes import usuarios, bots, operaciones, obras, proveedores_contratistas, chat, mapeo, escalatorias, khiara, oc_contratos, ek9_ek10
+from api.routes import usuarios, bots, operaciones, obras, proveedores_contratistas, chat, mapeo, escalatorias, oc_contratos, ek9_ek10, orden_compra
+try:
+    from api.routes import khiara
+except ImportError as exc:
+    khiara = None
+    print(f"[AVISO] Modulo KHIARA omitido al iniciar: {exc}")
 from core.user_service import UserService
 from core.daemon_oc_service import iniciar_demonio_oc, forzar_sincronizacion_ahora
 from core.auto_publisher import iniciar_auto_publisher
@@ -44,9 +49,11 @@ app.include_router(proveedores_contratistas.router)
 app.include_router(chat.router)
 app.include_router(mapeo.router)
 app.include_router(escalatorias.router)
-app.include_router(khiara.router)
+if khiara is not None:
+    app.include_router(khiara.router)
 app.include_router(oc_contratos.router)
 app.include_router(ek9_ek10.router)
+app.include_router(orden_compra.router)
 app.include_router(shared_router)
 
 @app.get("/api/metricas")

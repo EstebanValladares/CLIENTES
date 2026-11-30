@@ -623,6 +623,11 @@ createApp({
     const ek9Ek10Modulo = window.createEk9Ek10Module ? window.createEk9Ek10Module(Vue) : {};
 
     // ==========================================
+    // MÓDULO: ORDEN DE COMPRA (vue/static/js/modules/orden_compra.js)
+    // ==========================================
+    const ordenCompraModulo = window.createOrdenCompraModule ? window.createOrdenCompraModule(Vue) : {};
+
+    // ==========================================
     // SISTEMA DE NAVEGACIÓN EN CÁPSULA EXPANDIBLE (BUBBLE DOCK NAV)
     // ==========================================
     const catalogoVistas = computed(() => [
@@ -659,6 +664,12 @@ createApp({
         badge: ek9Ek10Modulo?.ek9Ek10Cargado?.value
           ? (ek9Ek10Modulo?.ek9Ek10Ordenes?.value?.length || 0)
           : 'XLSX'
+      },
+      {
+        id: 'ORDEN_COMPRA',
+        nombre: 'Orden de Compra',
+        icono: 'fa-solid fa-cart-shopping',
+        badge: ordenCompraModulo?.ocBotEstado?.value || 'EK10'
       }
     ]);
 
@@ -698,6 +709,9 @@ createApp({
       setTimeout(cargarResumenEscalatorias, 950);
       if (typeof ek9Ek10Modulo.cargarEstadoEk9Ek10 === 'function') {
         setTimeout(ek9Ek10Modulo.cargarEstadoEk9Ek10, 1050);
+      }
+      if (typeof ordenCompraModulo.cargarEstadoOrdenCompra === 'function') {
+        setTimeout(ordenCompraModulo.cargarEstadoOrdenCompra, 1150);
       }
 
       // 2. Polling inteligente de Torre de Control: solo si la ventana está visible
@@ -1841,7 +1855,9 @@ createApp({
       limpiarConsultaOc,
       seleccionarCoincidencia,
       // EK9 - EK10 (Vista Unificada)
-      ...ek9Ek10Modulo
+      ...ek9Ek10Modulo,
+      // Orden de Compra (EK10 / Aryve Bot)
+      ...ordenCompraModulo
     };
   }
 }).mount('#app');

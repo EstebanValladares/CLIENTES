@@ -1,0 +1,212 @@
+<!-- ======================================================== -->
+<!-- VISTA MODULAR: ORDEN DE COMPRA (FORMULARIO DE CAPTURA)   -->
+<!-- Archivo: vue/views/orden_compra.html                     -->
+<!-- ======================================================== -->
+<div v-show="vistaActiva === 'ORDEN_COMPRA'" class="flex flex-col flex-1 space-y-4">
+
+  <!-- MENSAJE COMPACTO DE ESTADO / ERROR -->
+  <div v-if="ocBotError || (ocBotMensaje && ocBotEstado !== 'LISTO')" class="flex flex-wrap items-center gap-2">
+    <span v-if="ocBotError"
+          class="px-3 py-1.5 rounded-xl text-xs font-bold bg-rose-500/15 text-rose-500 border border-rose-500/30">
+      <i class="fa-solid fa-triangle-exclamation mr-1.5"></i>{{ ocBotError }}
+    </span>
+    <span v-else
+          class="px-3 py-1.5 rounded-xl text-xs font-bold border"
+          :class="ocBotEstado === 'COMPLETADO'
+            ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border-emerald-500/30'
+            : 'bg-amber-500/15 text-amber-600 dark:text-amber-400 border-amber-500/30'">
+      <i class="fa-solid mr-1.5" :class="ocBotEjecutando ? 'fa-circle-notch fa-spin' : 'fa-check'"></i>{{ ocBotMensaje }}
+    </span>
+  </div>
+
+  <!-- FORMULARIO ORDENADO DE DATOS PARA LA ORDEN DE COMPRA -->
+  <div class="rounded-3xl border p-6 shadow-sm space-y-5"
+       :class="temaActual === 'claro' ? 'bg-white border-slate-200' : 'bg-slate-900/80 border-slate-800'">
+
+    <div class="flex items-center justify-between gap-3 flex-wrap pb-3 border-b"
+         :class="temaActual === 'claro' ? 'border-slate-200' : 'border-slate-800'">
+      <div>
+        <h3 class="text-sm font-extrabold uppercase tracking-wide flex items-center gap-2">
+          <i class="fa-solid fa-file-invoice text-amber-500"></i>
+          <span>Datos Generales de la Orden de Compra</span>
+        </h3>
+        <p class="text-xs opacity-65 mt-0.5">
+          Completa los datos base antes de abrir la ventana en EK10.
+        </p>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <label class="flex items-center gap-2 px-3 py-1.5 rounded-xl border text-xs font-bold cursor-pointer select-none"
+               :class="temaActual === 'claro' ? 'bg-amber-50/70 border-amber-200 text-amber-800' : 'bg-amber-500/10 border-amber-500/30 text-amber-300'">
+          <input type="checkbox" v-model="ocForm.comercializadora" class="accent-amber-600 w-4 h-4 rounded cursor-pointer">
+          <span>Comercializadora</span>
+        </label>
+
+        <label class="flex items-center gap-2 px-3 py-1.5 rounded-xl border text-xs font-bold cursor-pointer select-none"
+               :class="temaActual === 'claro' ? 'bg-emerald-50/70 border-emerald-200 text-emerald-800' : 'bg-emerald-500/10 border-emerald-500/30 text-emerald-300'"
+               title="Después de marcar los insumos, pulsa el botón de la nube para guardar la OC">
+          <input type="checkbox" v-model="ocForm.guardar_nube" class="accent-emerald-600 w-4 h-4 rounded cursor-pointer">
+          <span><i class="fa-solid fa-cloud-arrow-up mr-1"></i>Guardar OC (Nube)</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+      <!-- 1. CENTRO DE COSTO -->
+      <div>
+        <label class="block text-[11px] font-extrabold uppercase tracking-wide opacity-75 mb-1.5">
+          Centro de Costo
+        </label>
+        <input v-model="ocForm.centro_costo"
+               type="text"
+               class="w-full px-3.5 py-2.5 rounded-xl border text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-amber-500"
+               :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+      </div>
+
+      <!-- 2. COMPAÑÍA -->
+      <div>
+        <label class="block text-[11px] font-extrabold uppercase tracking-wide opacity-75 mb-1.5">
+          Compañía
+        </label>
+        <select v-model="ocForm.compania"
+                class="w-full px-3.5 py-2.5 rounded-xl border text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-amber-500 cursor-pointer"
+                :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+          <option value="">Seleccione una opción</option>
+          <option value="01 CONSTRUCCIONES ARYVE S.A. DE C.V.">01 - CONSTRUCCIONES ARYVE S.A. DE C.V.</option>
+          <option value="20 CONSOLIDADORA">20 - CONSOLIDADORA</option>
+        </select>
+      </div>
+
+      <!-- 3. CONTRATACIÓN -->
+      <div>
+        <label class="block text-[11px] font-extrabold uppercase tracking-wide opacity-75 mb-1.5">
+          Contratación
+        </label>
+        <input v-model="ocForm.contratacion"
+               type="text"
+               class="w-full px-3.5 py-2.5 rounded-xl border text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-amber-500"
+               :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+      </div>
+
+      <!-- 4. PROVEEDOR -->
+      <div>
+        <label class="block text-[11px] font-extrabold uppercase tracking-wide opacity-75 mb-1.5">
+          Proveedor
+        </label>
+        <input v-model="ocForm.proveedor"
+               type="text"
+               class="w-full px-3.5 py-2.5 rounded-xl border text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-amber-500"
+               :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+      </div>
+
+      <!-- 5. TIPO DE DOCUMENTO -->
+      <div>
+        <label class="block text-[11px] font-extrabold uppercase tracking-wide opacity-75 mb-1.5">
+          Tipo de Documento
+        </label>
+        <input v-model="ocForm.tipo_documento"
+               type="text"
+               class="w-full px-3.5 py-2.5 rounded-xl border text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-amber-500"
+               :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+      </div>
+
+      <!-- 6. SOLICITANTE -->
+      <div>
+        <label class="block text-[11px] font-extrabold uppercase tracking-wide opacity-75 mb-1.5">
+          Solicitante
+        </label>
+        <input v-model="ocForm.solicitante"
+               type="text"
+               class="w-full px-3.5 py-2.5 rounded-xl border text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-amber-500"
+               :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+      </div>
+    </div>
+
+    <!-- SECCIÓN DE REQUISICIÓN E INSUMOS A MARCAR -->
+    <div class="pt-4 border-t space-y-3"
+         :class="temaActual === 'claro' ? 'border-slate-200' : 'border-slate-800'">
+      <div class="flex items-center justify-between gap-2 flex-wrap">
+        <h4 class="text-xs font-extrabold uppercase tracking-wide opacity-80 flex items-center gap-2">
+          <i class="fa-solid fa-list-check text-amber-500"></i>
+          <span>Requisición e Insumos a Marcar</span>
+        </h4>
+        <button @click="agregarInsumoOcForm"
+                type="button"
+                class="px-3 py-1.5 rounded-xl border text-[11px] font-bold transition cursor-pointer flex items-center gap-1.5"
+                :class="temaActual === 'claro' ? 'bg-amber-50 border-amber-200 text-amber-800 hover:bg-amber-100' : 'bg-amber-500/15 border-amber-500/30 text-amber-300 hover:bg-amber-500/25'">
+          <i class="fa-solid fa-plus"></i>
+          <span>Agregar Insumo</span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start text-xs">
+        <!-- FOLIO DE REQUISICIÓN -->
+        <div class="lg:col-span-4">
+          <label class="block text-[11px] font-extrabold uppercase tracking-wide opacity-75 mb-1.5">
+            Folio de Requisición
+          </label>
+          <input v-model="ocForm.folio_requisicion"
+                 type="text"
+                 class="w-full px-3.5 py-2.5 rounded-xl border text-xs font-mono font-semibold focus:outline-none focus:ring-2 focus:ring-amber-500"
+                 :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+        </div>
+
+        <!-- LISTA DE INSUMOS (CLAVE + CANTIDAD) -->
+        <div class="lg:col-span-8 space-y-2">
+          <div class="grid grid-cols-12 gap-2 text-[11px] font-extrabold uppercase tracking-wide opacity-75">
+            <div class="col-span-7">Insumo (Clave / Número)</div>
+            <div class="col-span-4">Cantidad</div>
+            <div class="col-span-1"></div>
+          </div>
+
+          <div v-for="(item, idx) in ocForm.insumos" :key="idx" class="grid grid-cols-12 gap-2 items-center">
+            <div class="col-span-7">
+              <input v-model="item.insumo"
+                     type="text"
+                     class="w-full px-3 py-2 rounded-xl border text-xs font-mono font-semibold focus:outline-none focus:ring-2 focus:ring-amber-500"
+                     :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+            </div>
+            <div class="col-span-4">
+              <input v-model="item.cantidad"
+                     type="text"
+                     class="w-full px-3 py-2 rounded-xl border text-xs font-mono font-semibold focus:outline-none focus:ring-2 focus:ring-amber-500"
+                     :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+            </div>
+            <div class="col-span-1 flex justify-center">
+              <button @click="quitarInsumoOcForm(idx)"
+                      type="button"
+                      class="w-8 h-8 rounded-xl border flex items-center justify-center transition cursor-pointer"
+                      :class="temaActual === 'claro' ? 'bg-slate-100 border-slate-300 text-slate-600 hover:bg-rose-50 hover:text-rose-600' : 'bg-slate-800 border-slate-700 text-slate-400 hover:bg-rose-500/20 hover:text-rose-400'"
+                      title="Quitar fila">
+                <i class="fa-solid fa-xmark text-xs"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACCIONES DEL FORMULARIO -->
+    <div class="flex items-center justify-end gap-3 pt-2 border-t flex-wrap"
+         :class="temaActual === 'claro' ? 'border-slate-200' : 'border-slate-800'">
+      <button @click="limpiarOcForm"
+              type="button"
+              class="px-4 py-2.5 rounded-xl border text-xs font-bold transition cursor-pointer flex items-center gap-2"
+              :class="temaActual === 'claro' ? 'bg-slate-100 border-slate-300 text-slate-700 hover:bg-slate-200' : 'bg-slate-800 border-slate-700 text-slate-300 hover:bg-slate-700'">
+        <i class="fa-solid fa-broom"></i>
+        <span>Limpiar Campos</span>
+      </button>
+
+      <button @click="abrirAgregarOcDesdeRequisicion"
+              :disabled="ocBotEjecutando"
+              type="button"
+              class="bg-amber-600 hover:bg-amber-500 disabled:opacity-50 px-5 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 shadow-md shadow-amber-600/20 transition cursor-pointer"
+              style="color: #ffffff !important;">
+        <i class="fa-solid" :class="ocBotEjecutando ? 'fa-circle-notch fa-spin' : 'fa-layer-group'"></i>
+        <span>{{ ocBotEjecutando ? 'Abriendo navegador...' : 'Abrir OC desde Requisición' }}</span>
+      </button>
+    </div>
+
+  </div>
+
+</div>

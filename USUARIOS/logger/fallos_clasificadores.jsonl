@@ -606,3 +606,8 @@
 {"fecha": "2026-11-27 08:38:42", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "EtapasVentas.ID", "detalle_error": "Hijo no encontrado en la tabla"}
 {"fecha": "2026-11-27 08:38:46", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Financiamiento.ID", "detalle_error": "Hijo no encontrado en la tabla"}
 {"fecha": "2026-11-27 08:38:48", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Prototipo.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-27 17:16:06", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-27 17:16:09", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-27 17:16:12", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-27 17:16:14", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-27 17:16:59", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}

@@ -1082,6 +1082,11 @@
       color: #db2777 !important;
       border: 1px solid transparent !important;
     }
+    .theme-light .dock-tab-orden_compra {
+      background-color: #fff7ed !important;
+      color: #ea580c !important;
+      border: 1px solid transparent !important;
+    }
 
     /* MODO CLARO - HOVER O ACTIVO (PASTEL VIBRANTE) */
     .theme-light .dock-tab-usuarios:hover,
@@ -1119,6 +1124,13 @@
       border-color: #fbcfe8 !important;
       box-shadow: 0 2px 10px rgba(219, 39, 119, 0.12) !important;
     }
+    .theme-light .dock-tab-orden_compra:hover,
+    .theme-light .dock-tab-orden_compra.is-active {
+      background-color: #ffedd5 !important;
+      color: #c2410c !important;
+      border-color: #fed7aa !important;
+      box-shadow: 0 2px 10px rgba(234, 88, 12, 0.12) !important;
+    }
 
     /* MODO OSCURO - INACTIVO */
     .dock-tab-usuarios {
@@ -1144,6 +1156,11 @@
     .dock-tab-ek9_ek10 {
       background-color: rgba(30, 41, 59, 0.85) !important;
       color: #f472b6 !important;
+      border: 1px solid rgba(51, 65, 85, 0.7) !important;
+    }
+    .dock-tab-orden_compra {
+      background-color: rgba(30, 41, 59, 0.85) !important;
+      color: #fb923c !important;
       border: 1px solid rgba(51, 65, 85, 0.7) !important;
     }
 
@@ -1182,6 +1199,13 @@
       color: #f9a8d4 !important;
       border-color: rgba(244, 114, 182, 0.5) !important;
       box-shadow: 0 0 16px rgba(236, 72, 153, 0.25) !important;
+    }
+    .dock-tab-orden_compra:hover,
+    .dock-tab-orden_compra.is-active {
+      background-color: rgba(154, 52, 18, 0.5) !important;
+      color: #fdba74 !important;
+      border-color: rgba(251, 146, 60, 0.5) !important;
+      box-shadow: 0 0 16px rgba(249, 115, 22, 0.25) !important;
     }
 
     /* ======================================================== */
@@ -1469,6 +1493,25 @@
         </button>
       </div>
 
+      <!-- BOTONES DE ACCIÓN PARA LA VISTA ORDEN DE COMPRA -->
+      <div v-else-if="vistaActiva === 'ORDEN_COMPRA'" class="flex items-center gap-2.5 w-full lg:w-auto flex-wrap">
+        <button @click="abrirAgregarOcDesdeRequisicion"
+                :disabled="ocBotEjecutando"
+                type="button"
+                class="bg-amber-600 hover:bg-amber-500 text-white px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 shadow-lg shadow-amber-600/25 transition cursor-pointer disabled:opacity-50"
+                style="color: #ffffff !important;">
+          <i class="fa-solid" :class="ocBotEjecutando ? 'fa-circle-notch fa-spin' : 'fa-layer-group'"></i>
+          <span>{{ ocBotEjecutando ? 'Abriendo navegador...' : 'Agregar OC desde Requisición' }}</span>
+        </button>
+
+        <button @click="cargarEstadoOrdenCompra"
+                type="button"
+                class="p-2.5 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-xl text-slate-300 hover:text-white transition cursor-pointer"
+                title="Actualizar estado">
+          <i class="fa-solid fa-rotate"></i>
+        </button>
+      </div>
+
     </header>
 
     <!-- BARRA NAVEGADORA DE VISTAS (DOCK EXPANDIBLE ESTILO VISION / BUBBLE) -->
@@ -1691,6 +1734,9 @@
 
 
     <!-- INCLUDE: views/ek9_ek10.html -->
+
+
+    <!-- INCLUDE: views/orden_compra.html -->
 
 
     <!-- ======================================================== -->
@@ -2298,6 +2344,7 @@
 <script src="/static/js/modules/consultas_flotantes.js?v=20261120_1436"></script>
 <script src="/static/js/modules/oc_contratos.js?v=20261123_1430"></script>
 <script src="/static/js/modules/ek9_ek10.js?v=20261127_1315"></script>
+<script src="/static/js/modules/orden_compra.js?v=20261130_0900"></script>
 <script src="/static/js/modules/proveedores_contratistas.js?v=20261120_1436"></script>
 <!-- KHIARA: COMPAÑERA FELINA INTERACTIVA (RIVE ANIMATION) -->
 <script src="https://unpkg.com/@rive-app/canvas@2.9.1"></script>

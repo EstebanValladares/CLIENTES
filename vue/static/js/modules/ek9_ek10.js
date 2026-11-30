@@ -45,6 +45,20 @@
     const editandoOcManual = ref({});
     const validacionOcPorOrden = ref({});
 
+    // Sincronización con Google Drive / Google Sheets
+    const driveEstadoEk9Ek10 = ref({
+      client_configurado: false,
+      autenticado: false,
+      drive_file_id: '',
+      drive_url: '',
+      drive_auto_sync: true,
+      drive_ultimo_sync: '',
+      drive_ultimo_error: ''
+    });
+    const driveUrlInputEk9Ek10 = ref('');
+    const driveMostrarPanelEk9Ek10 = ref(false);
+    const driveCargandoEk9Ek10 = ref(false);
+
     const mostrarToastEk9Ek10 = (msg) => {
       mensajeEk9Ek10.value = msg;
       setTimeout(() => {
@@ -69,10 +83,127 @@
       ek9Ek10Hojas.value = data.hojas || [];
       ek9Ek10Ordenes.value = data.ordenes || [];
       ek9Ek10Detalle.value = data.detalle || [];
+      if (data.drive_file_id !== undefined) {
+        driveEstadoEk9Ek10.value.drive_file_id = data.drive_file_id || '';
+        driveEstadoEk9Ek10.value.drive_url = data.drive_url || '';
+        driveEstadoEk9Ek10.value.drive_auto_sync = data.drive_auto_sync !== false;
+        driveEstadoEk9Ek10.value.drive_ultimo_sync = data.drive_ultimo_sync || '';
+        driveEstadoEk9Ek10.value.drive_ultimo_error = data.drive_ultimo_error || '';
+        if (data.drive_url && !driveUrlInputEk9Ek10.value) {
+          driveUrlInputEk9Ek10.value = data.drive_url;
+        }
+      }
       if (ek9Ek10Cargado.value) {
         seleccionarOrdenInicial();
       } else {
         ek9Ek10OrdenSeleccionadaNum.value = null;
+      }
+    };
+
+    const cargarEstadoDriveEk9Ek10 = async () => {
+      try {
+        const res = await fetch('/api/ek9-ek10/drive/estado');
+        const data = await res.json();
+        if (res.ok && data.ok) {
+          driveEstadoEk9Ek10.value = {
+            client_configurado: Boolean(data.client_configurado),
+            autenticado: Boolean(data.autenticado),
+            drive_file_id: data.drive_file_id || '',
+            drive_url: data.drive_url || '',
+            drive_auto_sync: data.drive_auto_sync !== false,
+            drive_ultimo_sync: data.drive_ultimo_sync || '',
+            drive_ultimo_error: data.drive_ultimo_error || ''
+          };
+          if (data.drive_url && !driveUrlInputEk9Ek10.value) {
+            driveUrlInputEk9Ek10.value = data.drive_url;
+          }
+        }
+      } catch (_) {}
+    };
+
+    const conectarGoogleDriveEk9Ek10 = async () => {
+      driveCargandoEk9Ek10.value = true;
+      errorEk9Ek10.value = '';
+      try {
+        const res = await fetch('/api/ek9-ek10/drive/conectar', { method: 'POST' });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.detail || 'Error al conectar con Google Drive');
+        await cargarEstadoDriveEk9Ek10();
+        mostrarToastEk9Ek10('Cuenta de Google conectada correctamente');
+      } catch (err) {
+        errorEk9Ek10.value = err.message;
+      } finally {
+        driveCargandoEk9Ek10.value = false;
+      }
+    };
+
+    const cargarDesdeDriveEk9Ek10 = async () => {
+      const url = (driveUrlInputEk9Ek10.value || '').trim();
+      if (!url) {
+        errorEk9Ek10.value = 'Pega el enlace de Google Drive o Google Sheets';
+        return;
+      }
+      driveCargandoEk9Ek10.value = true;
+      errorEk9Ek10.value = '';
+      try {
+        const res = await fetch('/api/ek9-ek10/drive/cargar', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ url })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.detail || 'No se pudo cargar desde Google Drive');
+        ek9Ek10TabActiva.value = 'ORDENES';
+        ek9Ek10FiltroEstado.value = 'TODOS';
+        ek9Ek10FiltroTexto.value = '';
+        ek9Ek10DetalleFiltroTexto.value = '';
+        ek9Ek10DetalleFiltroTipo.value = 'TODOS';
+        consultasPresupuestoEk9Ek10.value = {};
+        puffyEstadoPorOrden.value = {};
+        validacionOcPorOrden.value = {};
+        aplicarRespuestaSesion(data);
+        await cargarEstadoDriveEk9Ek10();
+        driveMostrarPanelEk9Ek10.value = false;
+        mostrarToastEk9Ek10(`Cargado desde Drive: ${data.archivo_nombre}`);
+      } catch (err) {
+        errorEk9Ek10.value = err.message;
+      } finally {
+        driveCargandoEk9Ek10.value = false;
+      }
+    };
+
+    const toggleDriveAutoSyncEk9Ek10 = async () => {
+      const nuevo = !driveEstadoEk9Ek10.value.drive_auto_sync;
+      try {
+        const res = await fetch('/api/ek9-ek10/drive/auto-sync', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ activo: nuevo })
+        });
+        const data = await res.json();
+        if (res.ok && data.ok) {
+          driveEstadoEk9Ek10.value.drive_auto_sync = Boolean(data.drive_auto_sync);
+          mostrarToastEk9Ek10(nuevo ? 'Auto-sincronización Drive activada' : 'Auto-sincronización Drive pausada');
+        }
+      } catch (_) {}
+    };
+
+    const sincronizarOrdenDriveEk9Ek10 = async (orden) => {
+      if (!orden) return;
+      driveCargandoEk9Ek10.value = true;
+      errorEk9Ek10.value = '';
+      try {
+        const res = await fetch(`/api/ek9-ek10/drive/sincronizar/${orden.NUMERO}`, { method: 'POST' });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.detail || 'Error al sincronizar orden en Drive');
+        driveEstadoEk9Ek10.value.drive_ultimo_sync = data.hora || '';
+        driveEstadoEk9Ek10.value.drive_ultimo_error = '';
+        mostrarToastEk9Ek10(`Orden #${orden.NUMERO} sincronizada en Drive`);
+      } catch (err) {
+        driveEstadoEk9Ek10.value.drive_ultimo_error = err.message;
+        errorEk9Ek10.value = err.message;
+      } finally {
+        driveCargandoEk9Ek10.value = false;
       }
     };
 
@@ -119,6 +250,7 @@
       cargandoEk9Ek10.value = true;
       errorEk9Ek10.value = '';
       cargarEstadoProveedoresEk9Ek10();
+      cargarEstadoDriveEk9Ek10();
       try {
         const res = await fetch('/api/ek9-ek10/estado');
         const data = await res.json();
@@ -240,7 +372,16 @@
             });
           }
         });
-        mostrarToastEk9Ek10(`Orden #${orden.NUMERO} guardada`);
+        if (data.drive_sync && data.drive_sync.sincronizado) {
+          driveEstadoEk9Ek10.value.drive_ultimo_sync = data.drive_sync.hora || '';
+          driveEstadoEk9Ek10.value.drive_ultimo_error = '';
+          mostrarToastEk9Ek10(`Orden #${orden.NUMERO} guardada · Drive ✓`);
+        } else if (data.drive_sync && data.drive_sync.error) {
+          driveEstadoEk9Ek10.value.drive_ultimo_error = data.drive_sync.error;
+          mostrarToastEk9Ek10(`Orden #${orden.NUMERO} guardada (aviso Drive)`);
+        } else {
+          mostrarToastEk9Ek10(`Orden #${orden.NUMERO} guardada`);
+        }
       } catch (err) {
         errorEk9Ek10.value = err.message;
       } finally {
@@ -252,7 +393,13 @@
       await guardarOrdenEk9Ek10(orden, { marcado_listo: !orden.marcado_listo });
     };
 
+    const esOrdenCompletaEk9Ek10 = (numero) => {
+      const ord = ek9Ek10Ordenes.value.find(o => o.NUMERO === numero);
+      return Boolean(ord && String(ord.ESTADO || '').trim().toUpperCase() === 'COMPLETA');
+    };
+
     const guardarDetalleEk9Ek10 = async (item, campos) => {
+      if (!item || esOrdenCompletaEk9Ek10(item.NUMERO)) return;
       guardandoEk9Ek10.value = true;
       try {
         const res = await fetch(`/api/ek9-ek10/detalle/${item.id}`, {
@@ -276,7 +423,7 @@
     };
 
     const consultarPresupuestoInsumoEk9Ek10 = async (item, forzar = false) => {
-      if (!item || !item.INSUMO) return;
+      if (!item || !item.INSUMO || esOrdenCompletaEk9Ek10(item.NUMERO)) return;
       const key = item.id;
       const actual = consultasPresupuestoEk9Ek10.value[key];
       if (!forzar && actual && actual.abierto && actual.data) {
@@ -330,7 +477,7 @@
     };
 
     const seleccionarPartidaInsumoEk9Ek10 = async (item, partida) => {
-      if (!item || !partida) return;
+      if (!item || !partida || esOrdenCompletaEk9Ek10(item.NUMERO)) return;
       const campos = {
         partida_seleccionada: partida.partida_codigo || '',
         partida_seleccionada_nombre: partida.partida_nombre || '',
@@ -344,7 +491,7 @@
     };
 
     const quitarPartidaInsumoEk9Ek10 = async (item) => {
-      if (!item) return;
+      if (!item || esOrdenCompletaEk9Ek10(item.NUMERO)) return;
       const campos = {
         partida_seleccionada: '',
         partida_seleccionada_nombre: '',
@@ -423,6 +570,18 @@
           accion_id: data.accion_id || null,
           folio_tentativo: data.folio_tentativo || ''
         };
+        if (data.verificado_aryve) {
+          orden.VERIFICADO_ARYVE = data.verificado_aryve;
+          ek9Ek10Detalle.value.forEach(d => {
+            if (d.NUMERO === orden.NUMERO) d.VERIFICADO_ARYVE = data.verificado_aryve;
+          });
+          if (data.drive_sync && data.drive_sync.sincronizado) {
+            driveEstadoEk9Ek10.value.drive_ultimo_sync = data.drive_sync.hora || '';
+            mostrarToastEk9Ek10(`VERIFICADO_ARYVE actualizado en Orden #${orden.NUMERO} · Drive ✓`);
+          } else {
+            mostrarToastEk9Ek10(`VERIFICADO_ARYVE actualizado en Orden #${orden.NUMERO}`);
+          }
+        }
       } catch (err) {
         puffyEstadoPorOrden.value[orden.NUMERO] = {
           preparando: false,
@@ -739,46 +898,6 @@
       window.location.href = '/api/ek9-ek10/exportar-xlsx';
     };
 
-    const exportarCsvEk9Ek10 = (tipo) => {
-      const esc = (v) => {
-        const s = v === null || v === undefined ? '' : String(v);
-        return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
-      };
-      let headers = [];
-      let rows = [];
-      let filename = '';
-      if (tipo === 'ORDENES') {
-        headers = ['CC','NUMERO','NOMBRE','CLAVE_PROVEEDOR','SUB_TOTAL','IVA','TOTAL','REQUISICION_EK10','COMPLEMENTO','ORDEN_COMPRA_EK10','ESTADO','VERIFICADO_ARYVE','ORIGEN_REQUISICION','MARCADO_LISTO','NOTAS_USUARIO'];
-        rows = ek9Ek10Ordenes.value.map(o => [
-          o.CC, o.NUMERO, o.NOMBRE, o.CLAVE_PROVEEDOR || '', o.SUB_TOTAL, o.IVA, o.TOTAL,
-          o.REQUISICION_EK10, o.COMPLEMENTO, o.ORDEN_COMPRA_EK10,
-          o.ESTADO, o.VERIFICADO_ARYVE, o.ORIGEN_REQUISICION,
-          o.marcado_listo ? 'SI' : 'NO', o.notas_usuario || ''
-        ]);
-        filename = 'EK9_EK10_Ordenes_Actualizado.csv';
-      } else {
-        headers = ['CC','NUMERO','INSUMO','DESCRIPCION','FECHA_ENTREGA','CANTIDAD','DISPONIBLE_NIVELES','ADITIVA','PRECIO_EK9','PRECIO_EK10','IMPORTE','REQUISICION_EK10','COMPLEMENTO','ORDEN_COMPRA_EK10','ESTADO','VERIFICADO_ARYVE','ORIGEN_REQUISICION','EN_ARYVE','FALTA_EN_ARYVE','ESTATUS_FALTANTE','MARCADO_LISTO','NOTAS_USUARIO'];
-        rows = ek9Ek10Detalle.value.map(d => [
-          d.CC, d.NUMERO, d.INSUMO, d.DESCRIPCION, d.FECHA_ENTREGA, d.CANTIDAD,
-          d.DISPONIBLE_NIVELES, d.ADITIVA, d.PRECIO_EK9, d.PRECIO_EK10, d.IMPORTE,
-          d.REQUISICION_EK10, d.COMPLEMENTO, d.ORDEN_COMPRA_EK10, d.ESTADO,
-          d.VERIFICADO_ARYVE, d.ORIGEN_REQUISICION, d.EN_ARYVE, d.FALTA_EN_ARYVE,
-          d.ESTATUS_FALTANTE, d.marcado_listo ? 'SI' : 'NO', d.notas_usuario || ''
-        ]);
-        filename = 'EK9_EK10_Detalle_Actualizado.csv';
-      }
-      const csvContent = '\uFEFF' + [headers.join(','), ...rows.map(r => r.map(esc).join(','))].join('\n');
-      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = filename;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    };
-
     return {
       ek9Ek10Cargado,
       ek9Ek10ArchivoNombre,
@@ -822,7 +941,6 @@
       fmtMonedaEk9Ek10,
       fmtNumEk9Ek10,
       exportarXlsxEk9Ek10,
-      exportarCsvEk9Ek10,
       consultasPresupuestoEk9Ek10,
       consultarPresupuestoInsumoEk9Ek10,
       cerrarConsultaPresupuestoEk9Ek10,
@@ -841,7 +959,16 @@
       guardarOcManualEk9Ek10,
       activarEdicionOcEk9Ek10,
       validarOcEnkontrolEk9Ek10,
-      cerrarValidacionOcEk9Ek10
+      cerrarValidacionOcEk9Ek10,
+      driveEstadoEk9Ek10,
+      driveUrlInputEk9Ek10,
+      driveMostrarPanelEk9Ek10,
+      driveCargandoEk9Ek10,
+      cargarEstadoDriveEk9Ek10,
+      conectarGoogleDriveEk9Ek10,
+      cargarDesdeDriveEk9Ek10,
+      toggleDriveAutoSyncEk9Ek10,
+      sincronizarOrdenDriveEk9Ek10
     };
   };
 })();

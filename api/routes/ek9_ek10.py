@@ -23,6 +23,7 @@ from core.insumos_service import InsumosService
 from core.oc_contrato_service import OcContratoService
 from core.proveedores_ek10_service import ProveedoresEk10Service
 from core.puffy_service import PuffyService
+from core import google_drive_ek9_service as DriveEk9Service
 
 router = APIRouter(prefix="/api/ek9-ek10", tags=["EK9 - EK10"])
 
@@ -38,6 +39,11 @@ def _estado_vacio() -> Dict[str, Any]:
         "hojas": [],
         "ordenes": [],
         "detalle": [],
+        "drive_file_id": "",
+        "drive_url": "",
+        "drive_auto_sync": True,
+        "drive_ultimo_sync": "",
+        "drive_ultimo_error": "",
     }
 
 
@@ -55,6 +61,11 @@ def _cargar_sesion() -> Dict[str, Any]:
                 "hojas": data.get("hojas", []),
                 "ordenes": data.get("ordenes", []),
                 "detalle": data.get("detalle", []),
+                "drive_file_id": data.get("drive_file_id", ""),
+                "drive_url": data.get("drive_url", ""),
+                "drive_auto_sync": data.get("drive_auto_sync", True),
+                "drive_ultimo_sync": data.get("drive_ultimo_sync", ""),
+                "drive_ultimo_error": data.get("drive_ultimo_error", ""),
             }
     except Exception:
         return _estado_vacio()
@@ -322,20 +333,13 @@ def obtener_estado():
     return {"ok": True, **data}
 
 
-@router.post("/cargar-xlsx")
-async def cargar_xlsx(archivo: UploadFile = File(...)):
-    """Procesa un archivo XLSX y lo adapta al formato interactivo de órdenes y detalle."""
-    nombre = archivo.filename or "archivo.xlsx"
-    if not nombre.lower().endswith((".xlsx", ".xlsm")):
-        raise HTTPException(
-            status_code=400,
-            detail="Formato no soportado. Sube un archivo .xlsx o .xlsm",
-        )
-
-    contenido = await archivo.read()
-    if not contenido:
-        raise HTTPException(status_code=400, detail="El archivo está vacío")
-
+def _procesar_bytes_xlsx(
+    nombre: str,
+    contenido: bytes,
+    drive_file_id: str = "",
+    drive_url: str = "",
+) -> Dict[str, Any]:
+    """Parsea los bytes de un XLSX y guarda la sesión interactiva EK9 - EK10."""
     try:
         wb = openpyxl.load_workbook(io.BytesIO(contenido), data_only=True)
     except Exception as exc:
@@ -406,12 +410,144 @@ async def cargar_xlsx(archivo: UploadFile = File(...)):
         "hojas": hojas,
         "ordenes": ordenes_unicas,
         "detalle": detalle,
+        "drive_file_id": drive_file_id,
+        "drive_url": drive_url,
+        "drive_auto_sync": bool(drive_file_id),
+        "drive_ultimo_sync": datetime.now().strftime("%H:%M:%S") if drive_file_id else "",
+        "drive_ultimo_error": "",
     }
 
     with _lock:
         _guardar_sesion(sesion)
 
     return {"ok": True, **sesion}
+
+
+@router.post("/cargar-xlsx")
+async def cargar_xlsx(archivo: UploadFile = File(...)):
+    """Procesa un archivo XLSX y lo adapta al formato interactivo de órdenes y detalle."""
+    nombre = archivo.filename or "archivo.xlsx"
+    if not nombre.lower().endswith((".xlsx", ".xlsm")):
+        raise HTTPException(
+            status_code=400,
+            detail="Formato no soportado. Sube un archivo .xlsx o .xlsm",
+        )
+
+    contenido = await archivo.read()
+    if not contenido:
+        raise HTTPException(status_code=400, detail="El archivo está vacío")
+
+    return _procesar_bytes_xlsx(nombre, contenido)
+
+
+class DriveCargarRequest(BaseModel):
+    url: str
+
+
+class DriveAutoSyncRequest(BaseModel):
+    activo: bool
+
+
+def _intentar_autosync_drive(orden: Dict[str, Any]) -> Dict[str, Any]:
+    """Sincroniza una orden con el archivo de Google Drive si está vinculado y activo."""
+    with _lock:
+        data = _cargar_sesion()
+        file_id = data.get("drive_file_id") or ""
+        auto_sync = bool(data.get("drive_auto_sync", True))
+
+    if not file_id or not auto_sync:
+        return {"sincronizado": False}
+
+    try:
+        res = DriveEk9Service.sincronizar_orden_en_drive(file_id, orden)
+        ahora = datetime.now().strftime("%H:%M:%S")
+        with _lock:
+            data = _cargar_sesion()
+            data["drive_ultimo_sync"] = ahora
+            data["drive_ultimo_error"] = ""
+            _guardar_sesion(data)
+        return {"sincronizado": True, "hora": ahora, **res}
+    except Exception as exc:
+        err = str(exc)
+        with _lock:
+            data = _cargar_sesion()
+            data["drive_ultimo_error"] = err
+            _guardar_sesion(data)
+        return {"sincronizado": False, "error": err}
+
+
+@router.get("/drive/estado")
+def drive_estado():
+    oauth = DriveEk9Service.obtener_estado_oauth()
+    with _lock:
+        data = _cargar_sesion()
+    return {
+        "ok": True,
+        **oauth,
+        "drive_file_id": data.get("drive_file_id", ""),
+        "drive_url": data.get("drive_url", ""),
+        "drive_auto_sync": bool(data.get("drive_auto_sync", True)),
+        "drive_ultimo_sync": data.get("drive_ultimo_sync", ""),
+        "drive_ultimo_error": data.get("drive_ultimo_error", ""),
+    }
+
+
+@router.post("/drive/conectar")
+def drive_conectar():
+    try:
+        res = DriveEk9Service.conectar_oauth()
+        return {"ok": True, **res}
+    except Exception as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
+
+
+@router.post("/drive/cargar")
+def drive_cargar(payload: DriveCargarRequest):
+    try:
+        descarga = DriveEk9Service.descargar_xlsx_desde_drive(payload.url)
+    except Exception as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
+
+    return _procesar_bytes_xlsx(
+        nombre=descarga["nombre"],
+        contenido=descarga["contenido"],
+        drive_file_id=descarga["file_id"],
+        drive_url=payload.url.strip(),
+    )
+
+
+@router.post("/drive/auto-sync")
+def drive_toggle_autosync(payload: DriveAutoSyncRequest):
+    with _lock:
+        data = _cargar_sesion()
+        data["drive_auto_sync"] = bool(payload.activo)
+        _guardar_sesion(data)
+    return {"ok": True, "drive_auto_sync": bool(payload.activo)}
+
+
+@router.post("/drive/sincronizar/{numero}")
+def drive_sincronizar_orden(numero: int):
+    with _lock:
+        data = _cargar_sesion()
+        file_id = data.get("drive_file_id") or ""
+        target = next((o for o in data.get("ordenes", []) if int(o.get("NUMERO", -1)) == numero), None)
+
+    if not file_id:
+        raise HTTPException(status_code=400, detail="No hay archivo de Google Drive vinculado")
+    if not target:
+        raise HTTPException(status_code=404, detail=f"Orden #{numero} no encontrada")
+
+    try:
+        res = DriveEk9Service.sincronizar_orden_en_drive(file_id, target)
+        ahora = datetime.now().strftime("%H:%M:%S")
+        with _lock:
+            data = _cargar_sesion()
+            data["drive_ultimo_sync"] = ahora
+            data["drive_ultimo_error"] = ""
+            _guardar_sesion(data)
+        return {"ok": True, "hora": ahora, **res}
+    except Exception as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
 
 
 @router.post("/limpiar")
@@ -456,7 +592,9 @@ def actualizar_orden(numero: int, payload: OrdenUpdate):
                             d[k] = target.get(k)
 
         _guardar_sesion(data)
-        return {"ok": True, "orden": target}
+
+    drive_sync = _intentar_autosync_drive(target)
+    return {"ok": True, "orden": target, "drive_sync": drive_sync}
 
 
 @router.put("/detalle/{item_id}")
@@ -655,6 +793,28 @@ def puffy_preparar_requisicion(payload: PuffyPrepararRequest):
             contratacion=payload.contratacion,
             solicitante=payload.solicitante,
         )
+
+        verificado_txt = (res.get("verificado_aryve_sugerido") or "").strip()
+        if verificado_txt:
+            orden_actualizada = None
+            with _lock:
+                data = _cargar_sesion()
+                target = next(
+                    (o for o in data.get("ordenes", []) if int(o.get("NUMERO", -1)) == payload.numero),
+                    None,
+                )
+                if target:
+                    target["VERIFICADO_ARYVE"] = verificado_txt
+                    for d in data.get("detalle", []):
+                        if int(d.get("NUMERO", -1)) == payload.numero:
+                            d["VERIFICADO_ARYVE"] = verificado_txt
+                    _guardar_sesion(data)
+                    orden_actualizada = target
+            if orden_actualizada:
+                res["verificado_aryve"] = verificado_txt
+                res["orden"] = orden_actualizada
+                res["drive_sync"] = _intentar_autosync_drive(orden_actualizada)
+
         return res
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
@@ -695,11 +855,14 @@ def puffy_confirmar_requisicion(payload: PuffyConfirmarRequest):
                 _guardar_sesion(data)
                 orden_actualizada = target
 
+    drive_sync = _intentar_autosync_drive(orden_actualizada) if orden_actualizada else {"sincronizado": False}
+
     return {
         "ok": True,
         "folio": folio_final,
         "respuesta": res.get("respuesta", ""),
         "orden": orden_actualizada,
+        "drive_sync": drive_sync,
     }
 
 

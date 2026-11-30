@@ -72,6 +72,103 @@ class PuffyService:
         return m.group(1).upper() if m else ""
 
     @classmethod
+    def extraer_faltantes_verificado(
+        cls,
+        texto: str,
+        items: Optional[List[Dict[str, Any]]] = None,
+    ) -> str:
+        """
+        Cuando Puffy no genera la requisición por falta de saldo/cantidad, adapta su texto
+        al formato estándar de VERIFICADO_ARYVE:
+        'SIN REQUISICION: 1170001 falta 14.00; 1170008 falta 14.00; ...'
+        """
+        if not texto:
+            return ""
+
+        txt_low = texto.lower()
+        keywords_rechazo = (
+            "falta", "insuficiente", "sin saldo", "no hay", "no cuenta",
+            "no alcanza", "disponible", "excede", "supera", "no se puede",
+            "no es posible", "sin cantidad", "agotado", "cero",
+            "sin pasar", "no se guard", "ampliar el presupuesto", "solo queda",
+        )
+        if not any(k in txt_low for k in keywords_rechazo):
+            return ""
+
+        def _to_float(raw: str) -> Optional[float]:
+            try:
+                return float(str(raw).replace(",", "").strip())
+            except Exception:
+                return None
+
+        mapa_cant_enviada: Dict[str, float] = {}
+        for it in (items or []):
+            cod = re.sub(r"\.0+$", "", str(it.get("insumo") or "").strip())
+            c = _to_float(str(it.get("cantidad") or 0))
+            if cod and c is not None:
+                mapa_cant_enviada[cod] = c
+
+        partes: List[str] = []
+        vistos = set()
+
+        # Analizar por líneas / oraciones para asociar cada insumo con su faltante
+        segmentos = re.split(r"[\n;]+", texto)
+        for seg in segmentos:
+            seg_clean = seg.strip()
+            if not seg_clean:
+                continue
+            codigos = re.findall(r"(?<!\.)\b(\d{5,10})\b", seg_clean)
+            if not codigos:
+                continue
+
+            for cod in codigos:
+                if cod in vistos:
+                    continue
+
+                falta_val: Optional[float] = None
+                m_falta = re.search(
+                    r"(?:falta(?:n|nte)?|faltan)\s*[:=]?\s*([\d,]+(?:\.\d+)?)",
+                    seg_clean,
+                    re.IGNORECASE,
+                )
+                if m_falta:
+                    falta_val = _to_float(m_falta.group(1))
+                else:
+                    m_sol = re.search(
+                        r"(?:solicitad[ao]s?|pides?|requerid[ao]s?)\s*[:=]?\s*([\d,]+(?:\.\d+)?)",
+                        seg_clean,
+                        re.IGNORECASE,
+                    )
+                    m_disp = re.search(
+                        r"(?:disponible|saldo|hay|cuenta\s+con|(?:solo\s+)?quedan?|restan?|libres?)\s*[:=]?\s*([\d,]+(?:\.\d+)?)",
+                        seg_clean,
+                        re.IGNORECASE,
+                    )
+                    if m_sol and m_disp:
+                        sol = _to_float(m_sol.group(1))
+                        disp = _to_float(m_disp.group(1))
+                        if sol is not None and disp is not None and sol > disp:
+                            falta_val = sol - disp
+                    elif m_disp and cod in mapa_cant_enviada:
+                        disp = _to_float(m_disp.group(1))
+                        if disp is not None and mapa_cant_enviada[cod] > disp:
+                            falta_val = mapa_cant_enviada[cod] - disp
+
+                if falta_val is None and cod in mapa_cant_enviada:
+                    falta_val = mapa_cant_enviada[cod]
+
+                if falta_val is not None and falta_val > 0:
+                    partes.append(f"{cod} falta {falta_val:.2f}")
+                    vistos.add(cod)
+
+        if partes:
+            return "SIN REQUISICION: " + "; ".join(partes)
+
+        # Fallback limpio si Puffy rechazó sin listar códigos por línea
+        resumen = re.sub(r"\s+", " ", texto).strip()
+        return f"SIN REQUISICION: {resumen[:220]}"
+
+    @classmethod
     def preparar_requisicion(
         cls,
         obra: str,
@@ -126,6 +223,9 @@ class PuffyService:
         )
         accion_id = accion_pendiente.get("id") if accion_pendiente else None
         folio_tentativo = cls.extraer_folio(respuesta, obra_clean)
+        verificado_sugerido = ""
+        if not accion_id and not folio_tentativo:
+            verificado_sugerido = cls.extraer_faltantes_verificado(respuesta, items=items)
 
         return {
             "ok": True,
@@ -134,6 +234,7 @@ class PuffyService:
             "accion_id": accion_id,
             "accion": accion_pendiente,
             "folio_tentativo": folio_tentativo,
+            "verificado_aryve_sugerido": verificado_sugerido,
         }
 
     @classmethod

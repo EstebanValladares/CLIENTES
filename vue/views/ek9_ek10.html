@@ -17,6 +17,83 @@
   </div>
 
   <!-- ======================================================== -->
+  <!-- PANEL COLAPSABLE: CONEXIÓN CON GOOGLE DRIVE / SHEETS     -->
+  <!-- ======================================================== -->
+  <div v-if="driveMostrarPanelEk9Ek10 || !ek9Ek10Cargado"
+       class="rounded-2xl border p-4 space-y-3"
+       :class="temaActual === 'claro' ? 'bg-white border-sky-200 shadow-sm' : 'bg-slate-900/90 border-sky-500/30'">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center">
+          <i class="fa-brands fa-google-drive"></i>
+        </span>
+        <div>
+          <div class="text-xs font-extrabold">Sincronización con Google Drive / Google Sheets</div>
+          <div class="text-[11px] opacity-70">
+            Pega el enlace de tu Excel en Drive para cargarlo y auto-llenar folios/estados al avanzar.
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <span v-if="driveEstadoEk9Ek10.autenticado"
+              class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+          <i class="fa-solid fa-circle-check mr-1"></i>Google Conectado
+        </span>
+        <button v-else
+                @click="conectarGoogleDriveEk9Ek10"
+                :disabled="driveCargandoEk9Ek10"
+                type="button"
+                class="px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-600 hover:bg-sky-500 text-white cursor-pointer disabled:opacity-50">
+          <i class="fa-brands fa-google mr-1.5"></i>{{ driveCargandoEk9Ek10 ? 'Conectando...' : 'Conectar Google' }}
+        </button>
+
+        <button v-if="ek9Ek10Cargado"
+                @click="driveMostrarPanelEk9Ek10 = false"
+                type="button"
+                class="px-2.5 py-1.5 rounded-xl text-xs font-bold border cursor-pointer"
+                :class="temaActual === 'claro' ? 'border-slate-300 text-slate-600 hover:bg-slate-100' : 'border-slate-700 text-slate-300 hover:bg-slate-800'">
+          Cerrar
+        </button>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2">
+      <input v-model="driveUrlInputEk9Ek10"
+             type="text"
+             placeholder="https://docs.google.com/spreadsheets/d/... o enlace de Google Drive"
+             class="flex-1 min-w-[260px] px-3 py-2 rounded-xl text-xs border focus:outline-none focus:ring-2 focus:ring-sky-500"
+             :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-950 border-slate-700 text-white'">
+      <button @click="cargarDesdeDriveEk9Ek10"
+              :disabled="driveCargandoEk9Ek10"
+              type="button"
+              class="px-4 py-2 rounded-xl text-xs font-bold bg-sky-600 hover:bg-sky-500 text-white cursor-pointer disabled:opacity-50 flex items-center gap-1.5">
+        <i class="fa-solid" :class="driveCargandoEk9Ek10 ? 'fa-spinner fa-spin' : 'fa-cloud-arrow-down'"></i>
+        <span>{{ driveCargandoEk9Ek10 ? 'Cargando...' : 'Cargar desde Drive' }}</span>
+      </button>
+    </div>
+
+    <div v-if="driveEstadoEk9Ek10.drive_file_id" class="flex flex-wrap items-center justify-between gap-2 text-[11px] pt-1 border-t"
+         :class="temaActual === 'claro' ? 'border-slate-200' : 'border-slate-800'">
+      <div class="flex items-center gap-3 flex-wrap">
+        <label class="inline-flex items-center gap-1.5 cursor-pointer font-bold">
+          <input type="checkbox"
+                 :checked="driveEstadoEk9Ek10.drive_auto_sync"
+                 @change="toggleDriveAutoSyncEk9Ek10"
+                 class="rounded accent-sky-500">
+          <span>Auto-llenar en Drive al guardar / confirmar Puffy</span>
+        </label>
+        <span v-if="driveEstadoEk9Ek10.drive_ultimo_sync" class="text-emerald-400 font-mono">
+          Última sync: {{ driveEstadoEk9Ek10.drive_ultimo_sync }}
+        </span>
+        <span v-if="driveEstadoEk9Ek10.drive_ultimo_error" class="text-rose-400">
+          Error sync: {{ driveEstadoEk9Ek10.drive_ultimo_error }}
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
   <!-- VISTA ADAPTADA CUANDO EL XLSX YA ESTÁ CARGADO            -->
   <!-- ======================================================== -->
   <div v-if="ek9Ek10Cargado" class="space-y-4">
@@ -24,12 +101,6 @@
     <!-- BARRA SUPERIOR DE INFO DEL ARCHIVO, TABS Y EXPORTACIÓN -->
     <div class="flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-2 flex-wrap">
-        <span class="px-3 py-1.5 rounded-xl text-xs font-bold border flex items-center gap-2"
-              :class="temaActual === 'claro' ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-emerald-500/10 text-emerald-400 border-emerald-500/30'">
-          <i class="fa-solid fa-file-excel"></i>
-          <span class="truncate max-w-[220px]" :title="ek9Ek10ArchivoNombre">{{ ek9Ek10ArchivoNombre }}</span>
-        </span>
-
         <button @click="ek9Ek10TabActiva = 'ORDENES'"
                 type="button"
                 class="px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer flex items-center gap-2 border"
@@ -40,30 +111,19 @@
           <span>Órdenes + Detalle</span>
           <span class="px-1.5 py-0.5 rounded-full text-[10px] font-mono bg-black/20">{{ ordenesFiltradasEk9Ek10.length }}</span>
         </button>
-
-        <button @click="ek9Ek10TabActiva = 'DETALLE'"
-                type="button"
-                class="px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer flex items-center gap-2 border"
-                :class="ek9Ek10TabActiva === 'DETALLE'
-                  ? 'bg-violet-600 text-white border-violet-500 shadow-md shadow-violet-500/20'
-                  : (temaActual === 'claro' ? 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100' : 'bg-slate-800/80 text-slate-300 border-slate-700 hover:bg-slate-800')">
-          <i class="fa-solid fa-list-check"></i>
-          <span>Todas las Partidas (Detalle)</span>
-          <span class="px-1.5 py-0.5 rounded-full text-[10px] font-mono bg-black/20">{{ detalleFiltradoEk9Ek10.length }}</span>
-        </button>
-
-        <button @click="ek9Ek10MostrarGuia = !ek9Ek10MostrarGuia"
-                type="button"
-                class="px-3 py-2 rounded-xl text-xs font-bold transition cursor-pointer flex items-center gap-1.5 border"
-                :class="ek9Ek10MostrarGuia
-                  ? 'bg-amber-500/15 text-amber-500 border-amber-500/40'
-                  : (temaActual === 'claro' ? 'bg-amber-50 text-amber-700 border-amber-200 hover:bg-amber-100' : 'bg-slate-800 text-amber-300 border-slate-700 hover:bg-slate-700')">
-          <i class="fa-solid fa-circle-question"></i>
-          <span>{{ ek9Ek10MostrarGuia ? 'Ocultar guía' : '¿Cómo funciona NUMERO?' }}</span>
-        </button>
       </div>
 
       <div class="flex items-center gap-2 flex-wrap">
+        <button @click="driveMostrarPanelEk9Ek10 = !driveMostrarPanelEk9Ek10"
+                type="button"
+                class="px-3.5 py-1.5 rounded-xl text-[11px] font-bold border transition cursor-pointer flex items-center gap-1.5"
+                :class="driveEstadoEk9Ek10.drive_file_id
+                  ? (driveEstadoEk9Ek10.drive_auto_sync ? 'bg-sky-600 text-white border-sky-500 shadow-sm' : 'bg-sky-500/15 text-sky-400 border-sky-500/40')
+                  : (temaActual === 'claro' ? 'bg-white border-slate-300 text-slate-700 hover:bg-slate-100' : 'bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700')"
+                title="Cargar y sincronizar automáticamente con Google Drive / Google Sheets">
+          <i class="fa-brands fa-google-drive"></i>
+          <span>{{ driveEstadoEk9Ek10.drive_file_id ? (driveEstadoEk9Ek10.drive_auto_sync ? 'Drive Auto-Sync ✓' : 'Drive Pausado') : 'Conectar Drive' }}</span>
+        </button>
         <button @click="exportarXlsxEk9Ek10"
                 type="button"
                 class="px-3.5 py-1.5 rounded-xl text-[11px] font-bold border transition cursor-pointer flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 border-emerald-500 shadow-sm"
@@ -72,38 +132,7 @@
           <i class="fa-solid fa-file-excel"></i>
           <span>Descargar XLSX</span>
         </button>
-        <button @click="exportarCsvEk9Ek10('ORDENES')"
-                type="button"
-                class="px-3 py-1.5 rounded-xl text-[11px] font-bold border transition cursor-pointer flex items-center gap-1.5"
-                :class="temaActual === 'claro' ? 'bg-white border-slate-300 text-slate-700 hover:bg-slate-100' : 'bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700'"
-                title="Descargar Órdenes con tus marcas y ediciones">
-          <i class="fa-solid fa-download text-emerald-500"></i>
-          <span>CSV Órdenes</span>
-        </button>
-        <button @click="exportarCsvEk9Ek10('DETALLE')"
-                type="button"
-                class="px-3 py-1.5 rounded-xl text-[11px] font-bold border transition cursor-pointer flex items-center gap-1.5"
-                :class="temaActual === 'claro' ? 'bg-white border-slate-300 text-slate-700 hover:bg-slate-100' : 'bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700'"
-                title="Descargar Detalle con tus marcas y ediciones">
-          <i class="fa-solid fa-download text-cyan-500"></i>
-          <span>CSV Detalle</span>
-        </button>
       </div>
-    </div>
-
-    <!-- GUÍA RÁPIDA COLAPSABLE -->
-    <div v-if="ek9Ek10MostrarGuia"
-         class="rounded-2xl border p-4 text-xs space-y-2"
-         :class="temaActual === 'claro' ? 'bg-amber-50/80 border-amber-200 text-slate-800' : 'bg-slate-900/90 border-amber-500/30 text-slate-200'">
-      <div class="font-bold text-sm flex items-center gap-2 text-amber-500">
-        <i class="fa-solid fa-lightbulb"></i>
-        <span>¿Por qué no coincide NUMERO con el folio de EK10?</span>
-      </div>
-      <p>
-        <strong>NUMERO</strong> es el número de la orden en el sistema anterior (<strong>EK9</strong>).
-        No coincide con <code>REQUISICION_EK10</code> ni <code>ORDEN_COMPRA_EK10</code> porque EK10 asigna sus propios folios consecutivos cuando capturas la orden allá.
-        <strong>Al hacer clic en cualquier orden ves automáticamente sus partidas de Detalle conectadas por ese NUMERO.</strong>
-      </p>
     </div>
 
     <!-- TARJETAS KPI / FILTROS RÁPIDOS -->
@@ -203,9 +232,9 @@
       <div class="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
 
         <!-- LISTA DE ÓRDENES -->
-        <div class="xl:col-span-6 rounded-2xl border overflow-hidden"
+        <div class="xl:col-span-5 rounded-2xl border overflow-hidden shadow-xs"
              :class="temaActual === 'claro' ? 'bg-white border-slate-200' : 'bg-slate-900/80 border-slate-800'">
-          <div class="max-h-[58vh] overflow-y-auto custom-scrollbar divide-y"
+          <div class="max-h-[68vh] overflow-y-auto custom-scrollbar divide-y"
                :class="temaActual === 'claro' ? 'divide-slate-200' : 'divide-slate-800'">
 
             <div v-for="o in ordenesFiltradasEk9Ek10"
@@ -285,44 +314,31 @@
         </div>
 
         <!-- PANEL DERECHO: DETALLE DE LA ORDEN SELECCIONADA -->
-        <div class="xl:col-span-6 rounded-2xl border p-4 space-y-4"
+        <div class="xl:col-span-7 rounded-2xl border p-5 space-y-4 shadow-xs"
              :class="temaActual === 'claro' ? 'bg-white border-slate-200' : 'bg-slate-900/80 border-slate-800'">
 
           <template v-if="ordenSeleccionadaEk9Ek10">
             <div class="flex items-start justify-between gap-3 pb-3 border-b"
                  :class="temaActual === 'claro' ? 'border-slate-200' : 'border-slate-800'">
-              <div>
-                <div class="flex items-center gap-2 flex-wrap">
-                  <span class="px-2.5 py-1 rounded-xl text-sm font-black font-mono bg-indigo-600 shadow-sm"
+              <div class="min-w-0">
+                <div class="flex items-center gap-2.5 flex-wrap">
+                  <span class="px-2.5 py-1 rounded-xl text-sm font-black font-mono bg-indigo-600 shadow-sm shrink-0"
                         style="color: #ffffff !important;">
                     EK9 #{{ ordenSeleccionadaEk9Ek10.NUMERO }}
                   </span>
-                  <h4 class="text-sm font-extrabold">{{ ordenSeleccionadaEk9Ek10.NOMBRE }}</h4>
+                  <h4 class="text-sm font-extrabold truncate">{{ ordenSeleccionadaEk9Ek10.NOMBRE }}</h4>
                 </div>
-                <div class="mt-2 flex flex-wrap items-center gap-2 text-xs">
-                  <div class="px-2.5 py-1.5 rounded-xl border flex items-center gap-2.5 flex-wrap"
-                       :class="resumenMarcadoOrdenEk9Ek10.cuadrado
-                         ? 'bg-emerald-500/10 border-emerald-500/40'
-                         : (temaActual === 'claro' ? 'bg-slate-50 border-slate-200' : 'bg-slate-950/70 border-slate-800')">
-                    <span class="text-[10px] font-extrabold uppercase tracking-wide"
-                          :class="resumenMarcadoOrdenEk9Ek10.cuadrado ? 'text-emerald-600 dark:text-emerald-400' : 'text-indigo-500'">
-                      Marcado ({{ resumenMarcadoOrdenEk9Ek10.countMarcadas }}/{{ resumenMarcadoOrdenEk9Ek10.countTotal }}):
-                    </span>
-                    <span>Subtotal: <strong class="font-mono">{{ fmtMonedaEk9Ek10(resumenMarcadoOrdenEk9Ek10.sub) }}</strong></span>
-                    <span>IVA: <strong class="font-mono">{{ fmtMonedaEk9Ek10(resumenMarcadoOrdenEk9Ek10.iva) }}</strong></span>
-                    <span>Total: <strong class="font-mono text-emerald-500">{{ fmtMonedaEk9Ek10(resumenMarcadoOrdenEk9Ek10.tot) }}</strong></span>
-                    <span v-if="resumenMarcadoOrdenEk9Ek10.cuadrado"
-                          class="px-1.5 py-0.5 rounded bg-emerald-500 text-white text-[10px] font-black">
-                      ¡CUADRADO!
-                    </span>
-                  </div>
-
-                  <div class="px-2.5 py-1.5 rounded-xl border border-rose-500/40 bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center gap-2.5 flex-wrap">
-                    <span class="text-[10px] font-black uppercase tracking-wide">Final:</span>
-                    <span>Subtotal: <strong class="font-mono">{{ fmtMonedaEk9Ek10(resumenMarcadoOrdenEk9Ek10.finalSub) }}</strong></span>
-                    <span>IVA: <strong class="font-mono">{{ fmtMonedaEk9Ek10(resumenMarcadoOrdenEk9Ek10.finalIva) }}</strong></span>
-                    <span>Total: <strong class="font-mono font-black">{{ fmtMonedaEk9Ek10(resumenMarcadoOrdenEk9Ek10.finalTot) }}</strong></span>
-                  </div>
+                <div class="mt-2 flex flex-wrap items-center gap-3 text-xs">
+                  <span class="px-2.5 py-1 rounded-lg border font-semibold"
+                        :class="temaActual === 'claro' ? 'bg-slate-50 border-slate-200 text-slate-700' : 'bg-slate-950/70 border-slate-800 text-slate-300'">
+                    Marcado: <strong class="font-mono">{{ resumenMarcadoOrdenEk9Ek10.countMarcadas }}/{{ resumenMarcadoOrdenEk9Ek10.countTotal }}</strong>
+                    <template v-if="resumenMarcadoOrdenEk9Ek10.tot > 0">
+                      · <strong class="font-mono text-emerald-600 dark:text-emerald-400">{{ fmtMonedaEk9Ek10(resumenMarcadoOrdenEk9Ek10.tot) }}</strong>
+                    </template>
+                  </span>
+                  <span class="text-xs opacity-80">
+                    Total orden: <strong class="font-mono font-bold">{{ fmtMonedaEk9Ek10(resumenMarcadoOrdenEk9Ek10.finalTot) }}</strong>
+                  </span>
                 </div>
               </div>
 
@@ -569,9 +585,9 @@
             </div>
 
             <div>
-              <div class="text-xs font-bold mb-2 flex items-center justify-between flex-wrap gap-2">
+              <div class="text-xs font-bold mb-2.5 flex items-center justify-between flex-wrap gap-2">
                 <div class="flex items-center gap-2 flex-wrap">
-                  <span>Materiales en Detalle ({{ detalleOrdenSeleccionadaEk9Ek10.length }} partidas)</span>
+                  <span>Insumos ({{ detalleOrdenSeleccionadaEk9Ek10.length }})</span>
                   <template v-if="resumenPartidasOrdenEk9Ek10.length > 0">
                     <span v-for="rp in resumenPartidasOrdenEk9Ek10"
                           :key="rp.codigo"
@@ -581,36 +597,44 @@
                     </span>
                   </template>
                 </div>
-                <span class="text-[11px] font-normal opacity-70">Conectado por NUMERO = {{ ordenSeleccionadaEk9Ek10.NUMERO }}</span>
               </div>
 
-              <div class="max-h-[34vh] overflow-y-auto custom-scrollbar space-y-2 pr-1">
+              <div class="max-h-[44vh] overflow-y-auto custom-scrollbar space-y-2.5 pr-1">
                 <div v-for="d in detalleOrdenSeleccionadaEk9Ek10"
                      :key="d.id"
-                     class="p-2.5 rounded-xl border text-xs space-y-1.5"
+                     class="p-3 rounded-xl border text-xs space-y-2 transition"
                      :class="[
-                       temaActual === 'claro' ? 'bg-slate-50 border-slate-200' : 'bg-slate-950/70 border-slate-800',
-                       d.marcado_listo ? 'opacity-60' : ''
+                       temaActual === 'claro' ? 'bg-slate-50/70 border-slate-200 hover:border-slate-300' : 'bg-slate-950/70 border-slate-800 hover:border-slate-700',
+                       d.marcado_listo ? 'opacity-65' : ''
                      ]">
 
                   <div class="flex items-start justify-between gap-2">
                     <div class="flex items-start gap-2 min-w-0">
                       <button @click="toggleDetalleListoEk9Ek10(d)"
+                              :disabled="ordenSeleccionadaEk9Ek10.ESTADO === 'COMPLETA'"
                               type="button"
-                              class="w-5 h-5 mt-0.5 rounded border flex items-center justify-center shrink-0 cursor-pointer transition"
-                              :class="d.marcado_listo ? 'bg-emerald-500 border-emerald-500 text-white' : (temaActual === 'claro' ? 'bg-white border-slate-300 text-transparent' : 'bg-slate-900 border-slate-700 text-transparent')">
+                              class="w-5 h-5 mt-0.5 rounded border flex items-center justify-center shrink-0 transition"
+                              :class="[
+                                ordenSeleccionadaEk9Ek10.ESTADO === 'COMPLETA' ? 'cursor-not-allowed opacity-50' : 'cursor-pointer',
+                                d.marcado_listo ? 'bg-emerald-500 border-emerald-500 text-white' : (temaActual === 'claro' ? 'bg-white border-slate-300 text-transparent' : 'bg-slate-900 border-slate-700 text-transparent')
+                              ]"
+                              :title="ordenSeleccionadaEk9Ek10.ESTADO === 'COMPLETA' ? 'Orden COMPLETA: bloqueada' : 'Marcar insumo'">
                         <i class="fa-solid fa-check text-[10px]"></i>
                       </button>
                       <div class="min-w-0">
                         <div class="flex items-center gap-1.5 flex-wrap font-bold">
-                          <span class="font-mono text-violet-400">{{ String(d.INSUMO || '').replace(/\.0+$/, '') }}</span>
+                          <span class="font-mono font-extrabold px-1.5 py-0.5 rounded-md text-[11px]"
+                                :class="temaActual === 'claro' ? 'bg-indigo-100 text-indigo-800' : 'bg-indigo-500/20 text-indigo-300'">
+                            {{ String(d.INSUMO || '').replace(/\.0+$/, '') }}
+                          </span>
                           <span>{{ d.DESCRIPCION }}</span>
                           <span v-if="d.partida_seleccionada"
                                 class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md text-[10px] font-black font-mono bg-indigo-600 shrink-0 shadow-xs"
                                 style="color: #ffffff !important;"
                                 :title="d.partida_seleccionada_nombre || ''">
                             <span>Partida {{ d.partida_seleccionada }}<template v-if="d.partida_seleccionada_nombre"> · {{ d.partida_seleccionada_nombre }}</template></span>
-                            <button @click.stop="quitarPartidaInsumoEk9Ek10(d)"
+                            <button v-if="ordenSeleccionadaEk9Ek10.ESTADO !== 'COMPLETA'"
+                                    @click.stop="quitarPartidaInsumoEk9Ek10(d)"
                                     type="button"
                                     class="ml-0.5 w-3.5 h-3.5 rounded-full bg-white/20 hover:bg-white/35 flex items-center justify-center transition cursor-pointer"
                                     style="color: #ffffff !important;"
@@ -646,7 +670,8 @@
                       {{ accionSimplePartidaEk9Ek10(d) }}
                     </span>
 
-                    <button @click="consultarPresupuestoInsumoEk9Ek10(d)"
+                    <button v-if="ordenSeleccionadaEk9Ek10.ESTADO !== 'COMPLETA'"
+                            @click="consultarPresupuestoInsumoEk9Ek10(d)"
                             type="button"
                             class="px-2.5 py-1 rounded-lg text-[10px] font-bold border transition cursor-pointer flex items-center gap-1.5 shrink-0"
                             :class="consultasPresupuestoEk9Ek10[d.id]?.abierto
@@ -656,6 +681,11 @@
                       <i class="fa-solid" :class="consultasPresupuestoEk9Ek10[d.id]?.cargando ? 'fa-circle-notch fa-spin' : 'fa-magnifying-glass-chart'"></i>
                       <span>{{ consultasPresupuestoEk9Ek10[d.id]?.abierto ? 'Ocultar consulta' : 'Consultar' }}</span>
                     </button>
+                    <span v-else
+                          class="px-2 py-0.5 rounded-lg text-[10px] font-bold opacity-60 flex items-center gap-1 shrink-0">
+                      <i class="fa-solid fa-lock"></i>
+                      <span>Completada</span>
+                    </span>
                   </div>
 
                   <!-- PANEL INLINE: RESULTADO DE CONSULTA EN PRESUPUESTOS / PARTIDAS -->

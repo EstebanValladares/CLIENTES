@@ -1,0 +1,492 @@
+{
+  "ok": true,
+  "obra": {
+    "clave": "EY0",
+    "nombre": "EY0 -  REMODELACION RESTAURT HOTEL VALLARTA"
+  },
+  "metricas": {
+    "total_partidas": 5,
+    "total_frentes": 1,
+    "total_insumos_resumen": 1,
+    "presupuesto_real_total": 108.2641,
+    "requisitado_total": 34.5,
+    "comprado_total": 34.5,
+    "por_comprar_total": 0.0
+  },
+  "frentes": [
+    {
+      "id": "1.1",
+      "codigo": "1.1",
+      "nombre": "REMODELACIÓN REST. VALLARTA",
+      "partidas": [
+        {
+          "id": "1.1.1",
+          "codigo": "1.1.1",
+          "nombre": "CIMENTACION",
+          "nivel": 2,
+          "frente": {
+            "id": "1.1",
+            "codigo": "1.1",
+            "nombre": "REMODELACIÓN REST. VALLARTA"
+          },
+          "insumos": [
+            {
+              "clave": "1100002",
+              "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+              "unidad": "M3",
+              "tipo_insumo": "MATERIALES",
+              "ppto": 1.9441,
+              "importe_ppto": 3351.8575,
+              "aditiva": 0,
+              "deductiva": 0,
+              "presupuesto_real": 1.9441,
+              "vigente_tarjetas": 1.9441,
+              "diferencia": 0,
+              "requisitado": 0,
+              "cancelado": 0,
+              "req_sin_autorizar": 0,
+              "comprado": 0,
+              "en_proceso_compra": 0,
+              "recibido": 0,
+              "por_requisitar": 1.9441,
+              "por_comprar": 0,
+              "entradas_oc": 0,
+              "por_recibir": 0,
+              "salidas_consumo": 0,
+              "existencia_cc": 0,
+              "situacion": "OK",
+              "pendiente_suministro": false,
+              "movimientos_superiores": []
+            }
+          ],
+          "faltan_por_suministrar": false,
+          "leyenda": null
+        },
+        {
+          "id": "1.1.11",
+          "codigo": "1.1.11",
+          "nombre": "ALBAÑILERIA",
+          "nivel": 2,
+          "frente": {
+            "id": "1.1",
+            "codigo": "1.1",
+            "nombre": "REMODELACIÓN REST. VALLARTA"
+          },
+          "insumos": [
+            {
+              "clave": "1100002",
+              "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+              "unidad": "M3",
+              "tipo_insumo": "MATERIALES",
+              "ppto": 71.295,
+              "importe_ppto": 122922.5613,
+              "aditiva": 0,
+              "deductiva": 0,
+              "presupuesto_real": 71.295,
+              "vigente_tarjetas": 71.295,
+              "diferencia": 0,
+              "requisitado": 0,
+              "cancelado": 0,
+              "req_sin_autorizar": 0,
+              "comprado": 0,
+              "en_proceso_compra": 0,
+              "recibido": 0,
+              "por_requisitar": 71.295,
+              "por_comprar": 0,
+              "entradas_oc": 0,
+              "por_recibir": 0,
+              "salidas_consumo": 0,
+              "existencia_cc": 0,
+              "situacion": "OK",
+              "pendiente_suministro": false,
+              "movimientos_superiores": []
+            }
+          ],
+          "faltan_por_suministrar": false,
+          "leyenda": null
+        },
+        {
+          "id": "1.1.24",
+          "codigo": "1.1.24",
+          "nombre": "CARCAMO",
+          "nivel": 2,
+          "frente": {
+            "id": "1.1",
+            "codigo": "1.1",
+            "nombre": "REMODELACIÓN REST. VALLARTA"
+          },
+          "insumos": [
+            {
+              "clave": "1100002",
+              "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+              "unidad": "M3",
+              "tipo_insumo": "MATERIALES",
+              "ppto": 0.525,
+              "importe_ppto": 905.1735,
+              "aditiva": 0,
+              "deductiva": 0,
+              "presupuesto_real": 0.525,
+              "vigente_tarjetas": 0.525,
+              "diferencia": 0,
+              "requisitado": 0,
+              "cancelado": 0,
+              "req_sin_autorizar": 0,
+              "comprado": 0,
+              "en_proceso_compra": 0,
+              "recibido": 0,
+              "por_requisitar": 0.525,
+              "por_comprar": 0,
+              "entradas_oc": 0,
+              "por_recibir": 0,
+              "salidas_consumo": 0,
+              "existencia_cc": 0,
+              "situacion": "OK",
+              "pendiente_suministro": false,
+              "movimientos_superiores": []
+            }
+          ],
+          "faltan_por_suministrar": false,
+          "leyenda": null
+        },
+        {
+          "id": "1.1.29",
+          "codigo": "1.1.29",
+          "nombre": "COMPLEMENTOS DE OBRA",
+          "nivel": 2,
+          "frente": {
+            "id": "1.1",
+            "codigo": "1.1",
+            "nombre": "REMODELACIÓN REST. VALLARTA"
+          },
+          "insumos": [
+            {
+              "clave": "1100002",
+              "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+              "unidad": "M3",
+              "tipo_insumo": "MATERIALES",
+              "ppto": 32,
+              "importe_ppto": 55172.48,
+              "aditiva": 0,
+              "deductiva": 0,
+              "presupuesto_real": 32,
+              "vigente_tarjetas": 32,
+              "diferencia": 0,
+              "requisitado": 32,
+              "cancelado": 0,
+              "req_sin_autorizar": 0,
+              "comprado": 32,
+              "en_proceso_compra": 0,
+              "recibido": 0,
+              "por_requisitar": 0,
+              "por_comprar": 0,
+              "entradas_oc": 0,
+              "por_recibir": 32,
+              "salidas_consumo": 0,
+              "existencia_cc": 0,
+              "situacion": "OK",
+              "pendiente_suministro": false,
+              "movimientos_superiores": []
+            }
+          ],
+          "faltan_por_suministrar": false,
+          "leyenda": null
+        },
+        {
+          "id": "1.1.32",
+          "codigo": "1.1.32",
+          "nombre": "BAR EN TERRAZA",
+          "nivel": 2,
+          "frente": {
+            "id": "1.1",
+            "codigo": "1.1",
+            "nombre": "REMODELACIÓN REST. VALLARTA"
+          },
+          "insumos": [
+            {
+              "clave": "1100002",
+              "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+              "unidad": "M3",
+              "tipo_insumo": "MATERIALES",
+              "ppto": 2.5,
+              "importe_ppto": 4310.35,
+              "aditiva": 0,
+              "deductiva": 0,
+              "presupuesto_real": 2.5,
+              "vigente_tarjetas": 2.5,
+              "diferencia": 0,
+              "requisitado": 2.5,
+              "cancelado": 0,
+              "req_sin_autorizar": 0,
+              "comprado": 2.5,
+              "en_proceso_compra": 0,
+              "recibido": 0,
+              "por_requisitar": 0,
+              "por_comprar": 0,
+              "entradas_oc": 0,
+              "por_recibir": 2.5,
+              "salidas_consumo": 0,
+              "existencia_cc": 0,
+              "situacion": "OK",
+              "pendiente_suministro": false,
+              "movimientos_superiores": []
+            }
+          ],
+          "faltan_por_suministrar": false,
+          "leyenda": null
+        }
+      ]
+    }
+  ],
+  "partidas": [
+    {
+      "id": "1.1.1",
+      "codigo": "1.1.1",
+      "nombre": "CIMENTACION",
+      "nivel": 2,
+      "frente": {
+        "id": "1.1",
+        "codigo": "1.1",
+        "nombre": "REMODELACIÓN REST. VALLARTA"
+      },
+      "insumos": [
+        {
+          "clave": "1100002",
+          "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+          "unidad": "M3",
+          "tipo_insumo": "MATERIALES",
+          "ppto": 1.9441,
+          "importe_ppto": 3351.8575,
+          "aditiva": 0,
+          "deductiva": 0,
+          "presupuesto_real": 1.9441,
+          "vigente_tarjetas": 1.9441,
+          "diferencia": 0,
+          "requisitado": 0,
+          "cancelado": 0,
+          "req_sin_autorizar": 0,
+          "comprado": 0,
+          "en_proceso_compra": 0,
+          "recibido": 0,
+          "por_requisitar": 1.9441,
+          "por_comprar": 0,
+          "entradas_oc": 0,
+          "por_recibir": 0,
+          "salidas_consumo": 0,
+          "existencia_cc": 0,
+          "situacion": "OK",
+          "pendiente_suministro": false,
+          "movimientos_superiores": []
+        }
+      ],
+      "faltan_por_suministrar": false,
+      "leyenda": null
+    },
+    {
+      "id": "1.1.11",
+      "codigo": "1.1.11",
+      "nombre": "ALBAÑILERIA",
+      "nivel": 2,
+      "frente": {
+        "id": "1.1",
+        "codigo": "1.1",
+        "nombre": "REMODELACIÓN REST. VALLARTA"
+      },
+      "insumos": [
+        {
+          "clave": "1100002",
+          "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+          "unidad": "M3",
+          "tipo_insumo": "MATERIALES",
+          "ppto": 71.295,
+          "importe_ppto": 122922.5613,
+          "aditiva": 0,
+          "deductiva": 0,
+          "presupuesto_real": 71.295,
+          "vigente_tarjetas": 71.295,
+          "diferencia": 0,
+          "requisitado": 0,
+          "cancelado": 0,
+          "req_sin_autorizar": 0,
+          "comprado": 0,
+          "en_proceso_compra": 0,
+          "recibido": 0,
+          "por_requisitar": 71.295,
+          "por_comprar": 0,
+          "entradas_oc": 0,
+          "por_recibir": 0,
+          "salidas_consumo": 0,
+          "existencia_cc": 0,
+          "situacion": "OK",
+          "pendiente_suministro": false,
+          "movimientos_superiores": []
+        }
+      ],
+      "faltan_por_suministrar": false,
+      "leyenda": null
+    },
+    {
+      "id": "1.1.24",
+      "codigo": "1.1.24",
+      "nombre": "CARCAMO",
+      "nivel": 2,
+      "frente": {
+        "id": "1.1",
+        "codigo": "1.1",
+        "nombre": "REMODELACIÓN REST. VALLARTA"
+      },
+      "insumos": [
+        {
+          "clave": "1100002",
+          "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+          "unidad": "M3",
+          "tipo_insumo": "MATERIALES",
+          "ppto": 0.525,
+          "importe_ppto": 905.1735,
+          "aditiva": 0,
+          "deductiva": 0,
+          "presupuesto_real": 0.525,
+          "vigente_tarjetas": 0.525,
+          "diferencia": 0,
+          "requisitado": 0,
+          "cancelado": 0,
+          "req_sin_autorizar": 0,
+          "comprado": 0,
+          "en_proceso_compra": 0,
+          "recibido": 0,
+          "por_requisitar": 0.525,
+          "por_comprar": 0,
+          "entradas_oc": 0,
+          "por_recibir": 0,
+          "salidas_consumo": 0,
+          "existencia_cc": 0,
+          "situacion": "OK",
+          "pendiente_suministro": false,
+          "movimientos_superiores": []
+        }
+      ],
+      "faltan_por_suministrar": false,
+      "leyenda": null
+    },
+    {
+      "id": "1.1.29",
+      "codigo": "1.1.29",
+      "nombre": "COMPLEMENTOS DE OBRA",
+      "nivel": 2,
+      "frente": {
+        "id": "1.1",
+        "codigo": "1.1",
+        "nombre": "REMODELACIÓN REST. VALLARTA"
+      },
+      "insumos": [
+        {
+          "clave": "1100002",
+          "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+          "unidad": "M3",
+          "tipo_insumo": "MATERIALES",
+          "ppto": 32,
+          "importe_ppto": 55172.48,
+          "aditiva": 0,
+          "deductiva": 0,
+          "presupuesto_real": 32,
+          "vigente_tarjetas": 32,
+          "diferencia": 0,
+          "requisitado": 32,
+          "cancelado": 0,
+          "req_sin_autorizar": 0,
+          "comprado": 32,
+          "en_proceso_compra": 0,
+          "recibido": 0,
+          "por_requisitar": 0,
+          "por_comprar": 0,
+          "entradas_oc": 0,
+          "por_recibir": 32,
+          "salidas_consumo": 0,
+          "existencia_cc": 0,
+          "situacion": "OK",
+          "pendiente_suministro": false,
+          "movimientos_superiores": []
+        }
+      ],
+      "faltan_por_suministrar": false,
+      "leyenda": null
+    },
+    {
+      "id": "1.1.32",
+      "codigo": "1.1.32",
+      "nombre": "BAR EN TERRAZA",
+      "nivel": 2,
+      "frente": {
+        "id": "1.1",
+        "codigo": "1.1",
+        "nombre": "REMODELACIÓN REST. VALLARTA"
+      },
+      "insumos": [
+        {
+          "clave": "1100002",
+          "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+          "unidad": "M3",
+          "tipo_insumo": "MATERIALES",
+          "ppto": 2.5,
+          "importe_ppto": 4310.35,
+          "aditiva": 0,
+          "deductiva": 0,
+          "presupuesto_real": 2.5,
+          "vigente_tarjetas": 2.5,
+          "diferencia": 0,
+          "requisitado": 2.5,
+          "cancelado": 0,
+          "req_sin_autorizar": 0,
+          "comprado": 2.5,
+          "en_proceso_compra": 0,
+          "recibido": 0,
+          "por_requisitar": 0,
+          "por_comprar": 0,
+          "entradas_oc": 0,
+          "por_recibir": 2.5,
+          "salidas_consumo": 0,
+          "existencia_cc": 0,
+          "situacion": "OK",
+          "pendiente_suministro": false,
+          "movimientos_superiores": []
+        }
+      ],
+      "faltan_por_suministrar": false,
+      "leyenda": null
+    }
+  ],
+  "resumen": [
+    {
+      "clave": "1100002",
+      "nombre": "CONCRETO F'C= 150 KG/CM2, DIRECTO  NMX-C-155-ONNCEE",
+      "unidad": "M3",
+      "tipo_insumo": "MATERIALES",
+      "ppto": 108.2641,
+      "importe_ppto": 186662.4223,
+      "aditiva": 0,
+      "deductiva": 0,
+      "presupuesto_real": 108.2641,
+      "vigente_tarjetas": 108.2641,
+      "diferencia": 0,
+      "requisitado": 34.5,
+      "cancelado": 0,
+      "req_sin_autorizar": 0,
+      "comprado": 34.5,
+      "en_proceso_compra": 0,
+      "recibido": 0,
+      "por_requisitar": 73.7641,
+      "por_comprar": 0,
+      "entradas_oc": 0,
+      "por_recibir": 34.5,
+      "salidas_consumo": 0,
+      "existencia_cc": 0,
+      "situacion": "OK",
+      "pendiente_suministro": false,
+      "movimientos_superiores": []
+    }
+  ],
+  "filtros_aplicados": {
+    "obra": "EY0",
+    "insumo": "1100002",
+    "nombre": ""
+  }
+}
