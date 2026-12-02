@@ -108,7 +108,9 @@ class UserPositionService:
                 nombre=nombre,
                 categoria=categoria,
                 padre=padre,
-                guardar_en_produccion=guardar_en_produccion,
+                guardar_en_produccion=False,
+                cerrar_al_terminar=False,
+                headless=False,
                 callback_log=log_callback
             )
 
@@ -116,18 +118,8 @@ class UserPositionService:
                 return
 
             if res.get("ok"):
-                try:
-                    from core.user_service import UserService
-                    UserService.crear_posicion_simple(
-                        clave=clave,
-                        nombre=nombre,
-                        categoria=categoria,
-                        padre=padre
-                    )
-                except Exception as e_sync:
-                    log_callback(f"[Aviso] Posición creada en Aryve, pero falló sync local/Firestore: {e_sync}")
                 cls._estado_actual["ok"] = True
-                cls._estado_actual["mensaje"] = res.get("mensaje", "Posición creada exitosamente.")
+                cls._estado_actual["mensaje"] = res.get("mensaje", "Formulario llenado en Chrome (sin guardar).")
             else:
                 cls._estado_actual["ok"] = False
                 cls._estado_actual["mensaje"] = res.get("error", "Error al procesar posición.")

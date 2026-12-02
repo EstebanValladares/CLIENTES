@@ -393,10 +393,14 @@
 
     /* 10. TABLAS Y HOVERS */
     .theme-light tr:hover,
+    .theme-light div.hover\:bg-slate-800:hover,
     .theme-light div.hover\:bg-slate-800\/80:hover,
     .theme-light div.hover\:bg-slate-800\/50:hover,
     .theme-light button.hover\:bg-slate-800:hover {
       background-color: #f1f5f9 !important;
+    }
+    .theme-light .hover\:text-cyan-300:hover {
+      color: #0369a1 !important;
     }
 
     .theme-light .custom-scrollbar::-webkit-scrollbar-track {
@@ -1289,8 +1293,71 @@
 
   <div id="app" v-cloak class="p-6 max-w-[1700px] mx-auto min-h-screen flex flex-col">
 
+    <!-- PANTALLA DE VERIFICACIÓN DE SESIÓN -->
+    <div v-if="authVerificando" class="flex-1 flex items-center justify-center min-h-[70vh]">
+      <div class="flex flex-col items-center gap-3 text-slate-400">
+        <i class="fa-solid fa-circle-notch fa-spin text-3xl text-indigo-500"></i>
+        <span class="text-sm font-semibold">Verificando sesión...</span>
+      </div>
+    </div>
+
+    <!-- PANTALLA DE LOGIN -->
+    <div v-else-if="!usuarioAutenticado" class="flex-1 flex items-center justify-center min-h-[80vh]">
+      <div class="w-full max-w-md bg-slate-800/90 border border-slate-700/80 rounded-3xl p-8 shadow-2xl">
+        <div class="flex flex-col items-center text-center mb-6">
+          <div class="pantalla-carga-circulo-exterior !w-24 !h-24 !mb-4">
+            <div class="circulo-ojos-interior !w-[74px] !h-[74px]">
+              <img src="/static/img/ojos_crop.png" alt="Centro de Operaciones" class="ojos-animados !w-[60px]" />
+            </div>
+          </div>
+          <h1 class="text-xl font-bold tracking-tight text-white">CENTRO DE OPERACIONES</h1>
+        </div>
+
+        <form @submit.prevent="iniciarSesion" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Usuario / Nombre corto</label>
+            <input type="text"
+                   v-model="loginForm.username"
+                   autocomplete="username"
+                   placeholder="Ej. juan, maria o admin"
+                   class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition">
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1.5 flex-wrap">
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-300">Contraseña</label>
+              <span class="text-[11px] font-medium text-indigo-400">
+                Por defecto: <code class="font-mono font-bold">Velas2026!</code>
+              </span>
+            </div>
+            <input type="password"
+                   v-model="loginForm.password"
+                   autocomplete="current-password"
+                   placeholder="Ingresa tu contraseña"
+                   class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition">
+          </div>
+
+          <div v-if="loginError" class="p-3 rounded-xl bg-rose-950/60 border border-rose-500/40 text-rose-300 text-xs font-semibold flex items-center gap-2">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span>{{ loginError }}</span>
+          </div>
+
+          <button type="submit"
+                  :disabled="loginCargando"
+                  class="w-full py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-500 hover:to-blue-500 text-white font-bold text-sm shadow-lg shadow-indigo-600/30 transition cursor-pointer disabled:opacity-50 flex items-center justify-center gap-2">
+            <i v-if="loginCargando" class="fa-solid fa-circle-notch fa-spin"></i>
+            <i v-else class="fa-solid fa-right-to-bracket"></i>
+            <span>{{ loginCargando ? 'Ingresando...' : 'Iniciar Sesión' }}</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- CONTENIDO DEL DASHBOARD (SOLO USUARIOS AUTENTICADOS) -->
+    <div v-else class="flex flex-col flex-1">
+
     <!-- BANNER DE ACTUALIZACIÓN AUTOMÁTICA PARA COMPAÑEROS (CLIENTES) -->
-    <div v-if="actualizacionDisponibleCliente" 
+    <div v-if="actualizacionDisponibleCliente && !esMaster && !servidorMaster" 
          class="mb-4 p-3.5 rounded-2xl bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500 text-white flex items-center justify-between shadow-xl animate-fade-in border border-cyan-400/30">
       <div class="flex items-center gap-3 min-w-0">
         <div class="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center text-white text-base shrink-0">
@@ -1329,18 +1396,16 @@
           <div>
             <div class="flex items-center gap-2.5 flex-wrap">
               <h1 class="text-2xl font-bold tracking-tight text-white">CENTRO DE OPERACIONES</h1>
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                In-Memory Cache O(1)
-              </span>
             </div>
             <p class="text-sm text-slate-400 mt-0.5">Grupo Velas • Aryve & Enkontrol Solutions</p>
           </div>
         </div>
       </div>
 
+      <!-- CONTENEDOR DERECHO DEL HEADER: ACCIONES DE VISTA + MODO CLARO/OSCURO -->
+      <div class="flex items-center gap-2.5 w-full lg:w-auto flex-wrap lg:justify-end">
       <!-- BOTÓN RÁPIDO DE ACTUALIZAR PARA EQUIPO/CLIENTE -->
-      <div v-if="!esMaster" class="flex items-center gap-2.5">
+      <div v-if="!esMaster && !servidorMaster" class="flex items-center gap-2.5">
         <button @click="ejecutarActualizacionCliente" :disabled="actualizandoSistema"
                 class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 shadow-lg shadow-indigo-600/25 transition cursor-pointer"
                 title="Descargar la versión más reciente publicada en GitHub">
@@ -1364,34 +1429,7 @@
           <i class="fa-solid fa-cloud-arrow-down" :class="{'fa-bounce': sincronizandoAryve}"></i>
           <span>{{ sincronizandoAryve ? 'Sincronizando...' : 'Sincronizar Aryve' }}</span>
         </button>
-
-
-
-        <button @click="cargarUsuarios" 
-                class="p-2.5 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-xl text-slate-300 hover:text-white transition cursor-pointer" 
-                title="Actualizar Datos">
-          <i class="fa-solid fa-rotate" :class="{'fa-spin': cargando}"></i>
-        </button>
       </div>
-
-      <!-- BOTONES DE ACCIÓN PARA LA VISTA PROYECTOS -->
-      <div v-else-if="vistaActiva === 'PROYECTOS'" class="flex items-center gap-2.5 w-full lg:w-auto flex-wrap">
-        <button @click="iniciarDepuracionPermisos" 
-                :disabled="ejecutandoDepuracion"
-                class="bg-emerald-600 hover:bg-emerald-500 disabled:bg-slate-800 disabled:text-slate-500 text-white px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 shadow-lg shadow-emerald-600/25 transition cursor-pointer">
-          <i v-if="ejecutandoDepuracion" class="fa-solid fa-circle-notch fa-spin"></i>
-          <i v-else class="fa-solid fa-play"></i>
-          <span>{{ ejecutandoDepuracion ? 'Depurando...' : 'Comenzar Depuración' }}</span>
-        </button>
-
-        <button @click="cargarPermisos" 
-                class="p-2.5 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-xl text-slate-300 hover:text-white transition cursor-pointer" 
-                title="Actualizar Permisos">
-          <i class="fa-solid fa-rotate"></i>
-        </button>
-      </div>
-
-      
 
       <!-- BOTONES DE ACCIÓN PARA LA VISTA PROVEEDORES & CONTRATISTAS -->
       <div v-else-if="vistaActiva === 'PROV_CONTRA'" class="flex items-center gap-2.5 w-full lg:w-auto flex-wrap">
@@ -1427,30 +1465,12 @@
 
       <!-- BOTONES DE ACCIÓN PARA LA VISTA OBRAS -->
       <div v-else-if="vistaActiva === 'OBRAS'" class="flex items-center gap-2.5 w-full lg:w-auto flex-wrap">
-        <div class="hidden md:flex items-center gap-2 bg-slate-800/80 border border-slate-700/80 px-3 py-1.5 rounded-xl text-xs font-mono text-slate-300">
-          <span class="text-indigo-400 font-bold">{{ metricasObras.total_obras || obrasCatalogo.length }}</span> Obras
-          <span class="text-slate-600">•</span>
-          <span class="text-blue-400 font-bold">{{ (metricasObras.total_frentes || 0).toLocaleString() }}</span> Frentes
-          <span class="text-slate-600">•</span>
-          <span class="text-emerald-400 font-bold">{{ (metricasObras.total_partidas || 0).toLocaleString() }}</span> Partidas
-          <span class="text-slate-600">•</span>
-          <span class="text-cyan-400 font-bold">{{ (metricasObras.total_tarjetas || 0).toLocaleString() }}</span> Tarjetas
-        </div>
-
         <button @click="sincronizarObrasAryve" 
                 :disabled="sincronizandoObras"
                 class="bg-cyan-600/20 hover:bg-cyan-600/30 border border-cyan-500/40 text-cyan-300 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition cursor-pointer disabled:opacity-50" 
                 title="Sincronizar en vivo desde Aryve y actualizar Firebase Firestore">
           <i class="fa-solid fa-cloud-arrow-down" :class="{'fa-bounce': sincronizandoObras}"></i>
           <span>{{ sincronizandoObras ? 'Sincronizando...' : 'Sincronizar Aryve & Nube' }}</span>
-        </button>
-
-        <button @click="recargarObras" 
-                :disabled="cargandoObras"
-                class="bg-indigo-600/20 hover:bg-indigo-600/30 border border-indigo-500/40 text-indigo-300 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition cursor-pointer disabled:opacity-50" 
-                title="Recargar Obras en memoria RAM">
-          <i class="fa-solid fa-rotate text-xs" :class="{'fa-spin': cargandoObras}"></i>
-          <span>{{ cargandoObras ? 'Recargando...' : 'Recargar Caché' }}</span>
         </button>
       </div>
 
@@ -1512,18 +1532,10 @@
         </button>
       </div>
 
-    </header>
-
-    <!-- BARRA NAVEGADORA DE VISTAS (DOCK EXPANDIBLE ESTILO VISION / BUBBLE) -->
-    <nav class="flex items-center justify-between gap-3 my-5 border-b border-slate-700/80 pb-4 flex-wrap">
-      
-      <!-- CONTENEDOR DOCK FLOTANTE DE VISTAS -->
-      <!-- INCLUDE: views/navegacion_vistas.html -->
-
       <!-- BOTÓN SWITCH MODO CLARO / OSCURO (CON PERSISTENCIA LOCALSTORAGE) -->
       <button @click="toggleTema" 
               type="button"
-              class="ml-auto px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition flex items-center gap-2 border shadow-sm cursor-pointer select-none"
+              class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition flex items-center gap-2 border shadow-sm cursor-pointer select-none"
               :class="temaActual === 'claro' 
                 ? 'bg-amber-500/20 text-amber-800 border-amber-400 hover:bg-amber-500/30 shadow-amber-500/10' 
                 : 'bg-slate-800 text-amber-400 border-slate-700 hover:bg-slate-750 hover:text-amber-300'"
@@ -1532,12 +1544,40 @@
         <span>{{ temaActual === 'claro' ? 'Modo Claro' : 'Modo Oscuro' }}</span>
       </button>
 
+      <!-- BOTÓN GESTIÓN DE ACCESOS (SOLO MASTER) -->
+      <button v-if="usuarioAutenticado && usuarioAutenticado.rol === 'master'"
+              @click="abrirModalAccesos"
+              type="button"
+              class="px-3.5 py-2.5 rounded-xl text-xs font-bold bg-indigo-600/20 hover:bg-indigo-600/30 border border-indigo-500/40 text-indigo-300 transition flex items-center gap-1.5 cursor-pointer"
+              title="Administrar usuarios y accesos al dashboard">
+        <i class="fa-solid fa-user-shield"></i>
+        <span>Accesos</span>
+      </button>
+
+      <!-- BOTÓN CERRAR SESIÓN -->
+      <button @click="cerrarSesion"
+              type="button"
+              class="px-3.5 py-2.5 rounded-xl text-xs font-bold bg-slate-800 hover:bg-rose-950/60 border border-slate-700 hover:border-rose-500/40 text-slate-300 hover:text-rose-300 transition flex items-center gap-1.5 cursor-pointer"
+              :title="'Sesión: ' + (usuarioAutenticado ? (usuarioAutenticado.nombre || usuarioAutenticado.username) : '')">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span>Salir</span>
+      </button>
+      </div>
+
+    </header>
+
+    <!-- BARRA NAVEGADORA DE VISTAS (DOCK EXPANDIBLE ESTILO VISION / BUBBLE) -->
+    <nav class="flex items-center justify-between gap-3 my-5 border-b border-slate-700/80 pb-4 flex-wrap">
+      
+      <!-- CONTENEDOR DOCK FLOTANTE DE VISTAS -->
+      <!-- INCLUDE: views/navegacion_vistas.html -->
+
     </nav>
 
     <!-- ======================================================== -->
     <!-- TORRE DE CONTROL: SALUD DE PROYECTOS (FIJA EN TODAS LAS VISTAS) -->
     <!-- ======================================================== -->
-    <section v-if="proyectosTorre && proyectosTorre.length > 0" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mb-6">
+    <section v-if="usuarioAutenticado && usuarioAutenticado.rol === 'master' && proyectosTorre && proyectosTorre.length > 0" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mb-6">
       <div v-for="proyecto in proyectosTorre" :key="proyecto.id"
            class="bg-slate-800/90 border p-5 rounded-2xl shadow-md transition flex flex-col justify-between"
            :class="proyecto.desactualizado ? 'border-amber-500/60 shadow-amber-500/10' : 'border-slate-700/80 hover:border-slate-600'">
@@ -2334,11 +2374,103 @@
       </div>
     </div>
 
+    <!-- MODAL GESTIÓN DE ACCESOS AL DASHBOARD (SOLO MASTER) -->
+    <div v-if="modalAccesosVisible && usuarioAutenticado && usuarioAutenticado.rol === 'master'"
+         class="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+      <div class="w-full max-w-2xl bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[88vh]">
+        <div class="px-6 py-4 border-b border-slate-800 flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <i class="fa-solid fa-user-shield text-indigo-400"></i>
+            <h3 class="text-sm font-bold uppercase tracking-wider text-white">Gestión de Accesos al Servidor</h3>
+          </div>
+          <button @click="modalAccesosVisible = false" class="text-slate-400 hover:text-white p-1 cursor-pointer">
+            <i class="fa-solid fa-xmark text-base"></i>
+          </button>
+        </div>
+
+        <div class="p-6 space-y-5 overflow-y-auto">
+          <!-- Formulario Nuevo Usuario -->
+          <form @submit.prevent="crearNuevoAcceso" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 bg-slate-800/60 border border-slate-700/80 p-4 rounded-xl">
+            <div class="sm:col-span-3">
+              <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Usuario</label>
+              <input type="text" v-model="nuevoAcceso.username" placeholder="ej. juan" required
+                     class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-100 focus:outline-none focus:border-indigo-500">
+            </div>
+            <div class="sm:col-span-3">
+              <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Nombre</label>
+              <input type="text" v-model="nuevoAcceso.nombre" placeholder="Nombre visible"
+                     class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-100 focus:outline-none focus:border-indigo-500">
+            </div>
+            <div class="sm:col-span-3">
+              <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Contraseña</label>
+              <input type="password" v-model="nuevoAcceso.password" placeholder="Mín. 4 chars" required
+                     class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-100 focus:outline-none focus:border-indigo-500">
+            </div>
+            <div class="sm:col-span-3 flex flex-col justify-end">
+              <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Rol</label>
+              <div class="flex gap-1.5">
+                <select v-model="nuevoAcceso.rol"
+                        class="flex-1 bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-xs text-slate-100 focus:outline-none focus:border-indigo-500">
+                  <option value="cliente">Cliente</option>
+                  <option value="master">Master</option>
+                </select>
+                <button type="submit"
+                        class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold cursor-pointer transition">
+                  Crear
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <div v-if="errorAcceso" class="p-2.5 rounded-xl bg-rose-950/60 border border-rose-500/40 text-rose-300 text-xs font-semibold">
+            {{ errorAcceso }}
+          </div>
+
+          <!-- Lista de Usuarios -->
+          <div class="border border-slate-800 rounded-xl overflow-hidden divide-y divide-slate-800">
+            <div v-for="u in listaAccesos" :key="u.id"
+                 class="px-4 py-3 flex items-center justify-between gap-3 bg-slate-900/60 text-xs">
+              <div>
+                <div class="font-bold text-slate-100 flex items-center gap-2">
+                  <span>{{ u.nombre }}</span>
+                  <span class="font-mono text-[11px] text-slate-400">({{ u.username }})</span>
+                  <span v-if="!u.activo" class="px-2 py-0.5 rounded-full text-[10px] bg-rose-500/15 text-rose-300 border border-rose-500/30">Inactivo</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <select :value="u.rol"
+                        @change="cambiarRolAcceso(u, $event.target.value)"
+                        :disabled="u.id === usuarioAutenticado.id"
+                        class="bg-slate-800 border border-slate-700 rounded-lg px-2 py-1 text-[11px] text-slate-200 disabled:opacity-50">
+                  <option value="cliente">Cliente (sin tarjetas)</option>
+                  <option value="master">Master (con tarjetas)</option>
+                </select>
+                <button v-if="u.id !== usuarioAutenticado.id"
+                        @click="toggleActivoAcceso(u)"
+                        class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border cursor-pointer transition"
+                        :class="u.activo ? 'bg-amber-500/15 border-amber-500/30 text-amber-300' : 'bg-emerald-500/15 border-emerald-500/30 text-emerald-300'">
+                  {{ u.activo ? 'Desactivar' : 'Activar' }}
+                </button>
+                <button v-if="u.id !== usuarioAutenticado.id"
+                        @click="eliminarAcceso(u)"
+                        class="px-2 py-1 rounded-lg text-[11px] bg-rose-500/15 hover:bg-rose-500/30 border border-rose-500/30 text-rose-300 cursor-pointer transition"
+                        title="Eliminar acceso">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    </div><!-- Fin contenido autenticado -->
+
 </div>
 <!-- Módulos de Vistas -->
-<script src="/static/js/modules/proyectos.js?v=20261120_1527"></script>
-<script src="/static/js/modules/usuarios.js?v=20261120_1436"></script>
-<script src="/static/js/modules/obras.js?v=20261120_1436"></script>
+<script src="/static/js/modules/proyectos.js?v=20261130_1135"></script>
+<script src="/static/js/modules/usuarios.js?v=20261201_1120"></script>
+<script src="/static/js/modules/obras.js?v=20261130_1135"></script>
 <script src="/static/js/modules/mapeo.js?v=20261120_1436"></script>
 <script src="/static/js/modules/escalatorias.js?v=20261120_1436"></script>
 <script src="/static/js/modules/consultas_flotantes.js?v=20261120_1436"></script>
@@ -2346,12 +2478,8 @@
 <script src="/static/js/modules/ek9_ek10.js?v=20261127_1315"></script>
 <script src="/static/js/modules/orden_compra.js?v=20261130_0900"></script>
 <script src="/static/js/modules/proveedores_contratistas.js?v=20261120_1436"></script>
-<!-- KHIARA: COMPAÑERA FELINA INTERACTIVA (RIVE ANIMATION) -->
-<script src="https://unpkg.com/@rive-app/canvas@2.9.1"></script>
-<script>window.KHIARA_SERVER_URL = '';</script>
-<script src="/static/js/khiara_widget.js?v=20261120_1436"></script>
 <!-- Orquestador Principal -->
-<script src="/static/js/app.js?v=20261120_1527"></script>
+<script src="/static/js/app.js?v=20261130_1135"></script>
 
 </body>
 </html>

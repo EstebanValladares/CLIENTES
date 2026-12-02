@@ -8,17 +8,13 @@ import urllib.request
 import urllib.error
 import subprocess
 import re
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse, JSONResponse, HTMLResponse
 
-from api.routes import usuarios, bots, operaciones, obras, proveedores_contratistas, chat, mapeo, escalatorias, oc_contratos, ek9_ek10, orden_compra
-try:
-    from api.routes import khiara
-except ImportError as exc:
-    khiara = None
-    print(f"[AVISO] Modulo KHIARA omitido al iniciar: {exc}")
+from api.routes import auth, usuarios, bots, operaciones, obras, proveedores_contratistas, chat, mapeo, escalatorias, oc_contratos, ek9_ek10, orden_compra
+from core.auth_service import SESSION_COOKIE_NAME, init_auth_db, verificar_token_sesion
 from core.user_service import UserService
 from core.daemon_oc_service import iniciar_demonio_oc, forzar_sincronizacion_ahora
 from core.auto_publisher import iniciar_auto_publisher
@@ -40,7 +36,21 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+@app.middleware("http")
+async def auth_middleware(request: Request, call_next):
+    path = request.url.path
+    if path.startswith("/api/"):
+        rutas_publicas = ("/api/auth/login", "/api/auth/logout", "/api/auth/me")
+        token = request.cookies.get(SESSION_COOKIE_NAME)
+        user = verificar_token_sesion(token)
+        if user:
+            request.state.user = user
+        elif path not in rutas_publicas:
+            return JSONResponse(status_code=401, content={"detail": "Sesión no iniciada o expirada."})
+    return await call_next(request)
+
 # Registrar rutas de dominio
+app.include_router(auth.router)
 app.include_router(usuarios.router)
 app.include_router(bots.router)
 app.include_router(operaciones.router)
@@ -49,8 +59,6 @@ app.include_router(proveedores_contratistas.router)
 app.include_router(chat.router)
 app.include_router(mapeo.router)
 app.include_router(escalatorias.router)
-if khiara is not None:
-    app.include_router(khiara.router)
 app.include_router(oc_contratos.router)
 app.include_router(ek9_ek10.router)
 app.include_router(orden_compra.router)
@@ -269,6 +277,7 @@ def _sondear_telemetria_oc():
 
 @app.on_event("startup")
 def startup_event():
+    init_auth_db()
     # Solo ejecutar demonio de OC si estamos en el entorno MASTER
     if es_modo_master():
         iniciar_demonio_oc(intervalo_segundos=60)
@@ -290,12 +299,14 @@ def sync_oc_manual():
     return res
 
 @app.get("/api/torre/proyectos")
-def obtener_proyectos_torre():
+def obtener_proyectos_torre(request: Request):
     """
     Torre de Control: Devuelve al instante el estado de la telemetría
-    SOLO en MODO MASTER. En la versión de CLIENTES (Equipo) retorna lista vacía [].
+    SOLO para usuarios con rol 'master' en entorno MASTER.
+    Los usuarios con rol 'cliente' reciben lista vacía [].
     """
-    if not es_modo_master():
+    user = getattr(request.state, "user", None)
+    if not es_modo_master() or not user or user.get("rol") != "master":
         return []
     with _lock_torre:
         oc = dict(_estado_torre_cache)
@@ -305,6 +316,54 @@ def obtener_proyectos_torre():
 # Servir Frontend (Vue)
 STATIC_DIR = os.path.join(os.path.dirname(__file__), "..", "vue")
 app.mount("/static", StaticFiles(directory=os.path.join(STATIC_DIR, "static")), name="static")
+
+_html_cache_lock = threading.Lock()
+_html_cache_content = None
+_html_cache_mtime = 0.0
+
+
+def _obtener_max_mtime_html() -> float:
+    max_t = 0.0
+    for root, _, files in os.walk(STATIC_DIR):
+        for fname in files:
+            if fname.endswith(".html"):
+                try:
+                    t = os.path.getmtime(os.path.join(root, fname))
+                    if t > max_t:
+                        max_t = t
+                except OSError:
+                    pass
+    return max_t
+
+
+def _ensamblar_index_html(index_file: str) -> str:
+    global _html_cache_content, _html_cache_mtime
+    max_t = _obtener_max_mtime_html()
+    with _html_cache_lock:
+        if _html_cache_content is not None and max_t <= _html_cache_mtime:
+            return _html_cache_content
+
+        with open(index_file, "r", encoding="utf-8") as f:
+            html = f.read()
+
+        def _resolver_include(match):
+            rel_path = match.group(1).strip()
+            target_file = os.path.join(STATIC_DIR, rel_path.replace("/", os.sep))
+            if os.path.exists(target_file):
+                with open(target_file, "r", encoding="utf-8") as inc_f:
+                    return inc_f.read()
+            return match.group(0)
+
+        for _ in range(3):
+            if "<!-- INCLUDE:" in html:
+                html = re.sub(r'<!--\s*INCLUDE:\s*([^\s>]+)\s*-->', _resolver_include, html)
+            else:
+                break
+
+        _html_cache_content = html
+        _html_cache_mtime = max_t
+        return html
+
 
 @app.get("/")
 @app.get("/{full_path:path}")
@@ -316,24 +375,7 @@ def servir_frontend(full_path: str = ""):
         return JSONResponse(status_code=404, content={"mensaje": "Frontend no encontrado"})
 
     try:
-        with open(index_file, "r", encoding="utf-8") as f:
-            html = f.read()
-
-        # Ensamblador de Vistas Modulares: <!-- INCLUDE: views/archivo.html -->
-        def _resolver_include(match):
-            rel_path = match.group(1).strip()
-            target_file = os.path.join(STATIC_DIR, rel_path.replace("/", os.sep))
-            if os.path.exists(target_file):
-                with open(target_file, "r", encoding="utf-8") as inc_f:
-                    return inc_f.read()
-            return match.group(0)
-
-        # Ensamblador recursivo de Vistas Modulares: <!-- INCLUDE: views/archivo.html -->
-        for _ in range(3):
-            if "<!-- INCLUDE:" in html:
-                html = re.sub(r'<!--\s*INCLUDE:\s*([^\s>]+)\s*-->', _resolver_include, html)
-            else:
-                break
+        html = _ensamblar_index_html(index_file)
         return HTMLResponse(content=html, media_type="text/html")
     except Exception:
         return FileResponse(index_file)

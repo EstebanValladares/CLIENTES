@@ -41,7 +41,24 @@ createApp({
 
     // NAVEGACIÓN DE VISTAS (USUARIOS / PROYECTOS)
     const esMaster = ref(false);
+    const servidorMaster = ref(false);
     const vistaActiva = ref('USUARIOS');
+
+    // ==========================================
+    // AUTENTICACIÓN Y CONTROL DE ACCESOS POR ROL
+    // ==========================================
+    const authVerificando = ref(true);
+    const usuarioAutenticado = ref(null);
+    const loginForm = ref({ username: '', password: '' });
+    const loginError = ref('');
+    const loginCargando = ref(false);
+
+    const modalAccesosVisible = ref(false);
+    const listaAccesos = ref([]);
+    const cargandoAccesos = ref(false);
+    const nuevoAcceso = ref({ username: '', nombre: '', password: '', rol: 'cliente' });
+    const errorAcceso = ref('');
+    let datosInicializados = false;
 
     // NAVEGACIÓN ENTRE VISTAS
     const cambiarVista = (vista) => {
@@ -93,8 +110,14 @@ createApp({
       formCreacionPosicion,
       calculandoClave,
       dropdownNombreAbierto,
+      dropdownNombreArriba,
+      abrirDropdownNombre,
+      cerrarDropdownNombre,
       filtroNombre,
       dropdownCategoriaAbierto,
+      dropdownCategoriaArriba,
+      abrirDropdownCategoria,
+      cerrarDropdownCategoria,
       filtroCategoria,
       guardandoPosicionSimple,
       resultadoCreacionPosicion,
@@ -119,7 +142,6 @@ createApp({
       reiniciarCreacionSelenium,
       cargarMetaPosiciones,
       calcularSiguienteClave,
-      recalcularPosicionesEnkontrol,
       estadoPosicionBot,
       iniciarCreacionPosicionSelenium,
       detenerCreacionPosicionSelenium,
@@ -220,7 +242,6 @@ createApp({
       obrasFiltradas,
       ordenesCompraPorFolio,
       partidasExpandidas,
-      recargarObras,
       reparandoPresupuesto,
       reporteInsumos,
       resultadoIrAObra,
@@ -413,9 +434,9 @@ createApp({
         if (res.ok) {
           const data = await res.json();
           esMaster.value = !!data.es_master;
-          if (!esMaster.value) {
+          servidorMaster.value = !!data.servidor_master;
+          if (!esMaster.value && !servidorMaster.value) {
             verificarActualizacionCliente();
-            // Polling periódico para detectar nuevas versiones en clientes cada 30 segundos
             setInterval(verificarActualizacionCliente, 30000);
             window.addEventListener('focus', () => {
               verificarActualizacionCliente();
@@ -424,9 +445,9 @@ createApp({
         }
       } catch (e) {
         esMaster.value = false;
+        servidorMaster.value = false;
       }
     };
-    cargarEntorno();
 
     const publicandoCliente = ref(false);
     const publicarVersionCliente = async () => {
@@ -471,6 +492,10 @@ createApp({
     const proyectosTorre = ref([]);
 
     const cargarProyectosTorre = async () => {
+      if (!usuarioAutenticado.value || usuarioAutenticado.value.rol !== 'master') {
+        proyectosTorre.value = [];
+        return;
+      }
       try {
         const res = await fetch('/api/torre/proyectos');
         if (res.ok) {
@@ -639,7 +664,7 @@ createApp({
       },
       {
         id: 'PROYECTOS',
-        nombre: 'Permisos Proyectos',
+        nombre: 'Proyectos',
         icono: 'fa-solid fa-diagram-project',
         badge: (permisosObras?.value?.length || 0) + ' obras'
       },
@@ -683,21 +708,16 @@ createApp({
       }
     };
 
-    onMounted(() => {
-      // 0. Ocultar pantalla de carga en cuanto Vue monte y estabilice el DOM inicial (adaptado al tiempo real de respuesta)
-      nextTick(() => {
-        requestAnimationFrame(() => {
-          ocultarPantallaCarga();
-        });
-      });
-      // Respaldo de seguridad en caso de red lenta
-      setTimeout(ocultarPantallaCarga, 2500);
-
-      // 1. Carga escalonada (Waterfall) para evitar saturación de sockets concurrentes (cuellos de botella)
+    const inicializarDatosDashboard = () => {
+      cargarEntorno();
       cargarMetricas();
       setTimeout(cargarUsuarios, 70);
       setTimeout(cargarPuestos, 150);
-      setTimeout(cargarProyectosTorre, 230);
+      if (usuarioAutenticado.value && usuarioAutenticado.value.rol === 'master') {
+        setTimeout(cargarProyectosTorre, 230);
+      } else {
+        proyectosTorre.value = [];
+      }
 
       // Carga en diferido de vistas secundarias
       setTimeout(cargarPermisos, 350);
@@ -713,25 +733,187 @@ createApp({
       if (typeof ordenCompraModulo.cargarEstadoOrdenCompra === 'function') {
         setTimeout(ordenCompraModulo.cargarEstadoOrdenCompra, 1150);
       }
+      if (typeof inicializarIdentidadChat === 'function') {
+        setTimeout(inicializarIdentidadChat, 250);
+      }
 
-      // 2. Polling inteligente de Torre de Control: solo si la ventana está visible
+      if (datosInicializados) return;
+      datosInicializados = true;
+
+      // 2. Polling inteligente de Torre de Control: solo si es master y ventana visible
       setInterval(() => {
-        if (!document.hidden) {
+        if (!document.hidden && usuarioAutenticado.value && usuarioAutenticado.value.rol === 'master') {
           cargarProyectosTorre();
         }
       }, 6000);
 
       // 4. Page Visibility API: pausa llamadas cuando el usuario minimiza o cambia de ventana
       document.addEventListener('visibilitychange', () => {
-        if (!document.hidden) {
+        if (!document.hidden && usuarioAutenticado.value) {
           if (vistaActiva.value === 'PROV_CONTRA') {
             cargarProvContraRegistros();
           } else if (vistaActiva.value === 'USUARIOS') {
             cargarUsuarios();
           }
-          cargarProyectosTorre();
+          if (usuarioAutenticado.value.rol === 'master') {
+            cargarProyectosTorre();
+          }
         }
       });
+    };
+
+    const verificarSesion = async () => {
+      authVerificando.value = true;
+      try {
+        const res = await fetch('/api/auth/me');
+        if (res.ok) {
+          const data = await res.json();
+          usuarioAutenticado.value = data.user || null;
+          if (usuarioAutenticado.value) {
+            inicializarDatosDashboard();
+          }
+        } else {
+          usuarioAutenticado.value = null;
+        }
+      } catch (e) {
+        usuarioAutenticado.value = null;
+      } finally {
+        authVerificando.value = false;
+      }
+    };
+
+    const iniciarSesion = async () => {
+      loginError.value = '';
+      if (!loginForm.value.username.trim() || !loginForm.value.password) {
+        loginError.value = 'Ingresa tu usuario y contraseña.';
+        return;
+      }
+      loginCargando.value = true;
+      try {
+        const res = await fetch('/api/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            username: loginForm.value.username.trim(),
+            password: loginForm.value.password
+          })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          loginError.value = data.detail || 'Credenciales incorrectas.';
+          return;
+        }
+        usuarioAutenticado.value = data.user;
+        loginForm.value.password = '';
+        inicializarDatosDashboard();
+      } catch (e) {
+        loginError.value = 'No se pudo conectar con el servidor.';
+      } finally {
+        loginCargando.value = false;
+      }
+    };
+
+    const cerrarSesion = async () => {
+      try {
+        await fetch('/api/auth/logout', { method: 'POST' });
+      } catch (e) {}
+      usuarioAutenticado.value = null;
+      esMaster.value = false;
+      proyectosTorre.value = [];
+      modalAccesosVisible.value = false;
+      loginError.value = '';
+    };
+
+    const cargarListaAccesos = async () => {
+      cargandoAccesos.value = true;
+      errorAcceso.value = '';
+      try {
+        const res = await fetch('/api/auth/usuarios');
+        const data = await res.json().catch(() => ({}));
+        if (res.ok) {
+          listaAccesos.value = data.usuarios || [];
+        } else {
+          errorAcceso.value = data.detail || 'Error al cargar usuarios.';
+        }
+      } catch (e) {
+        errorAcceso.value = 'Error de conexión al cargar usuarios.';
+      } finally {
+        cargandoAccesos.value = false;
+      }
+    };
+
+    const abrirModalAccesos = () => {
+      modalAccesosVisible.value = true;
+      cargarListaAccesos();
+    };
+
+    const crearNuevoAcceso = async () => {
+      errorAcceso.value = '';
+      try {
+        const res = await fetch('/api/auth/usuarios', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(nuevoAcceso.value)
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          errorAcceso.value = data.detail || 'No se pudo crear el usuario.';
+          return;
+        }
+        nuevoAcceso.value = { username: '', nombre: '', password: '', rol: 'cliente' };
+        await cargarListaAccesos();
+      } catch (e) {
+        errorAcceso.value = 'Error de red al crear usuario.';
+      }
+    };
+
+    const toggleActivoAcceso = async (u) => {
+      try {
+        await fetch(`/api/auth/usuarios/${u.id}`, {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ activo: !u.activo })
+        });
+        await cargarListaAccesos();
+      } catch (e) {}
+    };
+
+    const cambiarRolAcceso = async (u, nuevoRol) => {
+      try {
+        await fetch(`/api/auth/usuarios/${u.id}`, {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ rol: nuevoRol })
+        });
+        await cargarListaAccesos();
+      } catch (e) {}
+    };
+
+    const eliminarAcceso = async (u) => {
+      if (!confirm(`¿Eliminar el acceso de ${u.username}?`)) return;
+      errorAcceso.value = '';
+      try {
+        const res = await fetch(`/api/auth/usuarios/${u.id}`, { method: 'DELETE' });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          errorAcceso.value = data.detail || 'No se pudo eliminar.';
+          return;
+        }
+        await cargarListaAccesos();
+      } catch (e) {}
+    };
+
+    onMounted(() => {
+      // 0. Ocultar pantalla de carga en cuanto Vue monte y estabilice el DOM inicial
+      nextTick(() => {
+        requestAnimationFrame(() => {
+          ocultarPantallaCarga();
+        });
+      });
+      setTimeout(ocultarPantallaCarga, 2500);
+
+      // Verificar sesión activa antes de cargar datos protegidos
+      verificarSesion();
 
       // 5. Cerrar chat flotante cómodamente con la tecla Escape
       window.addEventListener('keydown', (e) => {
@@ -859,7 +1041,7 @@ createApp({
       } catch (e) {}
     };
 
-    inicializarIdentidadChat();
+    // La identidad del chat se inicializa tras autenticar en inicializarDatosDashboard()
 
     const chatTotalNoLeidos = computed(() => {
       let tot = (chatResumen.value.general && chatResumen.value.general.no_leidos) || 0;
@@ -1419,6 +1601,7 @@ createApp({
 
     // Polling periodico ligero
     setInterval(() => {
+      if (!usuarioAutenticado.value) return;
       cargarPresenciaYResumen();
       cargarConversaciones();
       if (chatAbierto.value && !chatMinimizado.value && conversacionAbierta.value) {
@@ -1544,7 +1727,6 @@ createApp({
       togglePartida,
       expandirTodoArbol,
       colapsarTodoArbol,
-      recargarObras,
       sincronizandoObras,
       sincronizarObrasAryve,
 
@@ -1572,7 +1754,25 @@ createApp({
       verMovimientos,
       cerrarModalMovimientos,
       suministrarInsumosObra,
-            esMaster,
+      esMaster,
+      servidorMaster,
+      authVerificando,
+      usuarioAutenticado,
+      loginForm,
+      loginError,
+      loginCargando,
+      iniciarSesion,
+      cerrarSesion,
+      modalAccesosVisible,
+      listaAccesos,
+      cargandoAccesos,
+      nuevoAcceso,
+      errorAcceso,
+      abrirModalAccesos,
+      crearNuevoAcceso,
+      toggleActivoAcceso,
+      cambiarRolAcceso,
+      eliminarAcceso,
 
       // Torre de Control (Proyectos)
       proyectosTorre,
@@ -1798,14 +1998,19 @@ createApp({
       formCreacionPosicion,
       calculandoClave,
       calcularSiguienteClave,
-      recalcularPosicionesEnkontrol,
       estadoPosicionBot,
       iniciarCreacionPosicionSelenium,
       detenerCreacionPosicionSelenium,
       dropdownNombreAbierto,
+      dropdownNombreArriba,
+      abrirDropdownNombre,
+      cerrarDropdownNombre,
       filtroNombre,
       seleccionarNombrePosicion,
       dropdownCategoriaAbierto,
+      dropdownCategoriaArriba,
+      abrirDropdownCategoria,
+      cerrarDropdownCategoria,
       filtroCategoria,
       seleccionarCategoriaPosicion,
       formCreacionPosicion,

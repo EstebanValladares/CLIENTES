@@ -321,19 +321,6 @@
       }
     };
 
-    const recargarObras = async () => {
-      cargandoObras.value = true;
-      cacheArbolesObras.clear();
-      try {
-        await fetch('/api/obras/recargar', { method: 'POST' });
-      } catch (e) {}
-      await cargarCatalogoObras();
-      if (obraSeleccionada.value) {
-        await seleccionarObra(obraSeleccionada.value);
-      }
-      cargandoObras.value = false;
-    };
-
     
     // ========================================================
     // REPARADOR DE PRESUPUESTO KONTROL (BOT ANTI-BLOQUEO OC)
@@ -883,7 +870,6 @@
       obrasFiltradas,
       ordenesCompraPorFolio,
       partidasExpandidas,
-      recargarObras,
       reparandoPresupuesto,
       reporteInsumos,
       resultadoIrAObra,

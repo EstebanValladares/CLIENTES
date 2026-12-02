@@ -71,8 +71,19 @@ def crear_driver(
     if headless:
         opciones.add_argument("--headless=new")
 
-    servicio = Service(obtener_ruta_chromedriver())
-    driver = webdriver.Chrome(service=servicio, options=opciones)
+    try:
+        from core.selenium_guard import aplicar_opciones_servidor, crear_driver_remoto_si_aplica
+        aplicar_opciones_servidor(opciones, forzar_headless=True if headless else None)
+        remoto = crear_driver_remoto_si_aplica(opciones)
+    except Exception:
+        remoto = None
+
+    if remoto is not None:
+        servicio = None
+        driver = remoto
+    else:
+        servicio = Service(obtener_ruta_chromedriver())
+        driver = webdriver.Chrome(service=servicio, options=opciones)
 
     if on_driver_created:
         try:

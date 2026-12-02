@@ -24,6 +24,7 @@ class UserCreationService:
         "ejecutando": False,
         "ok": None,
         "mensaje": "Listo",
+        "id_generado": None,
         "logs": []
     }
     _id_ejecucion = 0
@@ -45,8 +46,9 @@ class UserCreationService:
             cls._estado_actual = {
                 "ejecutando": True,
                 "ok": None,
-                "mensaje": f"Iniciando Selenium para {datos.get('nombre', '').upper()}...",
-                "logs": [f"[{datetime.datetime.now().strftime('%H:%M:%S')}] Tarea enviada al navegador Chrome..."]
+                "mensaje": f"Abriendo Chrome visible para {datos.get('nombre', '').upper()} (sin guardar)...",
+                "id_generado": None,
+                "logs": [f"[{datetime.datetime.now().strftime('%H:%M:%S')}] Abriendo Chrome visible..."]
             }
 
             hilo = threading.Thread(target=cls._worker, args=(datos, guardar_en_produccion, id_local), daemon=True)
@@ -126,13 +128,18 @@ class UserCreationService:
             }
 
             if cls._id_ejecucion == id_local:
-                cls._estado_actual["logs"].append("Abriendo navegador y conectando a Aryve...")
-            
-            ok, msg = ejecutar_alta_usuario(payload, guardar_en_produccion=guardar_en_produccion)
-            
+                cls._estado_actual["logs"].append("Abriendo navegador visible y llenando formulario sin guardar...")
+
+            ok, msg, id_gen = ejecutar_alta_usuario(
+                payload,
+                guardar_en_produccion=False,
+                headless=False,
+            )
+
             if cls._id_ejecucion == id_local:
                 cls._estado_actual["ok"] = ok
                 cls._estado_actual["mensaje"] = msg
+                cls._estado_actual["id_generado"] = id_gen or None
                 cls._estado_actual["logs"].append(f"Resultado final: {msg}")
 
         except Exception as e:
@@ -190,7 +197,11 @@ class UserCreationService:
                 "area": ""
             }
 
-            ok, msg = ejecutar_alta_usuario(payload, guardar_en_produccion=guardar_en_produccion)
+            ok, msg, _ = ejecutar_alta_usuario(
+                payload,
+                guardar_en_produccion=False,
+                headless=False,
+            )
             return ok, msg
         except Exception as e:
             return False, f"Excepción ejecutando Selenium: {str(e)}"

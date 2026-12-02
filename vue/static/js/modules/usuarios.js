@@ -113,6 +113,18 @@
     const calculandoClave = ref(false);
 
     const dropdownNombreAbierto = ref(false);
+    const dropdownNombreArriba = ref(false);
+    const abrirDropdownNombre = (event) => {
+      dropdownCategoriaAbierto.value = false;
+      dropdownNombreAbierto.value = true;
+      if (event && event.target) {
+        const rect = event.target.getBoundingClientRect();
+        dropdownNombreArriba.value = (window.innerHeight - rect.bottom) < 210 && rect.top > 210;
+      }
+    };
+    const cerrarDropdownNombre = () => {
+      setTimeout(() => { dropdownNombreAbierto.value = false; }, 150);
+    };
     const filtroNombre = computed(() => {
       const q = (formCreacionPosicion.value.nombre || '').trim().toLowerCase();
       const lista = metaPosiciones.value.puestos && metaPosiciones.value.puestos.length 
@@ -137,6 +149,18 @@
     };
 
     const dropdownCategoriaAbierto = ref(false);
+    const dropdownCategoriaArriba = ref(false);
+    const abrirDropdownCategoria = (event) => {
+      dropdownNombreAbierto.value = false;
+      dropdownCategoriaAbierto.value = true;
+      if (event && event.target) {
+        const rect = event.target.getBoundingClientRect();
+        dropdownCategoriaArriba.value = (window.innerHeight - rect.bottom) < 210 && rect.top > 210;
+      }
+    };
+    const cerrarDropdownCategoria = () => {
+      setTimeout(() => { dropdownCategoriaAbierto.value = false; }, 150);
+    };
     const filtroCategoria = computed(() => {
       const q = (formCreacionPosicion.value.categoria || '').trim().toLowerCase();
       const lista = metaPosiciones.value.categorias && metaPosiciones.value.categorias.length 
@@ -265,26 +289,6 @@
         }
       } catch (e) {
         console.error('Error al calcular siguiente clave:', e);
-      } finally {
-        setTimeout(() => { calculandoClave.value = false; }, 350);
-      }
-    };
-
-    const recalcularPosicionesEnkontrol = async () => {
-      calculandoClave.value = true;
-      try {
-        const res = await fetch('/api/usuarios/posiciones/recalcular', { method: 'POST' });
-        if (res.ok) {
-          const data = await res.json();
-          metaPosiciones.value = data;
-          formCreacionPosicion.value.clave = data.siguiente_clave || 'POS-1081';
-          alert(`✅ Sincronizado en vivo con Enkontrol:\n\n• Última posición detectada: ${data.ultima_clave}\n• Siguiente consecutiva calculada: ${data.siguiente_clave}`);
-        } else {
-          await calcularSiguienteClave();
-        }
-      } catch (e) {
-        console.error('Error recalculando posiciones:', e);
-        await calcularSiguienteClave();
       } finally {
         setTimeout(() => { calculandoClave.value = false; }, 350);
       }
@@ -495,7 +499,11 @@
           const stRes = await fetch('/api/usuarios/crear/estado');
           const st = await stRes.json();
           if (st.mensaje) {
-            estadoBot.value = { ok: st.ok, msg: st.mensaje };
+            estadoBot.value = {
+              ok: st.ok,
+              msg: st.mensaje,
+              idGenerado: st.id_generado || null
+            };
           }
           if (!st.ejecutando) {
             clearInterval(intervalCreacion);
@@ -518,7 +526,7 @@
         return;
       }
       ejecutandoSelenium.value = true;
-      estadoBot.value = { ok: null, msg: `Iniciando sesión en Aryve y preparando formulario...` };
+      estadoBot.value = { ok: null, msg: 'Abriendo Chrome visible para revisión (sin guardar)...', idGenerado: null };
       try {
         const res = await fetch('/api/usuarios/crear', {
           method: 'POST',
@@ -768,8 +776,14 @@
       formCreacionPosicion,
       calculandoClave,
       dropdownNombreAbierto,
+      dropdownNombreArriba,
+      abrirDropdownNombre,
+      cerrarDropdownNombre,
       filtroNombre,
       dropdownCategoriaAbierto,
+      dropdownCategoriaArriba,
+      abrirDropdownCategoria,
+      cerrarDropdownCategoria,
       filtroCategoria,
       guardandoPosicionSimple,
       resultadoCreacionPosicion,
@@ -794,7 +808,6 @@
       reiniciarCreacionSelenium,
       cargarMetaPosiciones,
       calcularSiguienteClave,
-      recalcularPosicionesEnkontrol,
       estadoPosicionBot,
       iniciarCreacionPosicionSelenium,
       detenerCreacionPosicionSelenium,

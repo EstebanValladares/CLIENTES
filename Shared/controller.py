@@ -6,16 +6,19 @@ import os
 import json
 import urllib.request
 import subprocess
-from fastapi import APIRouter
+from fastapi import APIRouter, Request
 from fastapi.responses import JSONResponse
 from Shared.config import BASE_DIR, META_PATH, es_modo_master
 
 router = APIRouter(tags=["Shared & Sincronización"])
 
 @router.get("/api/entorno")
-def obtener_entorno():
-    """Indica si el Dashboard se ejecuta en Modo Master o en Modo Cliente (Equipo)."""
-    return {"ok": True, "es_master": es_modo_master()}
+def obtener_entorno(request: Request):
+    """Indica si el usuario actual opera en Modo Master o en Modo Cliente."""
+    user = getattr(request.state, "user", None)
+    es_master_servidor = es_modo_master()
+    es_master_usuario = es_master_servidor and (not user or user.get("rol") == "master")
+    return {"ok": True, "es_master": es_master_usuario, "servidor_master": es_master_servidor}
 
 @router.get("/api/sistema/version")
 def obtener_version_sistema():

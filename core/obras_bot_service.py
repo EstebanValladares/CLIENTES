@@ -120,14 +120,22 @@ class ObrasBotService:
         options.add_argument("--disable-notifications")
         options.add_argument("--log-level=3")
 
-        # Intentar con webdriver_manager o ChromeDriver local
         try:
-            from webdriver_manager.chrome import ChromeDriverManager
-            from selenium.webdriver.chrome.service import Service
-            driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=options)
-        except Exception as e_drv:
-            log(f"Aviso con ChromeDriverManager ({e_drv}), intentando Chrome directo...")
-            driver = webdriver.Chrome(options=options)
+            from core.selenium_guard import aplicar_opciones_servidor, crear_driver_remoto_si_aplica
+            aplicar_opciones_servidor(options)
+            driver = crear_driver_remoto_si_aplica(options)
+        except Exception:
+            driver = None
+
+        if driver is None:
+            # Intentar con webdriver_manager o ChromeDriver local
+            try:
+                from webdriver_manager.chrome import ChromeDriverManager
+                from selenium.webdriver.chrome.service import Service
+                driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=options)
+            except Exception as e_drv:
+                log(f"Aviso con ChromeDriverManager ({e_drv}), intentando Chrome directo...")
+                driver = webdriver.Chrome(options=options)
 
         log("Iniciando sesión en Aryve...")
         driver.get(URL_LOGIN)

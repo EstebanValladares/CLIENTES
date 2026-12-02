@@ -611,3 +611,349 @@
 {"fecha": "2026-11-27 17:16:12", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
 {"fecha": "2026-11-27 17:16:14", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
 {"fecha": "2026-11-27 17:16:59", "usuario": "ASESOR DE VENTA REYNOSA", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:03", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:06", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:08", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:11", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:18", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "PROSPECTOS CLIENTES", "nombre_clasificador": "P-PROSPECTO-EDICION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:26", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "PLAZAS", "nombre_clasificador": "TAM", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:33", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-001", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:35", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-002", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:37", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-003", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:40", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-004", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:42", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-005", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:44", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:46", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-007", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:49", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-008", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:51", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-009", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:53", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-010", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:39:56", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-011", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:40:06", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-016", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:40:11", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-019", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:40:23", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "CI", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:40:41", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:40:46", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "EXPEDIENTE INCOMPLETO", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:41:06", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "TipoVivienda.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:41:08", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Etapa.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:41:11", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Frente.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:41:13", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Manzana.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 11:41:15", "usuario": "ASESOR CALL CENTER TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Lote.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:28:52", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:28:54", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:28:57", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:28:59", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:06", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "PROSPECTOS CLIENTES", "nombre_clasificador": "P-PROSPECTO-EDICION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:13", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "PLAZAS", "nombre_clasificador": "JUA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:26", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "CI", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:29", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "V-EDICIONCONPP", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:37", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0001", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:39", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0002", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:41", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0003", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:43", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0004", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:45", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0005", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:49", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:29:57", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "EXPEDIENTE INCOMPLETO", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:00", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "AUTORIZACIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:02", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN EN ESPECIE", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:05", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:12", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Autorizaciones", "nombre_clasificador": "BTN-REENVIO-AUTORIZACION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:19", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Estatus.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:21", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "PorcentajeAvance.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:26", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "TipoVivienda.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:29", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Etapa.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:33", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Frente.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:36", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Manzana.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:30:40", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Lote.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:34:35", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:34:38", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:34:40", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:34:43", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:34:48", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "PROSPECTOS CLIENTES", "nombre_clasificador": "P-PROSPECTO-EDICION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:03", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "CI", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:14", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0002", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:18", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0004", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:20", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0005", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:24", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:32", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "EXPEDIENTE INCOMPLETO", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:34", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "AUTORIZACIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:37", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN EN ESPECIE", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:39", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:47", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Clasificador de Autorizaciones", "nombre_clasificador": "BTN-REENVIO-AUTORIZACION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:54", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Estatus.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:35:56", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "PorcentajeAvance.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:36:00", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "TipoVivienda.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:36:04", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Etapa.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:36:07", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Frente.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:36:11", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Manzana.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 14:36:14", "usuario": "ASESOR CALL CENTER JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Lote.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:04:47", "usuario": "ID #1146", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:04:52", "usuario": "ID #1146", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:05:32", "usuario": "ID #1146", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:06:00", "usuario": "ID #1146", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "TipoVivienda.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:06:03", "usuario": "ID #1146", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Etapa.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:06:06", "usuario": "ID #1146", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Frente.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:06:09", "usuario": "ID #1146", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Manzana.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:06:11", "usuario": "ID #1146", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Lote.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:07:38", "usuario": "ID #1145", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:08:05", "usuario": "ID #1145", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "GI", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:08:22", "usuario": "ID #1145", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:08:29", "usuario": "ID #1145", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "AUTORIZACIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:08:33", "usuario": "ID #1145", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:08:48", "usuario": "ID #1145", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "TipoVivienda.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:08:51", "usuario": "ID #1145", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Etapa.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:08:53", "usuario": "ID #1145", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Frente.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:08:55", "usuario": "ID #1145", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Manzana.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:08:57", "usuario": "ID #1145", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Lote.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:10:45", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:10:47", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:10:50", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:10:52", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:10:58", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "PROSPECTOS CLIENTES", "nombre_clasificador": "P-PROSPECTO-EDICION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:05", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "PLAZAS", "nombre_clasificador": "JUA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:16", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "CI", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:18", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "GI", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:20", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "V-EDICIONCONPP", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:27", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0001", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:29", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0002", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:31", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0003", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:33", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0004", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:35", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0005", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:38", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:45", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "EXPEDIENTE INCOMPLETO", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:50", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN EN ESPECIE", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:52", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:11:58", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Autorizaciones", "nombre_clasificador": "BTN-REENVIO-AUTORIZACION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:12:05", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Estatus.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:12:10", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "TipoVivienda.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:12:13", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Etapa.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:12:16", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Frente.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:12:19", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Manzana.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 15:12:22", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Lote.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:07", "usuario": "ID #1148", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:10", "usuario": "ID #1148", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:24", "usuario": "ID #1148", "tipo_clasificador": "PLAZAS", "nombre_clasificador": "TAM", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:29", "usuario": "ID #1148", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-001", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:31", "usuario": "ID #1148", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-002", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:33", "usuario": "ID #1148", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-003", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:34", "usuario": "ID #1148", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-004", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:36", "usuario": "ID #1148", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-005", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:38", "usuario": "ID #1148", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:40", "usuario": "ID #1148", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-007", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:49:41", "usuario": "ID #1148", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-008", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:50:33", "usuario": "ID #1148", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:50:43", "usuario": "ID #1148", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN EN ESPECIE", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:50:44", "usuario": "ID #1148", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:51:00", "usuario": "ID #1148", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "TipoVivienda.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:51:02", "usuario": "ID #1148", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Etapa.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:51:05", "usuario": "ID #1148", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Frente.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:51:08", "usuario": "ID #1148", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Manzana.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-11-30 16:51:10", "usuario": "ID #1148", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Lote.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:32:46", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-80", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:32:50", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-27", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:32:53", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-03", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:32:56", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-15", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:32:59", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-97", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:02", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-84", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:05", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-18", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:08", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-17", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:11", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-19", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:14", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-02", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:17", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-44", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:20", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-16", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:24", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-42", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:26", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-07", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:30", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-20", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:32", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-13", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:35", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-55", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:39", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-21", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:42", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-29", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:46", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-81", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:49", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-04", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:53", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-88", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:56", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-82", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:33:59", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-46", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:02", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-43", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:05", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-99", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:09", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-25", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:12", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-32", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:15", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-30", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:19", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-31", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:22", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-09", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:26", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-38", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:29", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-33", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:33", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-34", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:36", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-36", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:40", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-37", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:43", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-47", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:47", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-58", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:49", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-49", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:53", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-51", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:55", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-53", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:34:58", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-56", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:02", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-83", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:05", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-83", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:08", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-05", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:11", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-87", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:13", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-85", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:16", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-28", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:19", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-22", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:22", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-45", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:24", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-23", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:27", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-24", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:29", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-48", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:32", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-35", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:34", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-14", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:37", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-40", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:39", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-54", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:42", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-01", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:45", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-57", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:47", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-98", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:49", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-11", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:52", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-10", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:54", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-12", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:56", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-50", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:35:59", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-26", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:01", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "6-08", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:04", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "8-01", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:06", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "3-01", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:08", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "9-01", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:11", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "5-02", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:14", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "5-32", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:16", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "5-31", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:19", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "5-04", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:23", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-37", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:25", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-44", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:28", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-12", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:31", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-13", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:34", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-11", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:36", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-99", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:40", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-96", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:42", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-24", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:45", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-19", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:47", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-15", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:49", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-10", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:52", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-22", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:55", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-42", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:36:59", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-23", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:03", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-03", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:06", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-21", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:09", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-02", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:12", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-41", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:14", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-25", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:16", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-17", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:18", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-16", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:20", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-18", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:23", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-09", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:26", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-20", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:28", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-05", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:31", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-07", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:34", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-14", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:37", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "2-45", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:40", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-37", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:42", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-29", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:45", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-04", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:47", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-18", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:50", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-05", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:52", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-01", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:54", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-12", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:57", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-08", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:37:59", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-10", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:01", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-39", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:04", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-38", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:06", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-40", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:08", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-41", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:11", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-42", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:14", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-98", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:16", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-36", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:18", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-35", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:21", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-28", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:23", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-23", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:26", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-19", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:30", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-97", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:35", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-11", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:38", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-03", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:42", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-33", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:46", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-09", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:50", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-06", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:53", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-14", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:38:57", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-32", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:01", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-90", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:05", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-31", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:08", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-15", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:12", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-16", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:16", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-17", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:20", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-02", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:23", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-27", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:27", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-20", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:31", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-30", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:34", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-21", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:38", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-22", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:41", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-26", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:44", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-25", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:48", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-13", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:51", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-24", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:54", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-34", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:39:58", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "1-07", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:01", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-37", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:05", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-29", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:08", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-04", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:10", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-18", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:12", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-05", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:15", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-01", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:17", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-12", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:20", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-08", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:24", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-10", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:27", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-43", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:30", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-40", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:32", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-02", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:34", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-35", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:37", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-46", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:39", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-28", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:41", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-23", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:45", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-19", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:48", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-11", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:50", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-39", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:53", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-98", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:56", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-03", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:40:59", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-33", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:03", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-09", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:07", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-27", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:12", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-06", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:16", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-14", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:20", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-90", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:23", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-32", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:27", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-31", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:30", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-15", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:33", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-16", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:37", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-17", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:40", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-36", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:43", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-20", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:47", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-30", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:50", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-21", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:54", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-22", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:41:57", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-26", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:01", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-25", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:06", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-42", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:10", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-41", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:15", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-95", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:19", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-96", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:22", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-13", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:26", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-24", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:29", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-34", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:33", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-07", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:37", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "4-45", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:42", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "7-02", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:45", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "7-08", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:49", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "7-09", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 10:42:52", "usuario": "RESIDENTE DE OBRA TAMPICO", "tipo_clasificador": "GRUPO DE INSUMOS", "nombre_clasificador": "7-01", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:35:40", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Autorizaciones", "nombre_clasificador": "BTN-REENVIO-AUTORIZACION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:35:46", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:35:48", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:35:51", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:36:35", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Autorizaciones", "nombre_clasificador": "BTN-REENVIO-AUTORIZACION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:36:42", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:36:44", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:36:47", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:36:49", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:39:41", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-01 16:41:32", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "TODOS", "detalle_error": "No se pudo seleccionar en el desplegable"}

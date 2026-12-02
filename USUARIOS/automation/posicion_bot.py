@@ -51,6 +51,7 @@ def ejecutar_alta_posicion(
     padre: str = "",
     guardar_en_produccion: bool = False,
     cerrar_al_terminar: bool = False,
+    headless: bool = False,
     callback_log: Optional[Callable[[str], None]] = None,
 ) -> Dict[str, Any]:
     """
@@ -86,9 +87,9 @@ def ejecutar_alta_posicion(
 
     driver = None
     try:
-        # 1. Crear navegador Chrome maximizado y desacoplado
-        _emitir_log(callback_log, "Iniciando WebDriver de Chrome...")
-        driver, _ = crear_driver_chrome(detach=True, maximizar=True)
+        # 1. Crear navegador Chrome visible y estático
+        _emitir_log(callback_log, "Abriendo Chrome visible para revisión...")
+        driver, _ = crear_driver_chrome(detach=True, maximizar=True, headless=False)
 
         # 2. Navegar a Aryve e Iniciar sesión
         _emitir_log(callback_log, f"Navegando a Aryve ({ARYVE_BASE_URL})...")
@@ -231,29 +232,8 @@ def ejecutar_alta_posicion(
             else:
                 _emitir_log(callback_log, f"Aviso: No se requirió o no se localizó campo para puesto padre.")
 
-        # 9. Llenado sin guardar (Modo Seguro solicitado por el usuario)
-        if guardar_en_produccion:
-            _emitir_log(callback_log, "Presionando botón Guardar en Aryve...")
-            try:
-                btn_guardar = WebDriverWait(driver, TIMEOUT_MEDIO).until(
-                    EC.element_to_be_clickable((By.XPATH, SELECTORES_POSICION["btn_guardar"]))
-                )
-                btn_guardar.click()
-                time.sleep(3.0)
-                _emitir_log(callback_log, f"✅ Posición {clave} guardada en producción en Aryve Enkontrol.")
-            except Exception as e_save:
-                raise RuntimeError(f"No se pudo completar el guardado en Aryve: {e_save}")
-        else:
-            _emitir_log(callback_log, "🛡️ Modo Llenado Activo: Los campos se llenaron para verificación. NO se guardó en BD.")
-            _emitir_log(callback_log, f"✨ Formulario listo con Clave: {clave}, Nombre: {nombre}. Navegador abierto.")
-
-        # 10. Actualizar catálogo local de puestos
-        try:
-            from core.user_service import UserService
-            UserService.crear_posicion_simple(clave=clave, nombre=nombre, categoria=categoria, padre=padre)
-            _emitir_log(callback_log, f"Catálogo local sincronizado con la clave {clave}.")
-        except Exception as e_loc:
-            _emitir_log(callback_log, f"Nota catálogo local: {e_loc}")
+        # 9. Sin guardado ni escritura local: se queda estático en pantalla
+        _emitir_log(callback_log, f"Campos llenados para {clave} - {nombre}. NO se guardó ni se cerró Chrome.")
 
         return {
             "ok": True,
@@ -261,26 +241,16 @@ def ejecutar_alta_posicion(
             "nombre": nombre,
             "categoria": categoria,
             "padre": padre,
-            "guardado_produccion": guardar_en_produccion,
+            "guardado_produccion": False,
             "url": ARYVE_POSICIONES_NUEVO_URL,
-            "mensaje": f"Selenium completó la navegación y carga de {clave} exitosamente."
+            "mensaje": f"Llenado de {clave} completado en Chrome (sin guardar, ventana abierta)."
         }
 
     except Exception as e:
         err_msg = str(e)
-        _emitir_log(callback_log, f"❌ ERROR en automatización de posición: {err_msg}")
-        registrar_log_usuario({
-            "accion": "CREAR_POSICION_SELENIUM",
-            "clave": clave,
-            "nombre": nombre,
-            "error": err_msg,
-            "traceback": traceback.format_exc()
-        })
+        _emitir_log(callback_log, f"ERROR en automatización de posición: {err_msg}")
         return {"ok": False, "error": err_msg}
 
     finally:
-        if cerrar_al_terminar:
-            _emitir_log(callback_log, "Cerrando navegador...")
-            cerrar_driver_activo()
-        else:
-            _emitir_log(callback_log, "Navegador Chrome mantenido abierto para interacción continua.")
+        # Se deja la ventana de Chrome abierta y estática para inspección
+        _emitir_log(callback_log, "Navegador Chrome mantenido abierto para interacción continua.")

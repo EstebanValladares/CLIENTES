@@ -286,13 +286,24 @@ def seleccionar_opcion_menu(
         ]
 
         opcion = None
-        for xp in xpath_opciones:
-            try:
-                opcion = WebDriverWait(driver, 2.5).until(EC.element_to_be_clickable((By.XPATH, xp)))
-                if opcion:
-                    break
-            except Exception:
-                continue
+        # Verificar si Select2 ya mostró explícitamente "No se encontraron resultados"
+        msg_vacio = driver.find_elements(
+            By.XPATH,
+            "//li[contains(@class, 'select2-results__message') and (contains(., 'No se encontraron') or contains(., 'No results'))]",
+        )
+        if not msg_vacio:
+            for xp in xpath_opciones:
+                try:
+                    opcion = WebDriverWait(driver, 2.0).until(EC.element_to_be_clickable((By.XPATH, xp)))
+                    if opcion:
+                        break
+                except Exception:
+                    if driver.find_elements(
+                        By.XPATH,
+                        "//li[contains(@class, 'select2-results__message') and (contains(., 'No se encontraron') or contains(., 'No results'))]",
+                    ):
+                        break
+                    continue
 
         if not opcion:
             try:

@@ -12,11 +12,8 @@
         <div>
           <h2 class="text-lg font-bold text-white flex items-center gap-2">
             <i class="fa-solid fa-helmet-safety text-indigo-400"></i>
-            <span>Centro de Presupuestos, Insumos & Órdenes de Compra (OCs)</span>
+            <span>Centro de Presupuestos</span>
           </h2>
-          <p class="text-xs text-slate-400 mt-0.5">
-            Exploración ultrarrápida O(1) con desglose en tiempo real: Obra → Frente → Partida → Tarjetas.
-          </p>
         </div>
 
         <div class="flex items-center gap-2 flex-wrap">
@@ -129,10 +126,6 @@
                   </div>
                   <p class="text-[11px] text-slate-400 mt-1 flex items-center gap-2 font-mono flex-wrap">
                     <span>ID: #{{ obraSeleccionada.id_obra }}</span>
-                    <span>•</span>
-                    <span>Presupuesto: {{ obraSeleccionada.clave_presupuesto || 'Oficial' }}</span>
-                    <span>•</span>
-                    <span class="text-emerald-400 font-semibold"><i class="fa-solid fa-circle-check text-[10px]"></i> Conexión en vivo API Aryve</span>
                   </p>
                 </div>
 

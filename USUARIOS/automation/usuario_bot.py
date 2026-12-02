@@ -4,6 +4,7 @@ Coordina:
 1. Alta completa de nuevo usuario (Datos generales, niveles, grupos, clasificadores, verificación QA y guardado).
 2. Asignación directa de clasificadores para usuarios existentes por ID.
 """
+import os
 import re
 import time
 import traceback
@@ -171,47 +172,213 @@ def asignar_clasificadores(
             cancelar_y_cerrar_panel(driver, "CLASIFICADORES")
 
 
-def guardar_usuario_general(driver: Any) -> tuple[bool, str]:
+def guardar_usuario_general(driver: Any) -> tuple[bool, str, str]:
     """Presiona el botón global de guardar usuario y extrae el nuevo ID numérico generado."""
     print("Guardando usuario en producción...")
     try:
-        btn_guardar = WebDriverWait(driver, 10).until(
-            EC.element_to_be_clickable(
-                (By.XPATH, "//button[@id='btnSubmit' or @type='submit' or contains(text(), 'Guardar') or contains(@class, 'btn-guardar')]")
-            )
+        xpath_principal = SELECTORES.get(
+            "btn_guardar_usuario",
+            "//button[contains(@title, 'Guardar') and .//i[contains(@class, 'icon-cloud-upload')]]",
         )
+        xpath_fallback = "//button[contains(@title, 'Guardar') or contains(., 'Guardar') or @id='btnSubmit']"
+        try:
+            btn_guardar = WebDriverWait(driver, 10).until(
+                EC.element_to_be_clickable((By.XPATH, xpath_principal))
+            )
+        except Exception:
+            btn_guardar = WebDriverWait(driver, 6).until(
+                EC.element_to_be_clickable((By.XPATH, xpath_fallback))
+            )
+
         driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", btn_guardar)
-        time.sleep(0.2)
+        time.sleep(0.25)
         try:
             btn_guardar.click()
         except Exception:
             driver.execute_script("arguments[0].click();", btn_guardar)
 
+        url_final = driver.current_url
         for _ in range(30):
             time.sleep(0.5)
             url_actual = driver.current_url
-            m = re.search(r"/usuarios/(\d+)", url_actual)
+            url_final = url_actual
+            m = re.search(r"/usuarios/(\d+)", url_actual) or re.search(r"[?&]id=(\d+)", url_actual)
             if m:
                 id_nuevo = m.group(1)
                 print(f"¡Usuario guardado con ÉXITO en Aryve! ID: {id_nuevo}")
-                return True, id_nuevo
-        return False, ""
+                return True, id_nuevo, ""
+
+        try:
+            from core.selenium_guard import capturar_error_selenium
+            ruta_cap = capturar_error_selenium(driver, "alta_usuario_guardar")
+        except Exception:
+            ruta_cap = None
+        detalle = f"Se presionó Guardar pero Aryve no generó ID en la URL (URL actual: {url_final})."
+        if ruta_cap:
+            detalle += f" Captura: {os.path.basename(ruta_cap)}"
+        return False, "", detalle
     except Exception as e:
         print(f"[ERROR GUARDAR GLOBAL]: {e}")
-        return False, ""
+        try:
+            from core.selenium_guard import capturar_error_selenium
+            capturar_error_selenium(driver, "alta_usuario_btn_guardar", e)
+        except Exception:
+            pass
+        return False, "", f"No se pudo presionar el botón Guardar en Aryve: {e}"
 
 
 # ==============================================================================
 # FLUJO 1: ALTA COMPLETA DE NUEVO USUARIO
 # ==============================================================================
 
+def _es_puesto_comisionable_ventas(puesto_nombre: str) -> bool:
+    p = (puesto_nombre or "").strip().upper()
+    return any(clave in p for clave in ("ASESOR DE VENT", "LIDER DE VENT", "GERENTE DE VENT"))
+
+
+def configurar_agente_comisionable(driver: Any) -> bool:
+    """
+    Para puestos de Ventas (Asesor, Líder, Gerente):
+    1. Clic en 'Información de Agente' desde /usuarios/id?nuevo
+    2. Clic en Editar
+    3. Marcar checkbox COMISIONABLE
+    4. Guardar y regresar al formulario de creación de usuario.
+    """
+    print("  [AGENTE] Configurando Información de Agente (COMISIONABLE)...")
+    try:
+        btn_agente = WebDriverWait(driver, TIMEOUT_CORTO).until(
+            EC.element_to_be_clickable(
+                (By.XPATH, "//button[@aria-label='Información de Agente' or contains(., 'Información de Agente')]")
+            )
+        )
+        try:
+            btn_agente.click()
+        except Exception:
+            driver.execute_script("arguments[0].click();", btn_agente)
+
+        WebDriverWait(driver, TIMEOUT_MEDIO).until(lambda d: "/agentes" in d.current_url)
+        time.sleep(0.5)
+
+        btn_editar = WebDriverWait(driver, TIMEOUT_MEDIO).until(
+            EC.element_to_be_clickable(
+                (By.XPATH, "//button[contains(@class, 'btn-editar') or contains(@title, 'Editar')]")
+            )
+        )
+        try:
+            btn_editar.click()
+        except Exception:
+            driver.execute_script("arguments[0].click();", btn_editar)
+        time.sleep(0.5)
+
+        # Buscar checkbox COMISIONABLE en modo edición (texto 'Comisionable' está a la derecha del checkbox)
+        chk_com = None
+        for xp_chk in [
+            "//input[@type='checkbox' and (contains(translate(@id, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'comisionable') or contains(translate(@name, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'comisionable'))]",
+            "//label[contains(translate(normalize-space(), 'abcdefghijklmnopqrstuvwxyz', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'), 'COMISIONABLE') and not(contains(translate(normalize-space(), 'abcdefghijklmnopqrstuvwxyz', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'), 'CRÉDITO'))]//input[@type='checkbox']",
+            "//*[normalize-space()='Comisionable' or normalize-space()='COMISIONABLE']/preceding::input[@type='checkbox'][1]",
+        ]:
+            try:
+                elems = driver.find_elements(By.XPATH, xp_chk)
+                for el in elems:
+                    chk_com = el
+                    break
+                if chk_com:
+                    break
+            except Exception:
+                continue
+
+        if chk_com is None:
+            try:
+                chk_com = driver.execute_script("""
+                    var spans = document.querySelectorAll('label, span, div, td');
+                    for (var i = 0; i < spans.length; i++) {
+                        var el = spans[i];
+                        var txt = (el.innerText || '').trim().toUpperCase();
+                        if (txt === 'COMISIONABLE') {
+                            var p = el.parentElement;
+                            for (var d = 0; d < 4 && p; d++) {
+                                var chks = p.querySelectorAll('input[type="checkbox"]');
+                                if (chks.length === 1) return chks[0];
+                                p = p.parentElement;
+                            }
+                        }
+                    }
+                    return null;
+                """)
+            except Exception:
+                chk_com = None
+
+        if chk_com is not None:
+            if not chk_com.is_selected():
+                try:
+                    chk_com.click()
+                except Exception:
+                    driver.execute_script("arguments[0].click();", chk_com)
+                time.sleep(0.2)
+            print("  [AGENTE] Check COMISIONABLE activado.")
+        else:
+            print("  [AGENTE] [AVISO]: No se encontró input checkbox COMISIONABLE tras Editar.")
+
+        # Guardar configuración de agente
+        try:
+            btn_guardar = WebDriverWait(driver, TIMEOUT_CORTO).until(
+                EC.element_to_be_clickable(
+                    (
+                        By.XPATH,
+                        "//button[contains(@class, 'btn-guardar') or (contains(@title, 'Guardar') and .//i[contains(@class, 'icon-cloud-upload')]) or contains(@title, 'Guardar')]",
+                    )
+                )
+            )
+            try:
+                btn_guardar.click()
+            except Exception:
+                driver.execute_script("arguments[0].click();", btn_guardar)
+            time.sleep(1.2)
+            print("  [AGENTE] Información de Agente guardada.")
+        except Exception as e_save:
+            print(f"  [AGENTE] [AVISO]: No se pudo presionar Guardar en Agente: {e_save}")
+
+        # Regresar al formulario de nuevo usuario
+        try:
+            btn_regresar = driver.find_element(By.XPATH, "//button[contains(@class, 'btn-cancelar') or @title='Regresar']")
+            try:
+                btn_regresar.click()
+            except Exception:
+                driver.execute_script("arguments[0].click();", btn_regresar)
+            time.sleep(0.8)
+        except Exception:
+            pass
+
+        if "/usuarios/id" not in driver.current_url:
+            driver.get(ARYVE_NUEVO_USUARIO_URL)
+
+        WebDriverWait(driver, TIMEOUT_MEDIO, poll_frequency=POLL_INTERVAL_RAPIDO).until(
+            EC.element_to_be_clickable((By.ID, SELECTORES["nombre"]))
+        )
+        return True
+    except Exception as e:
+        print(f"  [AGENTE] [AVISO]: No se pudo completar flujo de Información de Agente: {e}")
+        if "/usuarios/id" not in driver.current_url:
+            try:
+                driver.get(ARYVE_NUEVO_USUARIO_URL)
+                WebDriverWait(driver, TIMEOUT_MEDIO, poll_frequency=POLL_INTERVAL_RAPIDO).until(
+                    EC.element_to_be_clickable((By.ID, SELECTORES["nombre"]))
+                )
+            except Exception:
+                pass
+        return False
+
+
 def llenar_formulario_usuario(
     driver: Any,
     datos: dict[str, Any],
     guardar_en_produccion: bool = False,
-) -> bool:
+) -> tuple[bool, str]:
     """Llena todos los campos del formulario de usuario, niveles, grupos y clasificadores."""
     puesto_nom = obtener_campo(datos, "Posicion", "posicion", "puesto")
+    if _es_puesto_comisionable_ventas(puesto_nom):
+        configurar_agente_comisionable(driver)
+
     puesto_cfg = obtener_configuracion_puesto(puesto_nom)
 
     # 1. Campos de texto básicos
@@ -290,26 +457,8 @@ def llenar_formulario_usuario(
     if puesto_cfg.clasificadores:
         asignar_clasificadores(driver, puesto_cfg.clasificadores, puesto_nombre=puesto_cfg.nombre_puesto)
 
-    # 8. Guardado y Bitácora
-    if guardar_en_produccion:
-        ok_save, id_gen = guardar_usuario_general(driver)
-        if ok_save:
-            registrar_log_usuario(
-                driver,
-                datos,
-                id_forzado=id_gen,
-                url_forzada=obtener_url_perfil_usuario(id_gen),
-            )
-            return True
-        return False
-    else:
-        registrar_log_usuario(
-            driver,
-            datos,
-            id_forzado=ID_SIMULADO_PRUEBA,
-            url_forzada=obtener_url_perfil_usuario(ID_SIMULADO_PRUEBA),
-        )
-        return True
+    # 8. Sin guardado ni cierre automático: se queda estático en pantalla para revisión
+    return True, ""
 
 
 def ejecutar_alta_usuario(
@@ -318,12 +467,18 @@ def ejecutar_alta_usuario(
     usuario: str | None = None,
     password: str | None = None,
     on_driver_created: Any = None,
-) -> tuple[bool, str]:
-    """Orquesta la apertura de Chrome, login, llenado completo y guardado."""
+    headless: bool | None = False,
+) -> tuple[bool, str, str]:
+    """Orquesta la apertura visible de Chrome, login y llenado completo sin guardar ni cerrar."""
     nom = f"{datos_empleado.get('Nombre', '')} {datos_empleado.get('Apellidos', '')}".strip()
     driver = None
     try:
-        driver, _ = crear_driver_chrome(detach=True, maximizar=True, on_driver_created=on_driver_created)
+        driver, _ = crear_driver_chrome(
+            detach=True,
+            maximizar=True,
+            on_driver_created=on_driver_created,
+            headless=False,
+        )
         driver.get(ARYVE_BASE_URL)
         iniciar_sesion(driver, usuario, password)
 
@@ -336,15 +491,16 @@ def ejecutar_alta_usuario(
         except Exception:
             time.sleep(2.0)
 
-        ok = llenar_formulario_usuario(driver, datos_empleado, guardar_en_produccion=guardar_en_produccion)
+        ok, res_val = llenar_formulario_usuario(driver, datos_empleado, guardar_en_produccion=False)
         if ok:
-            msg = f"Alta de '{nom}' completada exitosamente. (Modo producción: {guardar_en_produccion})"
-            return True, msg
-        return False, f"El proceso de alta de '{nom}' no pudo completarse."
+            msg = f"Llenado de '{nom}' completado en Chrome (sin guardar, ventana abierta)."
+            return True, msg, ""
+        detalle = res_val or f"El proceso de alta de '{nom}' no pudo completarse."
+        return False, detalle, ""
     except Exception as err:
         err_msg = f"Error durante el llenado de '{nom}': {err}"
         traceback.print_exc()
-        return False, err_msg
+        return False, err_msg, ""
 
 
 # ==============================================================================
