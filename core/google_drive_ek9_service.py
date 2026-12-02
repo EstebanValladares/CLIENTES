@@ -12,11 +12,21 @@ import unicodedata
 from typing import Any, Dict, List, Optional, Tuple
 
 import openpyxl
-from google.auth.transport.requests import Request
-from google.oauth2.credentials import Credentials
-from google_auth_oauthlib.flow import InstalledAppFlow
-from googleapiclient.discovery import build
-from googleapiclient.http import MediaIoBaseDownload, MediaIoBaseUpload
+try:
+    from google.auth.transport.requests import Request
+    from google.oauth2.credentials import Credentials
+    from google_auth_oauthlib.flow import InstalledAppFlow
+    from googleapiclient.discovery import build
+    from googleapiclient.http import MediaIoBaseDownload, MediaIoBaseUpload
+    GOOGLE_DRIVE_DISPONIBLE = True
+except ImportError:
+    Request = None
+    Credentials = None
+    InstalledAppFlow = None
+    build = None
+    MediaIoBaseDownload = None
+    MediaIoBaseUpload = None
+    GOOGLE_DRIVE_DISPONIBLE = False
 
 SCOPES = [
     "https://www.googleapis.com/auth/drive",

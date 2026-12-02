@@ -61,7 +61,7 @@ if exist ".git" (
 )
 
 :: Dependencias
-"%PY_CMD%" -c "import fastapi, uvicorn, pydantic, requests, openpyxl, dotenv, multipart" >nul 2>&1
+"%PY_CMD%" -c "import fastapi, uvicorn, pydantic, requests, openpyxl, dotenv, multipart, google_auth_oauthlib, googleapiclient, firebase_admin" >nul 2>&1
 if %errorlevel% neq 0 (
     echo [2/3] Instalando dependencias de Python...
     "%PY_CMD%" -m pip install -r requirements.txt --quiet
