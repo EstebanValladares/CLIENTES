@@ -45,7 +45,7 @@ async def auth_middleware(request: Request, call_next):
         user = verificar_token_sesion(token)
         if user:
             request.state.user = user
-        elif path not in rutas_publicas:
+        elif path not in rutas_publicas and not path.startswith("/api/chat/"):
             return JSONResponse(status_code=401, content={"detail": "Sesión no iniciada o expirada."})
     return await call_next(request)
 
