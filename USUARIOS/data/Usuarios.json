@@ -34,7 +34,7 @@
     "Comisionable": "False",
     "ID_1": "498",
     "hasLicense": "False",
-    "Version": "105294918"
+    "Version": "106893451"
   },
   {
     "ID": "2",
@@ -145,7 +145,7 @@
     "Comisionable": "False",
     "ID_1": "615",
     "hasLicense": "True",
-    "Version": "105378754"
+    "Version": "106911504"
   },
   {
     "ID": "5",
@@ -219,7 +219,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "103943526"
+    "Version": "106828139"
   },
   {
     "ID": "7",
@@ -534,7 +534,7 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "25/03/2026 19:12:01",
+    "Modificado": "02/12/2026 19:01:41",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "44",
@@ -552,7 +552,7 @@
     "Comisionable": "True",
     "ID_1": "297",
     "hasLicense": "True",
-    "Version": "90356792"
+    "Version": "106220282"
   },
   {
     "ID": "16",
@@ -589,7 +589,7 @@
     "Comisionable": "True",
     "ID_1": "298",
     "hasLicense": "True",
-    "Version": "83815667"
+    "Version": "106759750"
   },
   {
     "ID": "17",
@@ -737,7 +737,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104916956"
+    "Version": "106724242"
   },
   {
     "ID": "21",
@@ -811,7 +811,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105369983"
+    "Version": "107026179"
   },
   {
     "ID": "23",
@@ -848,7 +848,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "99221713"
+    "Version": "107019221"
   },
   {
     "ID": "24",
@@ -885,7 +885,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104830898"
+    "Version": "106886644"
   },
   {
     "ID": "25",
@@ -959,7 +959,7 @@
     "Comisionable": "False",
     "ID_1": "325",
     "hasLicense": "True",
-    "Version": "105369359"
+    "Version": "106601498"
   },
   {
     "ID": "27",
@@ -1033,7 +1033,7 @@
     "Comisionable": "True",
     "ID_1": "242",
     "hasLicense": "True",
-    "Version": "102951064"
+    "Version": "106192674"
   },
   {
     "ID": "29",
@@ -1144,7 +1144,7 @@
     "Comisionable": "False",
     "ID_1": "130",
     "hasLicense": "True",
-    "Version": "104939936"
+    "Version": "106228302"
   },
   {
     "ID": "32",
@@ -1218,7 +1218,7 @@
     "Comisionable": "True",
     "ID_1": "301",
     "hasLicense": "True",
-    "Version": "104628125"
+    "Version": "106590767"
   },
   {
     "ID": "34",
@@ -1292,7 +1292,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105380381"
+    "Version": "106837192"
   },
   {
     "ID": "36",
@@ -1440,7 +1440,7 @@
     "Comisionable": "True",
     "ID_1": "605",
     "hasLicense": "True",
-    "Version": "104912259"
+    "Version": "106903298"
   },
   {
     "ID": "40",
@@ -1514,7 +1514,7 @@
     "Comisionable": "False",
     "ID_1": "507",
     "hasLicense": "True",
-    "Version": "96176967"
+    "Version": "105648917"
   },
   {
     "ID": "42",
@@ -1736,7 +1736,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "90803274"
+    "Version": "106902341"
   },
   {
     "ID": "48",
@@ -1810,7 +1810,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104035716"
+    "Version": "106265133"
   },
   {
     "ID": "50",
@@ -3299,8 +3299,8 @@
     "Nombre": "ANA LUISA",
     "Apellidos": "BARAJAS FERNANDEZ",
     "Telefono": "8332300770",
-    "VigenciaInicio": "14/12/2024 18:00:00",
-    "VigenciaFin": "28/10/2026 12:00:00",
+    "VigenciaInicio": "15/12/2024",
+    "VigenciaFin": "28/10/2026 18:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "325d20b4-dc46-494d-928b-755243c3b154",
@@ -3309,9 +3309,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "28/07/2026 21:54:09",
-    "IdModificadoPor": "4",
-    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
+    "Modificado": "04/12/2026 17:16:15",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "113",
     "ClavePosicion": "POS-0119",
     "Posicion": "ASESOR DE VENTA TAMPICO",
@@ -3326,8 +3326,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "17",
-    "hasLicense": "True",
-    "Version": "56596318"
+    "hasLicense": "False",
+    "Version": "107020029"
   },
   {
     "ID": "92",
@@ -3586,7 +3586,7 @@
     "Comisionable": "True",
     "ID_1": "28",
     "hasLicense": "True",
-    "Version": "89962263"
+    "Version": "106895177"
   },
   {
     "ID": "99",
@@ -6999,9 +6999,9 @@
     "Nombre": "ARTURO",
     "Apellidos": "VILLANUEVA GUERRERO",
     "Telefono": "8333430544",
-    "VigenciaInicio": "19/01/2025 12:00:00",
-    "VigenciaFin": "19/01/2035 12:00:00",
-    "InicioOperaciones": "19/01/2025 12:00:00",
+    "VigenciaInicio": "19/01/2025 18:00:00",
+    "VigenciaFin": "19/01/2035 18:00:00",
+    "InicioOperaciones": "19/01/2025 18:00:00",
     "IdCliente": "",
     "UUID": "9766f5f7-9cb0-476a-b0de-77f6968a6573",
     "IdAgente": "183",
@@ -7009,7 +7009,7 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "24/11/2026 20:28:52",
+    "Modificado": "01/12/2026 22:40:44",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "314",
@@ -7027,7 +7027,7 @@
     "Comisionable": "False",
     "ID_1": "183",
     "hasLicense": "True",
-    "Version": "105197189"
+    "Version": "106911244"
   },
   {
     "ID": "192",
@@ -7064,7 +7064,7 @@
     "Comisionable": "False",
     "ID_1": "3",
     "hasLicense": "True",
-    "Version": "105387295"
+    "Version": "106786348"
   },
   {
     "ID": "193",
@@ -8285,7 +8285,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104933742"
+    "Version": "106711545"
   },
   {
     "ID": "226",
@@ -8433,7 +8433,7 @@
     "Comisionable": "True",
     "ID_1": "148",
     "hasLicense": "True",
-    "Version": "104916959"
+    "Version": "107010480"
   },
   {
     "ID": "230",
@@ -8840,7 +8840,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105132117"
+    "Version": "107030367"
   },
   {
     "ID": "241",
@@ -10024,7 +10024,7 @@
     "Comisionable": "True",
     "ID_1": "171",
     "hasLicense": "True",
-    "Version": "105229570"
+    "Version": "106181145"
   },
   {
     "ID": "273",
@@ -10403,8 +10403,8 @@
     "Nombre": "BRENDA CAROLINA",
     "Apellidos": "MEDINA CASTRO",
     "Telefono": "8332300770",
-    "VigenciaInicio": "02/01/2025 18:00:00",
-    "VigenciaFin": "02/01/2035 18:00:00",
+    "VigenciaInicio": "03/01/2025",
+    "VigenciaFin": "03/01/2035",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "2ea5c501-9768-4f06-a04f-8498cc12c13e",
@@ -10413,9 +10413,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "02/06/2025 02:13:58",
-    "IdModificadoPor": "4",
-    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
+    "Modificado": "01/12/2026 17:40:16",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "309",
     "ClavePosicion": "POS-0311",
     "Posicion": "ASESOR DE VENTA MATAMOROS",
@@ -10431,7 +10431,7 @@
     "Comisionable": "True",
     "ID_1": "182",
     "hasLicense": "True",
-    "Version": "2974275"
+    "Version": "105650938"
   },
   {
     "ID": "284",
@@ -11578,7 +11578,7 @@
     "Comisionable": "True",
     "ID_1": "214",
     "hasLicense": "True",
-    "Version": "104290004"
+    "Version": "106904017"
   },
   {
     "ID": "315",
@@ -13724,7 +13724,7 @@
     "Comisionable": "True",
     "ID_1": "289",
     "hasLicense": "True",
-    "Version": "105369167"
+    "Version": "106761694"
   },
   {
     "ID": "373",
@@ -14057,7 +14057,7 @@
     "Comisionable": "True",
     "ID_1": "310",
     "hasLicense": "True",
-    "Version": "100679568"
+    "Version": "106745054"
   },
   {
     "ID": "382",
@@ -19320,8 +19320,8 @@
     "Nombre": "ISIS YASMIN",
     "Apellidos": "RODRIGUEZ DELGADO",
     "Telefono": "0101010101",
-    "VigenciaInicio": "01/01/2025 18:00:00",
-    "VigenciaFin": "01/01/2026 18:00:00",
+    "VigenciaInicio": "02/01/2025",
+    "VigenciaFin": "02/01/2026",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "2edbb4d0-cf0d-4ee9-9ff4-e965b91708ec",
@@ -19330,14 +19330,14 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "20/04/2026 20:54:55",
-    "IdModificadoPor": "877",
-    "ModificadoPor": "EDGAR IVAN GARCIA HERNANDEZ",
+    "Modificado": "04/12/2026 18:44:33",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "511",
     "ClavePosicion": "POS-0519",
     "Posicion": "ASESOR CALL CENTER PDC",
-    "IdEstatus": "13",
-    "Estatus": "Activo",
+    "IdEstatus": "14",
+    "Estatus": "Inactivos",
     "IdTimeZone": "172",
     "TimeZone": "(UTC-06:00) Guadalajara, Ciudad de México, Monterrey",
     "IdIdioma": "384",
@@ -19348,7 +19348,7 @@
     "Comisionable": "True",
     "ID_1": "460",
     "hasLicense": "False",
-    "Version": "35145529"
+    "Version": "107030441"
   },
   {
     "ID": "525",
@@ -19946,11 +19946,11 @@
     "ID": "541",
     "Clave": "sara.torres@grupovelas.com",
     "Email": "sara.torres@grupovelas.com",
-    "Nombre": "SARA",
-    "Apellidos": "TORRES",
+    "Nombre": "SARA NOEMI",
+    "Apellidos": "TORRES LARA",
     "Telefono": "9993185522",
-    "VigenciaInicio": "04/01/2025",
-    "VigenciaFin": "03/01/2027 12:00:00",
+    "VigenciaInicio": "04/01/2025 06:00:00",
+    "VigenciaFin": "03/01/2027 18:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "1c2efa20-2b08-4a79-93cb-28eafb972c18",
@@ -19959,9 +19959,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "08/08/2026 15:52:18",
-    "IdModificadoPor": "1",
-    "ModificadoPor": "ADMINISTRADOR EK10",
+    "Modificado": "04/12/2026 18:37:12",
+    "IdModificadoPor": "4",
+    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
     "IdPosicion": "528",
     "ClavePosicion": "POS-0536",
     "Posicion": "EJECUTIVA CALL CENTER PDC  Y CUN",
@@ -19977,7 +19977,7 @@
     "Comisionable": "True",
     "ID_1": "476",
     "hasLicense": "True",
-    "Version": "104697360"
+    "Version": "107029016"
   },
   {
     "ID": "542",
@@ -20532,7 +20532,7 @@
     "Comisionable": "True",
     "ID_1": "491",
     "hasLicense": "True",
-    "Version": "91206964"
+    "Version": "106178834"
   },
   {
     "ID": "557",
@@ -21124,7 +21124,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105126806"
+    "Version": "106877851"
   },
   {
     "ID": "573",
@@ -21383,7 +21383,7 @@
     "Comisionable": "False",
     "ID_1": "506",
     "hasLicense": "True",
-    "Version": "104835020"
+    "Version": "107024634"
   },
   {
     "ID": "580",
@@ -21457,7 +21457,7 @@
     "Comisionable": "False",
     "ID_1": "509",
     "hasLicense": "True",
-    "Version": "103863209"
+    "Version": "106887435"
   },
   {
     "ID": "582",
@@ -21494,7 +21494,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104633369"
+    "Version": "106762093"
   },
   {
     "ID": "583",
@@ -21827,7 +21827,7 @@
     "Comisionable": "True",
     "ID_1": "517",
     "hasLicense": "True",
-    "Version": "104289657"
+    "Version": "106060886"
   },
   {
     "ID": "592",
@@ -22132,8 +22132,8 @@
     "Nombre": "JORGE ALBERTO",
     "Apellidos": "GARCIA GUERRERO",
     "Telefono": "0101010101",
-    "VigenciaInicio": "02/01/2025",
-    "VigenciaFin": "02/01/2026",
+    "VigenciaInicio": "02/01/2025 12:00:00",
+    "VigenciaFin": "02/01/2026 12:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "b858f741-4ef8-4ea8-a818-69424cf0bd0e",
@@ -22142,12 +22142,12 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "20/04/2026 21:07:29",
-    "IdModificadoPor": "877",
-    "ModificadoPor": "EDGAR IVAN GARCIA HERNANDEZ",
+    "Modificado": "03/12/2026 00:02:33",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "603",
     "ClavePosicion": "POS-0612",
-    "Posicion": "ASESOR DE VENTA QUERETARO",
+    "Posicion": "BROKER QUERETARO",
     "IdEstatus": "13",
     "Estatus": "Activo",
     "IdTimeZone": "172",
@@ -22160,7 +22160,7 @@
     "Comisionable": "True",
     "ID_1": "519",
     "hasLicense": "False",
-    "Version": "35150492"
+    "Version": "106599718"
   },
   {
     "ID": "601",
@@ -22382,7 +22382,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387185"
+    "Version": "106019608"
   },
   {
     "ID": "607",
@@ -22419,7 +22419,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104675822"
+    "Version": "106713965"
   },
   {
     "ID": "608",
@@ -22456,7 +22456,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387440"
+    "Version": "106911333"
   },
   {
     "ID": "609",
@@ -22493,7 +22493,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104925747"
+    "Version": "107027370"
   },
   {
     "ID": "610",
@@ -22567,7 +22567,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "103625798"
+    "Version": "106624914"
   },
   {
     "ID": "612",
@@ -22641,7 +22641,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104831436"
+    "Version": "107027165"
   },
   {
     "ID": "614",
@@ -22678,7 +22678,7 @@
     "Comisionable": "False",
     "ID_1": "533",
     "hasLicense": "True",
-    "Version": "105387691"
+    "Version": "106902588"
   },
   {
     "ID": "615",
@@ -22752,7 +22752,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387018"
+    "Version": "106835125"
   },
   {
     "ID": "617",
@@ -22798,8 +22798,8 @@
     "Nombre": "KAREN ESTEPHANIA",
     "Apellidos": "LÓPEZ FRANCO",
     "Telefono": "0101010101",
-    "VigenciaInicio": "12/01/2025 07:00:00",
-    "VigenciaFin": "12/01/2027 01:00:00",
+    "VigenciaInicio": "12/01/2025 13:00:00",
+    "VigenciaFin": "12/01/2027 07:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "c88ee0b9-d151-447b-96c3-5b4fea122c3c",
@@ -22808,9 +22808,9 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "26/11/2026 17:09:29",
-    "IdModificadoPor": "1",
-    "ModificadoPor": "ADMINISTRADOR EK10",
+    "Modificado": "03/12/2026 17:51:20",
+    "IdModificadoPor": "904",
+    "ModificadoPor": "CHRISTIAN HERNANDEZ CANDELAS",
     "IdPosicion": "623",
     "ClavePosicion": "POS-0632",
     "Posicion": "SUPERVISOR ADMINISTRATIVO",
@@ -22826,7 +22826,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387521"
+    "Version": "106762561"
   },
   {
     "ID": "619",
@@ -22863,7 +22863,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "93473942"
+    "Version": "106626437"
   },
   {
     "ID": "620",
@@ -22937,7 +22937,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105295054"
+    "Version": "105951118"
   },
   {
     "ID": "622",
@@ -22946,8 +22946,8 @@
     "Nombre": "DIANA PATRICIA",
     "Apellidos": "VILLA LOPEZ",
     "Telefono": "0101010101",
-    "VigenciaInicio": "05/01/2025 15:00:00",
-    "VigenciaFin": "05/01/2027 03:00:00",
+    "VigenciaInicio": "05/01/2025 21:00:00",
+    "VigenciaFin": "05/01/2027 09:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "0a4c9037-c2f6-4040-9ca2-e269974b6cb9",
@@ -22956,9 +22956,9 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "07/09/2026 22:58:49",
-    "IdModificadoPor": "1",
-    "ModificadoPor": "ADMINISTRADOR EK10",
+    "Modificado": "03/12/2026 17:51:50",
+    "IdModificadoPor": "904",
+    "ModificadoPor": "CHRISTIAN HERNANDEZ CANDELAS",
     "IdPosicion": "622",
     "ClavePosicion": "POS-0631",
     "Posicion": "CAPTURISTA ALMACÉN JUAREZ",
@@ -22974,7 +22974,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "103893389"
+    "Version": "106774112"
   },
   {
     "ID": "623",
@@ -23085,7 +23085,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104838692"
+    "Version": "106877832"
   },
   {
     "ID": "626",
@@ -23122,7 +23122,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "102106509"
+    "Version": "106903075"
   },
   {
     "ID": "627",
@@ -23159,7 +23159,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105199940"
+    "Version": "107030349"
   },
   {
     "ID": "628",
@@ -23233,7 +23233,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104665086"
+    "Version": "106902465"
   },
   {
     "ID": "630",
@@ -23270,7 +23270,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105129265"
+    "Version": "106711217"
   },
   {
     "ID": "631",
@@ -23418,7 +23418,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104721739"
+    "Version": "106902986"
   },
   {
     "ID": "635",
@@ -23427,8 +23427,8 @@
     "Nombre": "BRENDA LIZETH",
     "Apellidos": "MARTINEZ MARTINEZ",
     "Telefono": "0101010101",
-    "VigenciaInicio": "04/01/2025 12:00:00",
-    "VigenciaFin": "04/01/2027 12:00:00",
+    "VigenciaInicio": "05/01/2025",
+    "VigenciaFin": "05/01/2027",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "2cc0a300-06ef-4ef2-a6b5-8793bafcc87c",
@@ -23437,7 +23437,7 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "19/11/2026 22:50:18",
+    "Modificado": "03/12/2026 16:52:24",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "638",
@@ -23455,7 +23455,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104370273"
+    "Version": "106774108"
   },
   {
     "ID": "636",
@@ -23529,7 +23529,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105028436"
+    "Version": "106902591"
   },
   {
     "ID": "638",
@@ -23640,7 +23640,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387536"
+    "Version": "107020057"
   },
   {
     "ID": "641",
@@ -23677,7 +23677,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387199"
+    "Version": "106911480"
   },
   {
     "ID": "642",
@@ -23788,7 +23788,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104927602"
+    "Version": "106756708"
   },
   {
     "ID": "645",
@@ -23825,7 +23825,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104734001"
+    "Version": "106902657"
   },
   {
     "ID": "646",
@@ -23862,7 +23862,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104924369"
+    "Version": "106821212"
   },
   {
     "ID": "647",
@@ -23899,7 +23899,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105197367"
+    "Version": "107030487"
   },
   {
     "ID": "648",
@@ -23936,7 +23936,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105294183"
+    "Version": "106819979"
   },
   {
     "ID": "649",
@@ -23973,7 +23973,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105231374"
+    "Version": "106902982"
   },
   {
     "ID": "650",
@@ -24010,7 +24010,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387525"
+    "Version": "107026212"
   },
   {
     "ID": "651",
@@ -24352,8 +24352,8 @@
     "Nombre": "ÁLVARO",
     "Apellidos": "ELIZALDE TORRES",
     "Telefono": "0101010101",
-    "VigenciaInicio": "02/08/2026 18:00:00",
-    "VigenciaFin": "02/02/2027 12:00:00",
+    "VigenciaInicio": "03/08/2026",
+    "VigenciaFin": "02/02/2027 18:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "a7ad2727-0972-44d3-8c39-5c6496632df4",
@@ -24362,7 +24362,7 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "17/11/2026 16:24:24",
+    "Modificado": "02/12/2026 15:38:25",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "664",
@@ -24380,7 +24380,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387299"
+    "Version": "107026946"
   },
   {
     "ID": "661",
@@ -24454,7 +24454,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104991878"
+    "Version": "105783950"
   },
   {
     "ID": "663",
@@ -24602,7 +24602,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "102820222"
+    "Version": "105740219"
   },
   {
     "ID": "667",
@@ -24713,7 +24713,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104689603"
+    "Version": "106232336"
   },
   {
     "ID": "670",
@@ -24796,8 +24796,8 @@
     "Nombre": "MARCO ANTONIO",
     "Apellidos": "OCHOA MELLADO",
     "Telefono": "0101010101",
-    "VigenciaInicio": "04/01/2025 12:00:00",
-    "VigenciaFin": "04/01/2027",
+    "VigenciaInicio": "04/01/2025 18:00:00",
+    "VigenciaFin": "04/01/2027 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "5fd644aa-9098-48ee-985a-caf43f470863",
@@ -24806,7 +24806,7 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "24/11/2026 19:57:19",
+    "Modificado": "01/12/2026 17:13:13",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "676",
@@ -24824,7 +24824,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104945613"
+    "Version": "106838344"
   },
   {
     "ID": "673",
@@ -24935,7 +24935,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387574"
+    "Version": "106904033"
   },
   {
     "ID": "676",
@@ -24972,7 +24972,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "102943863"
+    "Version": "106181620"
   },
   {
     "ID": "677",
@@ -25083,7 +25083,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104461998"
+    "Version": "106543824"
   },
   {
     "ID": "680",
@@ -25120,7 +25120,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104843938"
+    "Version": "107026184"
   },
   {
     "ID": "681",
@@ -25157,7 +25157,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105071029"
+    "Version": "107026163"
   },
   {
     "ID": "682",
@@ -25194,7 +25194,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104689461"
+    "Version": "106718171"
   },
   {
     "ID": "683",
@@ -25231,7 +25231,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105232764"
+    "Version": "106872056"
   },
   {
     "ID": "684",
@@ -25268,7 +25268,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104880755"
+    "Version": "106911490"
   },
   {
     "ID": "685",
@@ -25288,8 +25288,8 @@
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
     "Modificado": "30/11/2026 21:04:12",
-    "IdModificadoPor": "904",
-    "ModificadoPor": "CHRISTIAN HERNANDEZ CANDELAS",
+    "IdModificadoPor": "1",
+    "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "689",
     "ClavePosicion": "POS-0698",
     "Posicion": "COMPRADOR JUAREZ",
@@ -25305,7 +25305,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105127618"
+    "Version": "106646501"
   },
   {
     "ID": "686",
@@ -25379,7 +25379,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104736171"
+    "Version": "107019198"
   },
   {
     "ID": "688",
@@ -25416,7 +25416,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104365269"
+    "Version": "106181634"
   },
   {
     "ID": "689",
@@ -25527,7 +25527,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104719176"
+    "Version": "106756840"
   },
   {
     "ID": "692",
@@ -25564,7 +25564,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104919396"
+    "Version": "106888562"
   },
   {
     "ID": "693",
@@ -25675,7 +25675,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105231152"
+    "Version": "106738499"
   },
   {
     "ID": "696",
@@ -25786,7 +25786,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104339727"
+    "Version": "107027167"
   },
   {
     "ID": "699",
@@ -25823,7 +25823,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104917359"
+    "Version": "106712429"
   },
   {
     "ID": "700",
@@ -25934,7 +25934,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105380512"
+    "Version": "106872296"
   },
   {
     "ID": "703",
@@ -26424,8 +26424,8 @@
     "Nombre": "MAGDALENO",
     "Apellidos": "HERNANDEZ MENDEZ",
     "Telefono": "6568162922",
-    "VigenciaInicio": "08/10/2025 12:00:00",
-    "VigenciaFin": "08/10/2026 12:00:00",
+    "VigenciaInicio": "08/10/2025 18:00:00",
+    "VigenciaFin": "08/10/2026 18:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "b249b071-492a-4e78-bc7e-0846dbf544eb",
@@ -26434,9 +26434,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "27/10/2025 18:23:08",
-    "IdModificadoPor": "570",
-    "ModificadoPor": "KARLA CHAVEZ GONZALEZ",
+    "Modificado": "04/12/2026 17:19:09",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "248",
     "ClavePosicion": "POS-0254",
     "Posicion": "ASESOR DE VENTA JUAREZ",
@@ -26451,8 +26451,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "540",
-    "hasLicense": "True",
-    "Version": "7337715"
+    "hasLicense": "False",
+    "Version": "107020125"
   },
   {
     "ID": "717",
@@ -27164,8 +27164,8 @@
     "Nombre": "ALFONSO SIGIFREDO",
     "Apellidos": "FLORES CORTEZ",
     "Telefono": "8683052946",
-    "VigenciaInicio": "01/11/2025 06:00:00",
-    "VigenciaFin": "01/11/2026 06:00:00",
+    "VigenciaInicio": "01/11/2025 12:00:00",
+    "VigenciaFin": "01/11/2026 12:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "8b721835-b7b3-4a14-a78b-04bd0b05a400",
@@ -27174,9 +27174,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "05/11/2025 18:09:06",
-    "IdModificadoPor": "570",
-    "ModificadoPor": "KARLA CHAVEZ GONZALEZ",
+    "Modificado": "04/12/2026 17:19:19",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "725",
     "ClavePosicion": "POS-0734",
     "Posicion": "ASESOR DE VENTA MATAMOROS",
@@ -27191,8 +27191,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "570",
-    "hasLicense": "True",
-    "Version": "7713606"
+    "hasLicense": "False",
+    "Version": "107020132"
   },
   {
     "ID": "738",
@@ -27386,8 +27386,8 @@
     "Nombre": "PERLA SARAI",
     "Apellidos": "CARREON CAPETILLO",
     "Telefono": "8682456837",
-    "VigenciaInicio": "01/11/2025 06:00:00",
-    "VigenciaFin": "01/11/2026 06:00:00",
+    "VigenciaInicio": "01/11/2025 12:00:00",
+    "VigenciaFin": "01/11/2026 12:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "fd35805e-f744-485a-a2d7-a9d5b71e06e5",
@@ -27396,9 +27396,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "13/11/2025 18:55:47",
-    "IdModificadoPor": "570",
-    "ModificadoPor": "KARLA CHAVEZ GONZALEZ",
+    "Modificado": "04/12/2026 17:19:29",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "727",
     "ClavePosicion": "POS-0736",
     "Posicion": "ASESOR DE VENTA MATAMOROS",
@@ -27413,8 +27413,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "572",
-    "hasLicense": "True",
-    "Version": "13465298"
+    "hasLicense": "False",
+    "Version": "107020139"
   },
   {
     "ID": "744",
@@ -27460,8 +27460,8 @@
     "Nombre": "JAIR ADOLFO",
     "Apellidos": "MELO LEDEZMA",
     "Telefono": "8689076997",
-    "VigenciaInicio": "31/10/2025 18:00:00",
-    "VigenciaFin": "31/10/2026 18:00:00",
+    "VigenciaInicio": "01/11/2025",
+    "VigenciaFin": "01/11/2026",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "c307e31a-ff54-46f1-adeb-dd4c5345940a",
@@ -27470,9 +27470,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "07/11/2025 22:09:40",
-    "IdModificadoPor": "570",
-    "ModificadoPor": "KARLA CHAVEZ GONZALEZ",
+    "Modificado": "04/12/2026 17:19:37",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "729",
     "ClavePosicion": "POS-0738",
     "Posicion": "ASESOR DE VENTA MATAMOROS",
@@ -27487,8 +27487,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "574",
-    "hasLicense": "True",
-    "Version": "10402198"
+    "hasLicense": "False",
+    "Version": "107020146"
   },
   {
     "ID": "746",
@@ -27793,8 +27793,8 @@
     "Nombre": "MARGARITA",
     "Apellidos": "ZAPATA PEÑA",
     "Telefono": "8683121039",
-    "VigenciaInicio": "01/11/2025 12:00:00",
-    "VigenciaFin": "01/11/2026 12:00:00",
+    "VigenciaInicio": "01/11/2025 18:00:00",
+    "VigenciaFin": "01/11/2026 18:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "659ba665-30a0-4249-9c4a-52f63ab15d6d",
@@ -27803,9 +27803,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "20/11/2025 16:49:14",
-    "IdModificadoPor": "570",
-    "ModificadoPor": "KARLA CHAVEZ GONZALEZ",
+    "Modificado": "04/12/2026 17:19:46",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "739",
     "ClavePosicion": "POS-0748",
     "Posicion": "ASESOR DE VENTA MATAMOROS",
@@ -27820,8 +27820,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "582",
-    "hasLicense": "True",
-    "Version": "10265764"
+    "hasLicense": "False",
+    "Version": "107020153"
   },
   {
     "ID": "756",
@@ -27895,7 +27895,7 @@
     "Comisionable": "True",
     "ID_1": "586",
     "hasLicense": "True",
-    "Version": "105380953"
+    "Version": "105654753"
   },
   {
     "ID": "758",
@@ -28302,7 +28302,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "103592273"
+    "Version": "105945587"
   },
   {
     "ID": "769",
@@ -28561,7 +28561,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105105862"
+    "Version": "106828840"
   },
   {
     "ID": "776",
@@ -28598,7 +28598,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387693"
+    "Version": "106626692"
   },
   {
     "ID": "777",
@@ -28635,7 +28635,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104928711"
+    "Version": "107026148"
   },
   {
     "ID": "778",
@@ -28672,7 +28672,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104278948"
+    "Version": "105475172"
   },
   {
     "ID": "779",
@@ -28709,7 +28709,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104831424"
+    "Version": "106712510"
   },
   {
     "ID": "780",
@@ -28968,7 +28968,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104945635"
+    "Version": "106749943"
   },
   {
     "ID": "787",
@@ -29116,7 +29116,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104370196"
+    "Version": "106872080"
   },
   {
     "ID": "791",
@@ -29190,7 +29190,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104655691"
+    "Version": "106877769"
   },
   {
     "ID": "793",
@@ -29338,7 +29338,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105295047"
+    "Version": "106917332"
   },
   {
     "ID": "797",
@@ -29375,7 +29375,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104952270"
+    "Version": "106671216"
   },
   {
     "ID": "798",
@@ -29560,7 +29560,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "99489784"
+    "Version": "106877379"
   },
   {
     "ID": "803",
@@ -29819,7 +29819,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105378780"
+    "Version": "106015863"
   },
   {
     "ID": "811",
@@ -30024,8 +30024,8 @@
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
     "Modificado": "22/07/2026 23:39:52",
-    "IdModificadoPor": "650",
-    "ModificadoPor": "PEDRO PEREZ GUZMAN",
+    "IdModificadoPor": "1",
+    "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "801",
     "ClavePosicion": "POS-0810",
     "Posicion": "RESIDENTE DE OBRA TAMPICO BIENESTAR",
@@ -30041,7 +30041,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "65671565"
+    "Version": "105744651"
   },
   {
     "ID": "817",
@@ -30115,7 +30115,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105386977"
+    "Version": "106785928"
   },
   {
     "ID": "819",
@@ -30374,7 +30374,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104843019"
+    "Version": "106568553"
   },
   {
     "ID": "827",
@@ -30522,7 +30522,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387275"
+    "Version": "107010098"
   },
   {
     "ID": "831",
@@ -30596,7 +30596,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104841400"
+    "Version": "106689215"
   },
   {
     "ID": "833",
@@ -30616,8 +30616,8 @@
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
     "Modificado": "26/11/2026 21:48:03",
-    "IdModificadoPor": "904",
-    "ModificadoPor": "CHRISTIAN HERNANDEZ CANDELAS",
+    "IdModificadoPor": "1",
+    "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "816",
     "ClavePosicion": "POS-0825",
     "Posicion": "AUXILIAR DE OBRA JUAREZ",
@@ -30633,7 +30633,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104014522"
+    "Version": "106911076"
   },
   {
     "ID": "834",
@@ -30744,7 +30744,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387213"
+    "Version": "105495714"
   },
   {
     "ID": "837",
@@ -30864,8 +30864,8 @@
     "Nombre": "AGLAE DE MARIA",
     "Apellidos": "ALONSO RAZO",
     "Telefono": "0101010101",
-    "VigenciaInicio": "06/01/2026 13:00:00",
-    "VigenciaFin": "06/01/2027 13:00:00",
+    "VigenciaInicio": "06/01/2026 19:00:00",
+    "VigenciaFin": "06/01/2027 19:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "7e972cfb-0d35-4f3f-ad6b-a80a372125aa",
@@ -30874,7 +30874,7 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "23/11/2026 15:43:04",
+    "Modificado": "02/12/2026 17:14:25",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "822",
@@ -30892,7 +30892,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104085087"
+    "Version": "106183972"
   },
   {
     "ID": "841",
@@ -31225,7 +31225,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104915921"
+    "Version": "106837196"
   },
   {
     "ID": "850",
@@ -31373,7 +31373,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "103722191"
+    "Version": "106226851"
   },
   {
     "ID": "855",
@@ -31410,7 +31410,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105386949"
+    "Version": "106745116"
   },
   {
     "ID": "856",
@@ -31706,7 +31706,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387382"
+    "Version": "106184401"
   },
   {
     "ID": "864",
@@ -32381,8 +32381,8 @@
     "Nombre": "CRISTAL",
     "Apellidos": " DEL ANGEL MAR",
     "Telefono": "0101010101",
-    "VigenciaInicio": "05/04/2026 06:00:00",
-    "VigenciaFin": "05/04/2027 06:00:00",
+    "VigenciaInicio": "05/04/2026 12:00:00",
+    "VigenciaFin": "05/04/2027 12:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "3e04b2c3-85c4-4d60-8aeb-03daf5b038e9",
@@ -32391,9 +32391,9 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "570",
     "CreadoPor": "KARLA",
-    "Modificado": "19/11/2026 18:03:40",
-    "IdModificadoPor": "1",
-    "ModificadoPor": "ADMINISTRADOR EK10",
+    "Modificado": "03/12/2026 19:15:30",
+    "IdModificadoPor": "904",
+    "ModificadoPor": "CHRISTIAN HERNANDEZ CANDELAS",
     "IdPosicion": "863",
     "ClavePosicion": "POS-0871",
     "Posicion": "CAPTURISTA ALMACÉN TAMPICO",
@@ -32409,7 +32409,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387377"
+    "Version": "106840079"
   },
   {
     "ID": "883",
@@ -32446,7 +32446,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104034222"
+    "Version": "106566087"
   },
   {
     "ID": "884",
@@ -32483,7 +32483,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104721628"
+    "Version": "106902586"
   },
   {
     "ID": "885",
@@ -32816,7 +32816,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105377283"
+    "Version": "106911150"
   },
   {
     "ID": "895",
@@ -32890,7 +32890,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105105985"
+    "Version": "107030406"
   },
   {
     "ID": "897",
@@ -33186,7 +33186,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105116202"
+    "Version": "107011988"
   },
   {
     "ID": "905",
@@ -33269,8 +33269,8 @@
     "Nombre": "DALAY",
     "Apellidos": "QUINTERO",
     "Telefono": "0101010101",
-    "VigenciaInicio": "10/05/2026 12:00:00",
-    "VigenciaFin": "02/12/2026 12:00:00",
+    "VigenciaInicio": "10/05/2026 18:00:00",
+    "VigenciaFin": "31/03/2027 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "fd3b036e-9be7-4a3a-a0af-592a2667b3df",
@@ -33279,7 +33279,7 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "16/10/2026 15:22:23",
+    "Modificado": "03/12/2026 13:45:58",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "887",
@@ -33297,7 +33297,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104613859"
+    "Version": "106689436"
   },
   {
     "ID": "908",
@@ -33334,7 +33334,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387156"
+    "Version": "107024549"
   },
   {
     "ID": "909",
@@ -33417,8 +33417,8 @@
     "Nombre": "DULCE MARIA",
     "Apellidos": "ROMERO GUERRA",
     "Telefono": "0101010101",
-    "VigenciaInicio": "11/05/2026 18:00:00",
-    "VigenciaFin": "11/08/2026 18:00:00",
+    "VigenciaInicio": "12/05/2026 06:00:00",
+    "VigenciaFin": "11/02/2027 12:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "ccb750a2-8d3c-41d5-8875-edd99d008970",
@@ -33427,9 +33427,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "27/11/2026 22:51:50",
-    "IdModificadoPor": "4",
-    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
+    "Modificado": "02/12/2026 19:02:10",
+    "IdModificadoPor": "1",
+    "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "891",
     "ClavePosicion": "POS-0899",
     "Posicion": "LIDER DE VENTAS REYNOSA",
@@ -33445,7 +33445,7 @@
     "Comisionable": "True",
     "ID_1": "652",
     "hasLicense": "True",
-    "Version": "104641847"
+    "Version": "106903266"
   },
   {
     "ID": "912",
@@ -33602,8 +33602,8 @@
     "Nombre": "SUJETO",
     "Apellidos": "PRUEBA",
     "Telefono": "0101010101",
-    "VigenciaInicio": "09/01/2026 18:00:00",
-    "VigenciaFin": "01/06/2026 18:00:00",
+    "VigenciaInicio": "10/01/2026",
+    "VigenciaFin": "02/06/2026",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "66639e85-49d1-4e42-926f-5dfd2733929e",
@@ -33612,9 +33612,9 @@
     "IdDashBoard": "",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "11/11/2026 17:22:14",
-    "IdModificadoPor": "650",
-    "ModificadoPor": "PEDRO PEREZ GUZMAN",
+    "Modificado": "04/12/2026 17:09:42",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "",
     "ClavePosicion": "",
     "Posicion": "",
@@ -33629,8 +33629,8 @@
     "Bloqueado": "0",
     "Comisionable": "",
     "ID_1": "",
-    "hasLicense": "True",
-    "Version": "94020694"
+    "hasLicense": "False",
+    "Version": "107019712"
   },
   {
     "ID": "917",
@@ -33667,7 +33667,7 @@
     "Comisionable": "False",
     "ID_1": "657",
     "hasLicense": "True",
-    "Version": "104348914"
+    "Version": "106637107"
   },
   {
     "ID": "918",
@@ -34305,8 +34305,8 @@
     "Nombre": "JESUS ALAN",
     "Apellidos": "RODRIGUEZ MARQUEZ",
     "Telefono": "6567444984",
-    "VigenciaInicio": "02/06/2026",
-    "VigenciaFin": "31/08/2026",
+    "VigenciaInicio": "02/06/2026 06:00:00",
+    "VigenciaFin": "31/08/2026 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "63e053c5-c611-4dd8-9802-d021dd3cad37",
@@ -34315,9 +34315,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "650",
     "CreadoPor": "PEDRO",
-    "Modificado": "02/06/2026 23:49:46",
-    "IdModificadoPor": "650",
-    "ModificadoPor": "PEDRO PEREZ GUZMAN",
+    "Modificado": "04/12/2026 17:09:29",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "911",
     "ClavePosicion": "POS-0919",
     "Posicion": "ASESOR DE VENTAS JUAREZ",
@@ -34332,8 +34332,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "671",
-    "hasLicense": "True",
-    "Version": "45975380"
+    "hasLicense": "False",
+    "Version": "107019704"
   },
   {
     "ID": "936",
@@ -34601,8 +34601,8 @@
     "Nombre": "KENDY",
     "Apellidos": "TOLEDO ESCOBAR",
     "Telefono": "0101010101",
-    "VigenciaInicio": "05/06/2026 18:00:00",
-    "VigenciaFin": "05/09/2026 18:00:00",
+    "VigenciaInicio": "06/06/2026",
+    "VigenciaFin": "06/09/2026",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "81fb5ca8-919d-4c24-a064-ffef31cde3cb",
@@ -34611,9 +34611,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "14/07/2026 16:42:16",
-    "IdModificadoPor": "4",
-    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
+    "Modificado": "04/12/2026 17:19:56",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "919",
     "ClavePosicion": "POS-0927",
     "Posicion": "ASESOR DE VENTA TAMPICO",
@@ -34628,8 +34628,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "674",
-    "hasLicense": "True",
-    "Version": "64009955"
+    "hasLicense": "False",
+    "Version": "107020160"
   },
   {
     "ID": "944",
@@ -34749,8 +34749,8 @@
     "Nombre": "ALEJANDRO",
     "Apellidos": "SANCHEZ GARCIA",
     "Telefono": "0101010101",
-    "VigenciaInicio": "09/06/2026 18:00:00",
-    "VigenciaFin": "09/09/2026 18:00:00",
+    "VigenciaInicio": "10/06/2026",
+    "VigenciaFin": "10/09/2026",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "d5d4251c-d7e2-4833-ba63-12e1cf8fa2cd",
@@ -34759,7 +34759,7 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "22/10/2026 14:30:56",
+    "Modificado": "04/12/2026 17:20:23",
     "IdModificadoPor": "1052",
     "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "923",
@@ -34776,8 +34776,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "677",
-    "hasLicense": "True",
-    "Version": "84985444"
+    "hasLicense": "False",
+    "Version": "107020174"
   },
   {
     "ID": "948",
@@ -35082,8 +35082,8 @@
     "Nombre": "IRIS GUADALUPE",
     "Apellidos": "VAZQUEZ GONZALEZ",
     "Telefono": "0101010101",
-    "VigenciaInicio": "17/06/2026 18:00:00",
-    "VigenciaFin": "17/09/2026 18:00:00",
+    "VigenciaInicio": "18/06/2026",
+    "VigenciaFin": "18/09/2026",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "bbb0665d-b6e3-4c25-87ce-de08032d7539",
@@ -35092,9 +35092,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "18/06/2026 18:42:56",
-    "IdModificadoPor": "4",
-    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
+    "Modificado": "04/12/2026 17:20:11",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "932",
     "ClavePosicion": "POS-0940",
     "Posicion": "ASESOR DE VENTA MATAMOROS",
@@ -35109,8 +35109,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "685",
-    "hasLicense": "True",
-    "Version": "49307886"
+    "hasLicense": "False",
+    "Version": "107020167"
   },
   {
     "ID": "957",
@@ -35147,7 +35147,7 @@
     "Comisionable": "True",
     "ID_1": "686",
     "hasLicense": "True",
-    "Version": "105371795"
+    "Version": "107019821"
   },
   {
     "ID": "958",
@@ -35822,8 +35822,8 @@
     "Nombre": "GABRIEL ADRIAN",
     "Apellidos": "CORONA RUIZ",
     "Telefono": "4421566676",
-    "VigenciaInicio": "29/07/2026",
-    "VigenciaFin": "29/10/2026",
+    "VigenciaInicio": "29/07/2026 06:00:00",
+    "VigenciaFin": "29/10/2026 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "77068de9-1be9-4f72-bcd2-c5f6e7b5d89f",
@@ -35832,9 +35832,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "31/07/2026 00:22:28",
-    "IdModificadoPor": "4",
-    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
+    "Modificado": "04/12/2026 17:19:00",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "949",
     "ClavePosicion": "POS-0956",
     "Posicion": "ASESOR DE VENTA QUERETARO",
@@ -35849,8 +35849,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "701",
-    "hasLicense": "True",
-    "Version": "66596556"
+    "hasLicense": "False",
+    "Version": "107020118"
   },
   {
     "ID": "977",
@@ -35896,8 +35896,8 @@
     "Nombre": "MARTHA ELIA",
     "Apellidos": "LARES RODRIGUEZ",
     "Telefono": "6563077110",
-    "VigenciaInicio": "28/07/2026 12:00:00",
-    "VigenciaFin": "28/10/2026 12:00:00",
+    "VigenciaInicio": "28/07/2026 18:00:00",
+    "VigenciaFin": "28/10/2026 18:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "068f8ff4-202a-4670-8922-4ef7ea721152",
@@ -35906,9 +35906,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "28/07/2026 14:44:32",
-    "IdModificadoPor": "4",
-    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
+    "Modificado": "04/12/2026 17:18:50",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "951",
     "ClavePosicion": "POS-0958",
     "Posicion": "ASESOR DE VENTA JUAREZ",
@@ -35923,8 +35923,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "702",
-    "hasLicense": "True",
-    "Version": "56397629"
+    "hasLicense": "False",
+    "Version": "107020110"
   },
   {
     "ID": "979",
@@ -35933,8 +35933,8 @@
     "Nombre": "PAOLA JAZMIN",
     "Apellidos": "PUENTE CASTRO",
     "Telefono": "8684796167",
-    "VigenciaInicio": "02/07/2026 18:00:00",
-    "VigenciaFin": "01/09/2026 18:00:00",
+    "VigenciaInicio": "03/07/2026",
+    "VigenciaFin": "02/09/2026",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "e034c871-be30-45f2-9bca-6e18737fe681",
@@ -35943,9 +35943,9 @@
     "IdDashBoard": "",
     "IdCreadoPor": "904",
     "CreadoPor": "CHRISTIAN",
-    "Modificado": "31/07/2026 00:19:38",
-    "IdModificadoPor": "4",
-    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
+    "Modificado": "04/12/2026 17:18:40",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "952",
     "ClavePosicion": "POS-0959",
     "Posicion": "ASESOR DE VENTA MATAMOROS",
@@ -35960,8 +35960,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "703",
-    "hasLicense": "True",
-    "Version": "64298255"
+    "hasLicense": "False",
+    "Version": "107020103"
   },
   {
     "ID": "980",
@@ -36109,7 +36109,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105372042"
+    "Version": "107028116"
   },
   {
     "ID": "998",
@@ -36257,7 +36257,7 @@
     "Comisionable": "True",
     "ID_1": "711",
     "hasLicense": "True",
-    "Version": "105387576"
+    "Version": "106886264"
   },
   {
     "ID": "1002",
@@ -36405,7 +36405,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104720394"
+    "Version": "106083901"
   },
   {
     "ID": "1008",
@@ -36479,7 +36479,7 @@
     "Comisionable": "False",
     "ID_1": "735",
     "hasLicense": "True",
-    "Version": "99977346"
+    "Version": "106601502"
   },
   {
     "ID": "1010",
@@ -36552,7 +36552,7 @@
     "Bloqueado": "0",
     "Comisionable": "",
     "ID_1": "",
-    "hasLicense": "True",
+    "hasLicense": "False",
     "Version": "62017045"
   },
   {
@@ -36747,8 +36747,8 @@
     "Nombre": "MARY CARMEN MIREYA",
     "Apellidos": "VELASCO MERCADO",
     "Telefono": "9999999999",
-    "VigenciaInicio": "16/08/2026 12:00:00",
-    "VigenciaFin": "16/10/2026 12:00:00",
+    "VigenciaInicio": "16/08/2026 18:00:00",
+    "VigenciaFin": "16/10/2026 18:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "8d83d4cb-21a7-40e7-9c58-2192d15b4b1f",
@@ -36757,9 +36757,9 @@
     "IdDashBoard": "",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "17/08/2026 15:16:02",
-    "IdModificadoPor": "975",
-    "ModificadoPor": "SANTOS PEREZ TOLENTINO",
+    "Modificado": "04/12/2026 17:18:17",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "969",
     "ClavePosicion": "POS-0976",
     "Posicion": "ASESOR DE VENTA TAMPICO",
@@ -36774,8 +36774,8 @@
     "Bloqueado": "0",
     "Comisionable": "",
     "ID_1": "",
-    "hasLicense": "True",
-    "Version": "61255599"
+    "hasLicense": "False",
+    "Version": "107020095"
   },
   {
     "ID": "1018",
@@ -36784,8 +36784,8 @@
     "Nombre": "JOVITA ESMERALDA ",
     "Apellidos": "QUINTERO SALAZAR",
     "Telefono": "8991227185",
-    "VigenciaInicio": "21/07/2026",
-    "VigenciaFin": "21/10/2026",
+    "VigenciaInicio": "21/07/2026 06:00:00",
+    "VigenciaFin": "21/10/2026 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "7e62947e-e787-4eb7-ac38-6376155c102e",
@@ -36794,9 +36794,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "17/08/2026 22:12:30",
-    "IdModificadoPor": "975",
-    "ModificadoPor": "SANTOS PEREZ TOLENTINO",
+    "Modificado": "04/12/2026 17:18:06",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "972",
     "ClavePosicion": "POS-0979",
     "Posicion": "ASESOR DE VENTA REYNOSA",
@@ -36811,8 +36811,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "717",
-    "hasLicense": "True",
-    "Version": "61487212"
+    "hasLicense": "False",
+    "Version": "107020088"
   },
   {
     "ID": "1019",
@@ -36821,8 +36821,8 @@
     "Nombre": "JULIO",
     "Apellidos": "CORTES RODRIGUEZ",
     "Telefono": "8992512496",
-    "VigenciaInicio": "21/07/2026",
-    "VigenciaFin": "21/10/2026",
+    "VigenciaInicio": "21/07/2026 06:00:00",
+    "VigenciaFin": "21/10/2026 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "49c563fa-e2f6-4b25-832e-4d733ebcacfb",
@@ -36831,9 +36831,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "17/08/2026 22:14:20",
-    "IdModificadoPor": "975",
-    "ModificadoPor": "SANTOS PEREZ TOLENTINO",
+    "Modificado": "04/12/2026 17:17:55",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "973",
     "ClavePosicion": "POS-0980",
     "Posicion": "ASESOR DE VENTA REYNOSA",
@@ -36848,8 +36848,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "720",
-    "hasLicense": "True",
-    "Version": "61488723"
+    "hasLicense": "False",
+    "Version": "107020077"
   },
   {
     "ID": "1020",
@@ -36858,8 +36858,8 @@
     "Nombre": "GERARDO",
     "Apellidos": "CRUZ VIDAL",
     "Telefono": "8999400649",
-    "VigenciaInicio": "21/07/2026",
-    "VigenciaFin": "21/10/2026",
+    "VigenciaInicio": "21/07/2026 06:00:00",
+    "VigenciaFin": "21/10/2026 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "684fb05e-ae55-4114-9cec-0aff4706d441",
@@ -36868,9 +36868,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "17/08/2026 22:16:24",
-    "IdModificadoPor": "975",
-    "ModificadoPor": "SANTOS PEREZ TOLENTINO",
+    "Modificado": "04/12/2026 17:17:42",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "974",
     "ClavePosicion": "POS-0981",
     "Posicion": "ASESOR DE VENTA REYNOSA",
@@ -36885,8 +36885,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "721",
-    "hasLicense": "True",
-    "Version": "61495740"
+    "hasLicense": "False",
+    "Version": "107020069"
   },
   {
     "ID": "1021",
@@ -36932,8 +36932,8 @@
     "Nombre": "ELIUD ALEJANDRO ",
     "Apellidos": " MARTINEZ LOPEZ",
     "Telefono": "8992149869",
-    "VigenciaInicio": "21/07/2026",
-    "VigenciaFin": "21/10/2026",
+    "VigenciaInicio": "21/07/2026 06:00:00",
+    "VigenciaFin": "21/10/2026 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "ab70b10c-a3b8-494f-bdea-06bf0d0f9675",
@@ -36942,9 +36942,9 @@
     "IdDashBoard": "",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "17/08/2026 22:20:04",
-    "IdModificadoPor": "975",
-    "ModificadoPor": "SANTOS PEREZ TOLENTINO",
+    "Modificado": "04/12/2026 17:17:29",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "976",
     "ClavePosicion": "POS-0983",
     "Posicion": "ASESOR DE VENTA REYNOSA",
@@ -36959,8 +36959,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "723",
-    "hasLicense": "True",
-    "Version": "61498928"
+    "hasLicense": "False",
+    "Version": "107020062"
   },
   {
     "ID": "1023",
@@ -36969,8 +36969,8 @@
     "Nombre": "JOSE MANUEL",
     "Apellidos": "HERNANDEZ RAMOS",
     "Telefono": "8992459871",
-    "VigenciaInicio": "21/07/2026",
-    "VigenciaFin": "21/10/2026",
+    "VigenciaInicio": "21/07/2026 06:00:00",
+    "VigenciaFin": "21/10/2026 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "175cc35d-18a0-474e-a24b-31aacbb92767",
@@ -36979,9 +36979,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "17/08/2026 22:21:17",
-    "IdModificadoPor": "975",
-    "ModificadoPor": "SANTOS PEREZ TOLENTINO",
+    "Modificado": "04/12/2026 17:17:20",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "977",
     "ClavePosicion": "POS-0984",
     "Posicion": "ASESOR DE VENTA REYNOSA",
@@ -36996,8 +36996,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "724",
-    "hasLicense": "True",
-    "Version": "61501656"
+    "hasLicense": "False",
+    "Version": "107020053"
   },
   {
     "ID": "1024",
@@ -37006,8 +37006,8 @@
     "Nombre": "JAIME",
     "Apellidos": "DEL ANGEL TELLEZ",
     "Telefono": "8993262887",
-    "VigenciaInicio": "29/07/2026",
-    "VigenciaFin": "29/10/2026",
+    "VigenciaInicio": "29/07/2026 06:00:00",
+    "VigenciaFin": "29/10/2026 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "1ac7dec8-1628-40df-aea6-340d90190eb5",
@@ -37016,9 +37016,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "17/08/2026 22:23:16",
-    "IdModificadoPor": "975",
-    "ModificadoPor": "SANTOS PEREZ TOLENTINO",
+    "Modificado": "04/12/2026 17:17:09",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "978",
     "ClavePosicion": "POS-0985",
     "Posicion": "ASESOR DE VENTA REYNOSA",
@@ -37033,8 +37033,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "719",
-    "hasLicense": "True",
-    "Version": "61505089"
+    "hasLicense": "False",
+    "Version": "107020044"
   },
   {
     "ID": "1025",
@@ -37117,8 +37117,8 @@
     "Nombre": "LUZ AURORA",
     "Apellidos": "JIMENEZ MORTEO",
     "Telefono": "0000000000",
-    "VigenciaInicio": "18/08/2026 06:00:00",
-    "VigenciaFin": "18/10/2026 06:00:00",
+    "VigenciaInicio": "18/08/2026 12:00:00",
+    "VigenciaFin": "18/10/2026 12:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "cb2a7f0e-f79e-4e8c-b0cf-6749d1aeb75a",
@@ -37127,9 +37127,9 @@
     "IdDashBoard": "251",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "17/08/2026 22:34:18",
-    "IdModificadoPor": "975",
-    "ModificadoPor": "SANTOS PEREZ TOLENTINO",
+    "Modificado": "04/12/2026 17:16:59",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "980",
     "ClavePosicion": "POS-0987",
     "Posicion": "ASESOR DE VENTA PDC",
@@ -37144,8 +37144,8 @@
     "Bloqueado": "0",
     "Comisionable": "True",
     "ID_1": "716",
-    "hasLicense": "True",
-    "Version": "61598151"
+    "hasLicense": "False",
+    "Version": "107020037"
   },
   {
     "ID": "1028",
@@ -37709,8 +37709,8 @@
     "Nombre": "VANESSA",
     "Apellidos": "VÁZQUEZ VÁZQUEZ",
     "Telefono": "9999999999",
-    "VigenciaInicio": "08/09/2026 20:00:00",
-    "VigenciaFin": "09/03/2027 12:00:00",
+    "VigenciaInicio": "09/09/2026 02:00:00",
+    "VigenciaFin": "09/03/2027 18:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "2c7863a0-3488-4f5e-aa57-6527ae0f2130",
@@ -37719,7 +37719,7 @@
     "IdDashBoard": "826",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "09/11/2026 14:15:14",
+    "Modificado": "01/12/2026 22:12:08",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "991",
@@ -37737,7 +37737,7 @@
     "Comisionable": "True",
     "ID_1": "733",
     "hasLicense": "True",
-    "Version": "105387191"
+    "Version": "106218605"
   },
   {
     "ID": "1044",
@@ -37959,7 +37959,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387007"
+    "Version": "107027373"
   },
   {
     "ID": "1051",
@@ -38005,8 +38005,8 @@
     "Nombre": "YEUDIEL ESTEBAN",
     "Apellidos": "RICHARD PEREZ",
     "Telefono": "9999999999",
-    "VigenciaInicio": "23/10/2026 06:00:00",
-    "VigenciaFin": "23/12/2026",
+    "VigenciaInicio": "23/10/2026 12:00:00",
+    "VigenciaFin": "23/12/2026 06:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "f52ca2b4-2dc0-410b-8ddf-90b3b9392809",
@@ -38015,7 +38015,7 @@
     "IdDashBoard": "",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "30/11/2026 14:05:49",
+    "Modificado": "03/12/2026 15:55:39",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "1000",
@@ -38033,7 +38033,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387706"
+    "Version": "107030699"
   },
   {
     "ID": "1053",
@@ -38329,7 +38329,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105387595"
+    "Version": "107020438"
   },
   {
     "ID": "1061",
@@ -38708,8 +38708,8 @@
     "Nombre": "LEONARDO RAMOS ",
     "Apellidos": "SANCHEZ",
     "Telefono": "9999999999",
-    "VigenciaInicio": "22/09/2026 06:00:00",
-    "VigenciaFin": "23/12/2026 06:00:00",
+    "VigenciaInicio": "22/09/2026 12:00:00",
+    "VigenciaFin": "23/12/2026 12:00:00",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "5d4e0abe-9a7c-406c-b3ef-4f67665c913a",
@@ -38718,7 +38718,7 @@
     "IdDashBoard": "",
     "IdCreadoPor": "1052",
     "CreadoPor": "YEUDIEL ESTEBAN",
-    "Modificado": "28/09/2026 17:33:48",
+    "Modificado": "02/12/2026 15:47:45",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "1021",
@@ -38736,7 +38736,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104133196"
+    "Version": "106837207"
   },
   {
     "ID": "1072",
@@ -38810,7 +38810,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105110450"
+    "Version": "106888502"
   },
   {
     "ID": "1074",
@@ -38847,7 +38847,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105105806"
+    "Version": "106903093"
   },
   {
     "ID": "1075",
@@ -39069,7 +39069,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105296886"
+    "Version": "106010986"
   },
   {
     "ID": "1081",
@@ -39143,7 +39143,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104738112"
+    "Version": "107026175"
   },
   {
     "ID": "1083",
@@ -39162,7 +39162,7 @@
     "IdDashBoard": "",
     "IdCreadoPor": "975",
     "CreadoPor": "SANTOS",
-    "Modificado": "21/10/2026 22:42:53",
+    "Modificado": "02/12/2026 18:17:15",
     "IdModificadoPor": "1",
     "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "1032",
@@ -39180,7 +39180,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "89900456"
+    "Version": "106218525"
   },
   {
     "ID": "1084",
@@ -39587,7 +39587,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "105129115"
+    "Version": "107010520"
   },
   {
     "ID": "1095",
@@ -39624,7 +39624,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104638305"
+    "Version": "106785959"
   },
   {
     "ID": "1096",
@@ -39735,7 +39735,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104674809"
+    "Version": "106911195"
   },
   {
     "ID": "1099",
@@ -39846,7 +39846,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104919571"
+    "Version": "106735156"
   },
   {
     "ID": "1102",
@@ -40051,8 +40051,8 @@
     "IdCreadoPor": "1052",
     "CreadoPor": "YEUDIEL ESTEBAN",
     "Modificado": "18/11/2026 21:11:17",
-    "IdModificadoPor": "975",
-    "ModificadoPor": "SANTOS PEREZ TOLENTINO",
+    "IdModificadoPor": "1",
+    "ModificadoPor": "ADMINISTRADOR EK10",
     "IdPosicion": "1054",
     "ClavePosicion": "POS-1065",
     "Posicion": "RESIDENTE DE OBRA QUERETARO BALLESTA",
@@ -40068,7 +40068,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104689476"
+    "Version": "106886130"
   },
   {
     "ID": "1108",
@@ -40851,11 +40851,11 @@
     "ID": "1129",
     "Clave": "compras2@grupovelas.com",
     "Email": "compras2@grupovelas.com",
-    "Nombre": "MARLEN  DESIREE",
+    "Nombre": "MARLENE  DESIREE",
     "Apellidos": "FLORENTINO MAR",
     "Telefono": "0101010101",
-    "VigenciaInicio": "16/11/2026 12:00:00",
-    "VigenciaFin": "18/01/2027 12:00:00",
+    "VigenciaInicio": "17/11/2026",
+    "VigenciaFin": "19/01/2027",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "e4f3350f-f01f-4967-be09-fe2de3cb2491",
@@ -40864,9 +40864,9 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "904",
     "CreadoPor": "CHRISTIAN",
-    "Modificado": "18/11/2026 17:27:48",
-    "IdModificadoPor": "1",
-    "ModificadoPor": "ADMINISTRADOR EK10",
+    "Modificado": "04/12/2026 17:06:31",
+    "IdModificadoPor": "904",
+    "ModificadoPor": "CHRISTIAN HERNANDEZ CANDELAS",
     "IdPosicion": "682",
     "ClavePosicion": "POS-0691",
     "Posicion": "COMPRADOR MATAMOROS",
@@ -40882,7 +40882,7 @@
     "Comisionable": "",
     "ID_1": "",
     "hasLicense": "True",
-    "Version": "104991876"
+    "Version": "107015818"
   },
   {
     "ID": "1130",
@@ -41067,7 +41067,7 @@
     "Comisionable": "True",
     "ID_1": "759",
     "hasLicense": "True",
-    "Version": "104664136"
+    "Version": "106836117"
   },
   {
     "ID": "1135",
@@ -41086,9 +41086,9 @@
     "IdDashBoard": "341",
     "IdCreadoPor": "4",
     "CreadoPor": "LUIS SOTERO",
-    "Modificado": "23/11/2026 20:21:57",
-    "IdModificadoPor": "1",
-    "ModificadoPor": "ADMINISTRADOR EK10",
+    "Modificado": "02/12/2026 17:30:02",
+    "IdModificadoPor": "1135",
+    "ModificadoPor": "ALDAIR RAMIREZ LORENZO",
     "IdPosicion": "1080",
     "ClavePosicion": "POS-1091",
     "Posicion": "LIDER DE VENTAS REYNOSA",
@@ -41104,7 +41104,7 @@
     "Comisionable": "True",
     "ID_1": "760",
     "hasLicense": "True",
-    "Version": "104912701"
+    "Version": "106145477"
   },
   {
     "ID": "1136",
@@ -41187,8 +41187,8 @@
     "Nombre": "DULCE MARIA",
     "Apellidos": "ROMERO GUERRA",
     "Telefono": "0101010101",
-    "VigenciaInicio": "27/11/2026 18:00:00",
-    "VigenciaFin": "25/02/2027 18:00:00",
+    "VigenciaInicio": "27/01/2027 06:00:00",
+    "VigenciaFin": "26/02/2027",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "63840ba2-a65e-42a5-8691-6316719757f1",
@@ -41197,9 +41197,9 @@
     "IdDashBoard": "",
     "IdCreadoPor": "1052",
     "CreadoPor": "YEUDIEL ESTEBAN",
-    "Modificado": "27/11/2026 14:26:57",
-    "IdModificadoPor": "1052",
-    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
+    "Modificado": "02/12/2026 18:00:52",
+    "IdModificadoPor": "4",
+    "ModificadoPor": "LUIS SOTERO CRUZ GOMEZ",
     "IdPosicion": "1083",
     "ClavePosicion": "POS-1094",
     "Posicion": "ASESOR DE VENTAS REYNOSA",
@@ -41215,7 +41215,7 @@
     "Comisionable": "True",
     "ID_1": "763",
     "hasLicense": "True",
-    "Version": "104279091"
+    "Version": "106179260"
   },
   {
     "ID": "1139",
@@ -41594,17 +41594,17 @@
     "Nombre": "MARISOL",
     "Apellidos": "OLVERA RODRIGUEZ",
     "Telefono": "0101010101",
-    "VigenciaInicio": "01/12/2026 18:00:00",
-    "VigenciaFin": "01/03/2027 18:00:00",
+    "VigenciaInicio": "02/12/2026",
+    "VigenciaFin": "02/03/2027",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "26a412ad-19fa-4fd7-b4bc-4a754fbb273e",
-    "IdAgente": "",
+    "IdAgente": "771",
     "Creado": "01/12/2026 14:39:56",
     "IdDashBoard": "",
     "IdCreadoPor": "1052",
     "CreadoPor": "YEUDIEL ESTEBAN",
-    "Modificado": "01/12/2026 14:46:34",
+    "Modificado": "01/12/2026 15:03:46",
     "IdModificadoPor": "1052",
     "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
     "IdPosicion": "1093",
@@ -41619,10 +41619,10 @@
     "IdAreaOrganizacion": "797",
     "AreaOrganizacion": "VENTAS",
     "Bloqueado": "0",
-    "Comisionable": "",
-    "ID_1": "",
+    "Comisionable": "True",
+    "ID_1": "771",
     "hasLicense": "True",
-    "Version": "105387527"
+    "Version": "105388358"
   },
   {
     "ID": "1150",
@@ -41631,22 +41631,170 @@
     "Nombre": "DORIAN MICHELLE",
     "Apellidos": "PEDRAZA BENAVENTE",
     "Telefono": "0101010101",
-    "VigenciaInicio": "01/12/2026 12:00:00",
-    "VigenciaFin": "01/03/2027 12:00:00",
+    "VigenciaInicio": "02/12/2026",
+    "VigenciaFin": "02/03/2027",
     "InicioOperaciones": "",
     "IdCliente": "",
     "UUID": "596b0c54-1489-4f29-8711-f25a55190235",
-    "IdAgente": "",
+    "IdAgente": "770",
     "Creado": "01/12/2026 14:50:16",
+    "IdDashBoard": "251",
+    "IdCreadoPor": "1052",
+    "CreadoPor": "YEUDIEL ESTEBAN",
+    "Modificado": "01/12/2026 15:06:39",
+    "IdModificadoPor": "1",
+    "ModificadoPor": "ADMINISTRADOR EK10",
+    "IdPosicion": "1094",
+    "ClavePosicion": "POS-1106",
+    "Posicion": "ASESOR DE VENTA TAMPICO",
+    "IdEstatus": "13",
+    "Estatus": "Activo",
+    "IdTimeZone": "172",
+    "TimeZone": "(UTC-06:00) Guadalajara, Ciudad de México, Monterrey",
+    "IdIdioma": "384",
+    "Idioma": "Español (México)",
+    "IdAreaOrganizacion": "797",
+    "AreaOrganizacion": "VENTAS",
+    "Bloqueado": "0",
+    "Comisionable": "True",
+    "ID_1": "770",
+    "hasLicense": "True",
+    "Version": "105496844"
+  },
+  {
+    "ID": "1151",
+    "Clave": "gerardo.ramirez@gmail.com",
+    "Email": "gerardo.ramirez@gmail.com",
+    "Nombre": "GERARDO",
+    "Apellidos": "RAMIREZ",
+    "Telefono": "0101010101",
+    "VigenciaInicio": "02/12/2026 18:00:00",
+    "VigenciaFin": "02/03/2027 18:00:00",
+    "InicioOperaciones": "",
+    "IdCliente": "",
+    "UUID": "55857e97-34c7-490a-a075-b82706fdffaa",
+    "IdAgente": "",
+    "Creado": "01/12/2026 16:42:53",
     "IdDashBoard": "",
     "IdCreadoPor": "1052",
     "CreadoPor": "YEUDIEL ESTEBAN",
-    "Modificado": "01/12/2026 14:52:27",
+    "Modificado": "01/12/2026 17:16:21",
     "IdModificadoPor": "1052",
     "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
-    "IdPosicion": "",
-    "ClavePosicion": "",
-    "Posicion": "",
+    "IdPosicion": "1095",
+    "ClavePosicion": "POS-1107",
+    "Posicion": "RESIDENTE DE OBRA TAMPICO",
+    "IdEstatus": "13",
+    "Estatus": "Activo",
+    "IdTimeZone": "172",
+    "TimeZone": "(UTC-06:00) Guadalajara, Ciudad de México, Monterrey",
+    "IdIdioma": "384",
+    "Idioma": "Español (México)",
+    "IdAreaOrganizacion": "3444",
+    "AreaOrganizacion": "RESIDENTE DE OBRA",
+    "Bloqueado": "0",
+    "Comisionable": "",
+    "ID_1": "",
+    "hasLicense": "False",
+    "Version": "105648521"
+  },
+  {
+    "ID": "1152",
+    "Clave": "sdelgado3029@gmail.com",
+    "Email": "sdelgado3029@gmail.com",
+    "Nombre": "SANDRA",
+    "Apellidos": "BONILLA DELGADO",
+    "Telefono": "0101010101",
+    "VigenciaInicio": "02/12/2026 18:00:00",
+    "VigenciaFin": "02/03/2027 18:00:00",
+    "InicioOperaciones": "",
+    "IdCliente": "",
+    "UUID": "e4769ea2-ad5a-4603-83af-b9453eee0c61",
+    "IdAgente": "773",
+    "Creado": "02/12/2026 21:29:53",
+    "IdDashBoard": "",
+    "IdCreadoPor": "1052",
+    "CreadoPor": "YEUDIEL ESTEBAN",
+    "Modificado": "02/12/2026 23:02:55",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
+    "IdPosicion": "1096",
+    "ClavePosicion": "POS-1108",
+    "Posicion": "ASESOR DE VENTA TAMPICO",
+    "IdEstatus": "13",
+    "Estatus": "Activo",
+    "IdTimeZone": "172",
+    "TimeZone": "(UTC-06:00) Guadalajara, Ciudad de México, Monterrey",
+    "IdIdioma": "384",
+    "Idioma": "Español (México)",
+    "IdAreaOrganizacion": "797",
+    "AreaOrganizacion": "VENTAS",
+    "Bloqueado": "0",
+    "Comisionable": "True",
+    "ID_1": "773",
+    "hasLicense": "False",
+    "Version": "106591382"
+  },
+  {
+    "ID": "1153",
+    "Clave": "midanilpz@hotmail.com",
+    "Email": "midanilpz@hotmail.com",
+    "Nombre": "MIGUEL ANGEL",
+    "Apellidos": "MARTINEZ PALACIOS",
+    "Telefono": "0101010101",
+    "VigenciaInicio": "02/12/2026 12:00:00",
+    "VigenciaFin": "02/03/2027 12:00:00",
+    "InicioOperaciones": "",
+    "IdCliente": "",
+    "UUID": "a2108891-cace-4a08-a7e3-1bb2a97c4e1c",
+    "IdAgente": "774",
+    "Creado": "03/12/2026 00:06:41",
+    "IdDashBoard": "",
+    "IdCreadoPor": "1052",
+    "CreadoPor": "YEUDIEL ESTEBAN",
+    "Modificado": "03/12/2026 00:07:03",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
+    "IdPosicion": "1097",
+    "ClavePosicion": "POS-1109",
+    "Posicion": "BROKER QUERETARO",
+    "IdEstatus": "13",
+    "Estatus": "Activo",
+    "IdTimeZone": "172",
+    "TimeZone": "(UTC-06:00) Guadalajara, Ciudad de México, Monterrey",
+    "IdIdioma": "384",
+    "Idioma": "Español (México)",
+    "IdAreaOrganizacion": "797",
+    "AreaOrganizacion": "VENTAS",
+    "Bloqueado": "0",
+    "Comisionable": "True",
+    "ID_1": "774",
+    "hasLicense": "False",
+    "Version": "106599888"
+  },
+  {
+    "ID": "1154",
+    "Clave": "sandrabonillaventas",
+    "Email": "sandrabonillaventas@gmail.com",
+    "Nombre": "SANDRA",
+    "Apellidos": "BONILLA",
+    "Telefono": "8100000000",
+    "VigenciaInicio": "03/12/2026 12:00:00",
+    "VigenciaFin": "31/12/2099 12:00:00",
+    "InicioOperaciones": "",
+    "IdCliente": "",
+    "UUID": "6c1e13c3-8b34-46be-a74e-509459a38d9c",
+    "IdAgente": "",
+    "Creado": "03/12/2026 18:56:28",
+    "IdDashBoard": "",
+    "IdCreadoPor": "1052",
+    "CreadoPor": "YEUDIEL ESTEBAN",
+    "Modificado": "03/12/2026 19:00:04",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
+    "IdPosicion": "1098",
+    "ClavePosicion": "POS-1100",
+    "Posicion": "ASESOR DE VENTA TAMPICO",
     "IdEstatus": "13",
     "Estatus": "Activo",
     "IdTimeZone": "172",
@@ -41658,7 +41806,81 @@
     "Bloqueado": "0",
     "Comisionable": "",
     "ID_1": "",
-    "hasLicense": "True",
-    "Version": "105387695"
+    "hasLicense": "False",
+    "Version": "106832568"
+  },
+  {
+    "ID": "1155",
+    "Clave": "sichimex16@gmail.com",
+    "Email": "sichimex16@gmail.com",
+    "Nombre": "ISMAEL",
+    "Apellidos": "TORRES",
+    "Telefono": "0101010101",
+    "VigenciaInicio": "05/12/2026 12:00:00",
+    "VigenciaFin": "05/03/2027 12:00:00",
+    "InicioOperaciones": "",
+    "IdCliente": "",
+    "UUID": "5b4c5884-7218-48c2-b153-e34e43f3cd36",
+    "IdAgente": "",
+    "Creado": "04/12/2026 16:40:01",
+    "IdDashBoard": "",
+    "IdCreadoPor": "1060",
+    "CreadoPor": "CLAUDIA SARAÍ",
+    "Modificado": "04/12/2026 17:21:24",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
+    "IdPosicion": "1099",
+    "ClavePosicion": "POS-1110",
+    "Posicion": "BROKER LOS CABOS",
+    "IdEstatus": "13",
+    "Estatus": "Activo",
+    "IdTimeZone": "172",
+    "TimeZone": "(UTC-06:00) Guadalajara, Ciudad de México, Monterrey",
+    "IdIdioma": "384",
+    "Idioma": "Español (México)",
+    "IdAreaOrganizacion": "797",
+    "AreaOrganizacion": "VENTAS",
+    "Bloqueado": "0",
+    "Comisionable": "",
+    "ID_1": "",
+    "hasLicense": "False",
+    "Version": "107020180"
+  },
+  {
+    "ID": "1156",
+    "Clave": "abadillob.trescantos",
+    "Email": "abadillob.trescantos@gmail.com",
+    "Nombre": "ANDRÉS",
+    "Apellidos": "BADILLO BALLESTEROS",
+    "Telefono": "8100000000",
+    "VigenciaInicio": "04/12/2026",
+    "VigenciaFin": "31/12/2099",
+    "InicioOperaciones": "",
+    "IdCliente": "",
+    "UUID": "b94f4898-fc2a-4095-88b8-d2b9b83e64c7",
+    "IdAgente": "",
+    "Creado": "04/12/2026 18:39:21",
+    "IdDashBoard": "",
+    "IdCreadoPor": "1052",
+    "CreadoPor": "YEUDIEL ESTEBAN",
+    "Modificado": "04/12/2026 18:39:21",
+    "IdModificadoPor": "1052",
+    "ModificadoPor": "YEUDIEL ESTEBAN RICHARD PEREZ",
+    "IdPosicion": "1100",
+    "ClavePosicion": "POS-1111",
+    "Posicion": "ASESOR DE VENTA QUERETARO",
+    "IdEstatus": "13",
+    "Estatus": "Activo",
+    "IdTimeZone": "172",
+    "TimeZone": "(UTC-06:00) Guadalajara, Ciudad de México, Monterrey",
+    "IdIdioma": "384",
+    "Idioma": "Español (México)",
+    "IdAreaOrganizacion": "2453",
+    "AreaOrganizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
+    "Bloqueado": "0",
+    "Comisionable": "",
+    "ID_1": "",
+    "hasLicense": "False",
+    "Version": "107029100"
   }
 ]

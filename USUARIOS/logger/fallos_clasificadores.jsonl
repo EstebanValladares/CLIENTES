@@ -957,3 +957,69 @@
 {"fecha": "2026-12-01 16:36:49", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
 {"fecha": "2026-12-01 16:39:41", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
 {"fecha": "2026-12-01 16:41:32", "usuario": "ASESOR DE VENTAS JUAREZ", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "TODOS", "detalle_error": "No se pudo seleccionar en el desplegable"}
+{"fecha": "2026-12-02 15:17:52", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Autorizaciones", "nombre_clasificador": "BTN-REENVIO-AUTORIZACION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:18:28", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:18:39", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:18:51", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:19:06", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:19:37", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "AVA-002", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:19:45", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-001", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:19:52", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-002", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:20:00", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-003", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:20:09", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "AVA-001", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:20:22", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "AVA-004", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:20:32", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-004", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:20:44", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-005", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:20:57", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "AVA-003", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:21:21", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-016", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:21:41", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-017", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:21:48", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-007", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:21:54", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:22:00", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-008", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:22:10", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-009", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:22:23", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-010", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:22:31", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-011", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:22:40", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-012", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:22:48", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-013", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:22:53", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-014", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:22:59", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "TAM-015", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:23:26", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "PLAZAS", "nombre_clasificador": "TAM", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:24:01", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0004", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:24:13", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0003", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:24:24", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0002", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:24:45", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:24:52", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0001", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:25:02", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0005", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:25:42", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "EXPEDIENTE INCOMPLETO", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:25:53", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "AUTORIZACIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:26:15", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN EN ESPECIE", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:26:30", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "ETIQUETA DE EXPEDIENTE", "nombre_clasificador": "CON PROMOCIÓN ESPECIAL", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:27:00", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "CI", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:27:10", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "V-EDICIONCONPP", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:27:15", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "GI", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:28:01", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "PROSPECTOS CLIENTES", "nombre_clasificador": "P-PROSPECTO-EDICION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:28:37", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Estatus.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:28:48", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "PorcentajeAvance.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:28:55", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Ubicacion.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:29:05", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "EntregaServicioCliente.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:29:12", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "EtapasVentas.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:29:20", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Financiamiento.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 15:29:29", "usuario": "ASESOR DE VENTA TAMPICO", "tipo_clasificador": "Vistas GIS", "nombre_clasificador": "Prototipo.ID", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 17:59:12", "usuario": "BROKER QUERETARO", "tipo_clasificador": "Clasificador de Autorizaciones", "nombre_clasificador": "BTN-REENVIO-AUTORIZACION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 17:59:20", "usuario": "BROKER QUERETARO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 17:59:23", "usuario": "BROKER QUERETARO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 17:59:25", "usuario": "BROKER QUERETARO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 17:59:28", "usuario": "BROKER QUERETARO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-REGISTRO-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 17:59:36", "usuario": "BROKER QUERETARO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "QRO-001", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 17:59:43", "usuario": "BROKER QUERETARO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "QRO-006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 17:59:45", "usuario": "BROKER QUERETARO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "QRO-005", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:00:03", "usuario": "BROKER QUERETARO", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:00:24", "usuario": "BROKER QUERETARO", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "V-EDICIONCONPP", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:00:27", "usuario": "BROKER QUERETARO", "tipo_clasificador": "PROCESOS DE VENTA", "nombre_clasificador": "GI", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:04:23", "usuario": "BROKER QUERETARO", "tipo_clasificador": "Clasificador de Autorizaciones", "nombre_clasificador": "BTN-REENVIO-AUTORIZACION", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:04:41", "usuario": "BROKER QUERETARO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIACION-ESPECIAL-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:04:43", "usuario": "BROKER QUERETARO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-ASOCIAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:04:45", "usuario": "BROKER QUERETARO", "tipo_clasificador": "Clasificador de Prospectos", "nombre_clasificador": "P-DESCARTAR-BOLETA", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:04:57", "usuario": "BROKER QUERETARO", "tipo_clasificador": "DESARROLLOS", "nombre_clasificador": "QRO-001", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:05:10", "usuario": "BROKER QUERETARO", "tipo_clasificador": "PLAZAS", "nombre_clasificador": "QRO", "detalle_error": "Hijo no encontrado en la tabla"}
+{"fecha": "2026-12-02 18:05:21", "usuario": "BROKER QUERETARO", "tipo_clasificador": "ETAPAS DE SEGUIMIENTO", "nombre_clasificador": "ET-0006", "detalle_error": "Hijo no encontrado en la tabla"}

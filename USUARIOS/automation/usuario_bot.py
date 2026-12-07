@@ -333,21 +333,41 @@ def configurar_agente_comisionable(driver: Any) -> bool:
                 btn_guardar.click()
             except Exception:
                 driver.execute_script("arguments[0].click();", btn_guardar)
-            time.sleep(1.2)
+
+            # Esperar a que termine de guardar y vuelva a modo lectura (reaparece botón Editar)
+            try:
+                WebDriverWait(driver, TIMEOUT_MEDIO).until(
+                    EC.presence_of_element_located(
+                        (By.XPATH, "//button[contains(@class, 'btn-editar') or contains(@title, 'Editar')]")
+                    )
+                )
+            except Exception:
+                time.sleep(1.5)
             print("  [AGENTE] Información de Agente guardada.")
         except Exception as e_save:
             print(f"  [AGENTE] [AVISO]: No se pudo presionar Guardar en Agente: {e_save}")
 
-        # Regresar al formulario de nuevo usuario
+        # Regresar usando el botón de flecha 'Regresar' de la SPA (conserva el estado de Comisionable)
         try:
-            btn_regresar = driver.find_element(By.XPATH, "//button[contains(@class, 'btn-cancelar') or @title='Regresar']")
+            btn_regresar = WebDriverWait(driver, TIMEOUT_CORTO).until(
+                EC.element_to_be_clickable(
+                    (
+                        By.XPATH,
+                        "//button[contains(@class, 'btn-cancelar') and (@aria-label='Regresar' or @data-tip='Regresar' or @title='Regresar')] | //button[contains(@class, 'btn-cancelar')]",
+                    )
+                )
+            )
+            driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", btn_regresar)
+            time.sleep(0.2)
             try:
                 btn_regresar.click()
             except Exception:
                 driver.execute_script("arguments[0].click();", btn_regresar)
-            time.sleep(0.8)
-        except Exception:
-            pass
+
+            WebDriverWait(driver, TIMEOUT_MEDIO).until(lambda d: "/usuarios/id" in d.current_url)
+            print("  [AGENTE] Regresó al formulario de usuario con el botón Regresar.")
+        except Exception as e_reg:
+            print(f"  [AGENTE] [AVISO]: Botón Regresar no redirigió a tiempo ({e_reg}).")
 
         if "/usuarios/id" not in driver.current_url:
             driver.get(ARYVE_NUEVO_USUARIO_URL)
@@ -366,6 +386,110 @@ def configurar_agente_comisionable(driver: Any) -> bool:
                 )
             except Exception:
                 pass
+        return False
+
+
+def seleccionar_posicion_disponible(driver: Any, selector_caja: str, nombre_puesto: str) -> bool:
+    """
+    Abre el desplegable de POSICIÓN en Aryve (después de llenar datos básicos y antes de Área)
+    y selecciona la opción POS-XXXX disponible más reciente (priorizando coincidencia con el puesto).
+    Si solo aparece 'Sin Posición', cierra rápido sin bloquear.
+    """
+    from selenium.webdriver.common.keys import Keys
+
+    puesto_obj = (nombre_puesto or "").strip().upper()
+    print(f"  [POSICIÓN] Buscando posición disponible (puesto objetivo: '{puesto_obj}')...")
+    try:
+        caja = WebDriverWait(driver, TIMEOUT_CORTO).until(
+            EC.element_to_be_clickable((By.ID, selector_caja))
+        )
+        driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", caja)
+        time.sleep(0.15)
+        try:
+            caja.click()
+        except Exception:
+            driver.execute_script("arguments[0].click();", caja)
+
+        # Esperar brevemente a que Select2 muestre las opciones disponibles (sin escribir aún)
+        opciones_validas = []
+        for _ in range(8):
+            time.sleep(0.2)
+            lis = driver.find_elements(
+                By.XPATH,
+                "//ul[contains(@class, 'select2-results__options')]/li[contains(@class, 'select2-results__option') and not(contains(@class, 'loading')) and not(contains(@class, 'select2-results__message'))]",
+            )
+            candidatos = []
+            for li in lis:
+                txt = (li.text or "").strip()
+                txt_up = txt.upper()
+                if not txt or "SIN POSICI" in txt_up:
+                    continue
+                candidatos.append((li, txt_up))
+            if candidatos:
+                opciones_validas = candidatos
+                break
+
+        # Si no aparecieron opciones al abrir, intentar escribir el nombre del puesto en el buscador
+        if not opciones_validas and puesto_obj:
+            try:
+                inp = driver.find_element(
+                    By.XPATH,
+                    "//span[contains(@class, 'select2-container--open')]//input[contains(@class, 'select2-search__field')]",
+                )
+                inp.clear()
+                inp.send_keys(puesto_obj)
+                for _ in range(8):
+                    time.sleep(0.2)
+                    if driver.find_elements(
+                        By.XPATH,
+                        "//li[contains(@class, 'select2-results__message') and (contains(., 'No se encontraron') or contains(., 'No results'))]",
+                    ):
+                        break
+                    lis = driver.find_elements(
+                        By.XPATH,
+                        "//ul[contains(@class, 'select2-results__options')]/li[contains(@class, 'select2-results__option') and not(contains(@class, 'loading')) and not(contains(@class, 'select2-results__message'))]",
+                    )
+                    candidatos = [
+                        (li, (li.text or "").strip().upper())
+                        for li in lis
+                        if (li.text or "").strip() and "SIN POSICI" not in (li.text or "").upper()
+                    ]
+                    if candidatos:
+                        opciones_validas = candidatos
+                        break
+            except Exception:
+                pass
+
+        if not opciones_validas:
+            print("  [POSICIÓN] Solo disponible 'Sin Posición'. Cerrando desplegable...")
+            try:
+                driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
+            except Exception:
+                pass
+            return False
+
+        # Elegir mejor opción: coincidencia con puesto_obj + mayor número POS-XXXX (más reciente)
+        def _score_opcion(item):
+            _, txt_up = item
+            coincide = 1 if (puesto_obj and puesto_obj in txt_up) else 0
+            m = re.search(r"POS-(\d+)", txt_up)
+            num_pos = int(m.group(1)) if m else 0
+            return (coincide, num_pos)
+
+        elegida_el, elegida_txt = max(opciones_validas, key=_score_opcion)
+        try:
+            elegida_el.click()
+        except Exception:
+            driver.execute_script("arguments[0].click();", elegida_el)
+        time.sleep(0.2)
+        print(f"  [POSICIÓN] Seleccionada: '{elegida_txt}'")
+        return True
+    except Exception as e:
+        print(f"  [POSICIÓN] [AVISO]: No se pudo seleccionar posición disponible: {e}")
+        try:
+            driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
+        except Exception:
+            pass
         return False
 
 
@@ -410,9 +534,8 @@ def llenar_formulario_usuario(
         pass
 
     # 3. Posición en la Organización (Posición y Área Organizacional)
-    if puesto_cfg.nombre_puesto:
-        seleccionar_opcion_menu(driver, SELECTORES["caja_posicion"], puesto_cfg.nombre_puesto, "POSICIÓN")
-        time.sleep(0.3)
+    seleccionar_posicion_disponible(driver, SELECTORES["caja_posicion"], puesto_cfg.nombre_puesto)
+    time.sleep(0.3)
 
     area_org = puesto_cfg.area_organizacional or obtener_campo(datos, "Area", "area", "area_organizacion", "area_organizacional")
     if area_org:

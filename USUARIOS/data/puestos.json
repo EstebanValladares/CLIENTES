@@ -1,6 +1,6 @@
 {
   "_comentario": "Catálogo integral de 230 puestos y posiciones sincronizado desde Aryve Cloud",
-  "ultima_actualizacion": "2026-12-02 07:50:14",
+  "ultima_actualizacion": "2026-12-02 15:17:27",
   "total_posiciones": 233,
   "puestos": {
     "ACCOUNT MANAGER": {
@@ -475,7 +475,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0218",
       "nombre": "ACCOUNT MANAGER",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -2813,7 +2813,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0002",
       "nombre": "ADMINISTRADOR ARYVE (ENK)",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -4462,7 +4462,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0313",
       "nombre": "ADMINISTRADOR ARYVE ENK - ARTURO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -6816,7 +6816,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "ADM",
       "nombre": "ADMINISTRADOR EK10",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -7639,7 +7639,7 @@
       "area_organizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
       "clave_posicion_cloud": "POS-0073",
       "nombre": "ADMINISTRADOR VENTAS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTRALORÍA DE VENTAS - COBRANZA",
       "area_clave": "CONTVTAS",
       "niveles_asignados": [
@@ -7913,7 +7913,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0487",
       "nombre": "ADMINISTRATIVO REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -9582,7 +9582,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0838",
       "nombre": "ANALISTA DE DATOS EK",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -9717,7 +9717,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0051",
       "nombre": "ANALISTA DE TITULACION - JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -9860,7 +9860,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0026",
       "nombre": "ANALISTA DE TITULACION CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -10000,7 +10000,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0027",
       "nombre": "ANALISTA DE TITULACION CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -10143,7 +10143,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0054",
       "nombre": "ANALISTA DE TITULACION JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -10334,7 +10334,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0018",
       "nombre": "ANALISTA DE TITULACION MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -10475,7 +10475,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0024",
       "nombre": "ANALISTA DE TITULACION PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -10618,7 +10618,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0448",
       "nombre": "ANALISTA DE TITULACION QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -10760,7 +10760,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0050",
       "nombre": "ANALISTA DE TITULACION REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -10896,7 +10896,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0049",
       "nombre": "ANALISTA DE TITULACION TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -11098,7 +11098,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0063",
       "nombre": "ANALISTA DE TITULACIÓN - PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -11242,7 +11242,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0066",
       "nombre": "ANALISTA DE TITULACIÓN - QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -11384,7 +11384,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0297",
       "nombre": "ANALISTA DE TITULACIÓN MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -11525,7 +11525,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0004",
       "nombre": "ANALISTA DE TITULACIÓN TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -11646,7 +11646,7 @@
       "area_organizacion": "CALL CENTER",
       "clave_posicion_cloud": "POS-0561",
       "nombre": "ASESOR CALL CENTER CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -11768,7 +11768,7 @@
       "clave_posicion_cloud": "POS-1024",
       "padre": "POS-1022",
       "nombre": "ASESOR CALL CENTER JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -11899,7 +11899,7 @@
       "area_organizacion": "CALL CENTER",
       "clave_posicion_cloud": "POS-0008",
       "nombre": "ASESOR CALL CENTER MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -12028,7 +12028,7 @@
       "area_organizacion": "CALL CENTER",
       "clave_posicion_cloud": "POS-0519",
       "nombre": "ASESOR CALL CENTER PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -12150,7 +12150,7 @@
       "area_organizacion": "CALL CENTER",
       "clave_posicion_cloud": "POS-1025",
       "nombre": "ASESOR CALL CENTER QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -12314,7 +12314,7 @@
         "BROKERS"
       ],
       "nombre": "ASESOR CALL CENTER REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "PROSPDIG",
       "grupos_detalle": [
         {
@@ -12427,7 +12427,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0202",
       "nombre": "ASESOR CALL CENTER TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -12616,7 +12616,7 @@
       "usuario_referencia_id": 327,
       "usuario_referencia_nombre": "MARGARITA CHÁVEZ HERNÁNDEZ",
       "actualizado_en": "2026-12-01 11:46:48",
-      "fecha_sincronizacion": "2026-12-02T07:50:07"
+      "fecha_sincronizacion": "2026-12-02T15:17:20"
     },
     "ASESOR DE VENTA": {
       "categoria": "ASESOR DE VENTA TAMPICO",
@@ -12700,7 +12700,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0177",
       "nombre": "ASESOR DE VENTA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -12883,7 +12883,7 @@
         "VENTAS-CABOS"
       ],
       "nombre": "ASESOR DE VENTA CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "VENT",
       "grupos_detalle": [
         {
@@ -13011,7 +13011,7 @@
         "VENTAS-CANCUN"
       ],
       "nombre": "ASESOR DE VENTA CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "VENT",
       "grupos_detalle": [
         {
@@ -13049,7 +13049,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-1029",
       "nombre": "ASESOR DE VENTA INVITADO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -13243,7 +13243,7 @@
       "clave_posicion_cloud": "POS-0143",
       "padre": "POS-0158",
       "nombre": "ASESOR DE VENTA JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -13365,7 +13365,7 @@
       "clave_posicion_cloud": "POS-0152",
       "padre": "POS-0270",
       "nombre": "ASESOR DE VENTA MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -13494,7 +13494,7 @@
       "clave_posicion_cloud": "POS-0133",
       "padre": "POS-0727",
       "nombre": "ASESOR DE VENTA PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -13622,7 +13622,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0488",
       "nombre": "ASESOR DE VENTA PDC EN CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -13759,7 +13759,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0906",
       "nombre": "ASESOR DE VENTA QUERERTARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -13916,7 +13916,7 @@
         "VENTAS-QUERETARO"
       ],
       "nombre": "ASESOR DE VENTA QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "VENT",
       "grupos_detalle": [
         {
@@ -14013,7 +14013,7 @@
       "clave_posicion_cloud": "POS-0312",
       "padre": "ASESOR",
       "nombre": "ASESOR DE VENTA REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -14161,7 +14161,7 @@
       "clave_posicion_cloud": "POS-0101",
       "padre": "POS-0005",
       "nombre": "ASESOR DE VENTA TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -14293,7 +14293,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0919",
       "nombre": "ASESOR DE VENTAS JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -14402,7 +14402,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-1040",
       "nombre": "ASESOR DE VENTAS MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -14528,7 +14528,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0880",
       "nombre": "ASESOR DE VENTAS PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -14642,7 +14642,7 @@
       "clave_posicion_cloud": "POS-1094",
       "padre": "POS-0899",
       "nombre": "ASESOR DE VENTAS REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -16277,7 +16277,7 @@
       "area_organizacion": "CONSTRUCCIÓN",
       "clave_posicion_cloud": "POS-0946",
       "nombre": "AUDITORIA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONSTRUCCIÓN",
       "area_clave": "CONST",
       "niveles_asignados": [
@@ -16519,7 +16519,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0843",
       "nombre": "AUTOMATIZACIONES Y CONEXIONES - MARKETING",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -18266,7 +18266,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0249",
       "nombre": "AUXILIAR ADMINISTRATIVO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -18327,7 +18327,7 @@
       "area_organizacion": "CONTABILIDAD",
       "clave_posicion_cloud": "POS-0922",
       "nombre": "AUXILIAR ADMINISTRATIVO CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTABILIDAD",
       "area_clave": "CONTA",
       "niveles_asignados": [
@@ -18523,7 +18523,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0762",
       "nombre": "AUXILIAR ADMINISTRATIVO JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -18618,7 +18618,7 @@
       "area_organizacion": "CONTABILIDAD",
       "clave_posicion_cloud": "POS-0923",
       "nombre": "AUXILIAR ADMINISTRATIVO MKT",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTABILIDAD",
       "area_clave": "CONTA",
       "niveles_asignados": [
@@ -18727,7 +18727,7 @@
       "area_organizacion": "CONTABILIDAD",
       "clave_posicion_cloud": "POS-0410",
       "nombre": "AUXILIAR ADMINISTRATIVO PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTABILIDAD",
       "area_clave": "CONTA",
       "niveles_asignados": [
@@ -18770,7 +18770,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0081",
       "nombre": "AUXILIAR ADMINISTRATIVO QRO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07"
+      "fecha_sincronizacion": "2026-12-02T15:17:20"
     },
     "AUXILIAR ADMINISTRATIVO QUERETARO": {
       "categoria": "AUXILIAR ADMINISTRATIVO",
@@ -18800,7 +18800,7 @@
       "area_organizacion": "CONTABILIDAD",
       "clave_posicion_cloud": "POS-0924",
       "nombre": "AUXILIAR ADMINISTRATIVO QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTABILIDAD",
       "area_clave": "CONTA",
       "niveles_asignados": [
@@ -18930,7 +18930,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0095",
       "nombre": "AUXILIAR ADMINISTRATIVO TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -19214,7 +19214,7 @@
       "area_organizacion": "CONTABILIDAD",
       "clave_posicion_cloud": "POS-0547",
       "nombre": "AUXILIAR ADMINSITRATIVO CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTABILIDAD",
       "area_clave": "CONTA",
       "niveles_asignados": [
@@ -19577,7 +19577,7 @@
       "area_organizacion": "CONTABILIDAD",
       "clave_posicion_cloud": "POS-0876",
       "nombre": "AUXILIAR DE CONTABILIDAD - AVA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTABILIDAD",
       "area_clave": "CONTA",
       "niveles_asignados": [
@@ -20903,7 +20903,7 @@
       "area_organizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
       "clave_posicion_cloud": "POS-0019",
       "nombre": "AUXILIAR DE CONTRALORIA COMERCIAL",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTRALORÍA DE VENTAS - COBRANZA",
       "area_clave": "CONTVTAS",
       "niveles_asignados": [
@@ -21270,7 +21270,7 @@
       "area_organizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
       "clave_posicion_cloud": "POS-0044",
       "nombre": "AUXILIAR DE CONTRALORIA COMERCIAL CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTRALORÍA DE VENTAS - COBRANZA",
       "area_clave": "CONTVTAS",
       "niveles_asignados": [
@@ -21651,7 +21651,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0061",
       "nombre": "AUXILIAR DE CONTRALORIA COMERCIAL CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -22014,7 +22014,7 @@
       "area_organizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
       "clave_posicion_cloud": "POS-0060",
       "nombre": "AUXILIAR DE CONTRALORIA COMERCIAL JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTRALORÍA DE VENTAS - COBRANZA",
       "area_clave": "CONTVTAS",
       "niveles_asignados": [
@@ -22393,7 +22393,7 @@
       "area_organizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
       "clave_posicion_cloud": "POS-0046",
       "nombre": "AUXILIAR DE CONTRALORIA COMERCIAL MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTRALORÍA DE VENTAS - COBRANZA",
       "area_clave": "CONTVTAS",
       "niveles_asignados": [
@@ -22765,7 +22765,7 @@
       "area_organizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
       "clave_posicion_cloud": "POS-0062",
       "nombre": "AUXILIAR DE CONTRALORIA COMERCIAL PLAYA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTRALORÍA DE VENTAS - COBRANZA",
       "area_clave": "CONTVTAS",
       "niveles_asignados": [
@@ -23135,7 +23135,7 @@
       "area_organizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
       "clave_posicion_cloud": "POS-0064",
       "nombre": "AUXILIAR DE CONTRALORIA COMERCIAL QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTRALORÍA DE VENTAS - COBRANZA",
       "area_clave": "CONTVTAS",
       "niveles_asignados": [
@@ -23508,7 +23508,7 @@
       "area_organizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
       "clave_posicion_cloud": "POS-0068",
       "nombre": "AUXILIAR DE CONTRALORIA COMERCIAL REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTRALORÍA DE VENTAS - COBRANZA",
       "area_clave": "CONTVTAS",
       "niveles_asignados": [
@@ -23950,7 +23950,7 @@
       "area_organizacion": "CONTRALORÍA DE VENTAS - COBRANZA",
       "clave_posicion_cloud": "POS-0057",
       "nombre": "AUXILIAR DE CONTRALORIA COMERCIAL TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTRALORÍA DE VENTAS - COBRANZA",
       "area_clave": "CONTVTAS",
       "niveles_asignados": [
@@ -24137,7 +24137,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0801",
       "nombre": "AUXILIAR DE MERCADOTECNIA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -24737,7 +24737,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0920",
       "nombre": "AUXILIAR DE OBRA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -25038,7 +25038,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0795",
       "nombre": "AUXILIAR DE OBRA CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -25997,7 +25997,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0646",
       "nombre": "AUXILIAR DE OBRA JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -26799,7 +26799,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0647",
       "nombre": "AUXILIAR DE OBRA MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -27110,7 +27110,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0649",
       "nombre": "AUXILIAR DE OBRA PLAYA DEL CARMEN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -28057,7 +28057,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0653",
       "nombre": "AUXILIAR DE OBRA QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -29028,7 +29028,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0656",
       "nombre": "AUXILIAR DE OBRA REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -29831,7 +29831,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0654",
       "nombre": "AUXILIAR DE OBRA REYNOSA BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -30764,7 +30764,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0012",
       "nombre": "AUXILIAR DE OBRA TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -31858,7 +31858,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0658",
       "nombre": "AUXILIAR DE OBRA TAMPICO BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -32129,7 +32129,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0775",
       "nombre": "AUXILIAR DE POSVENTA TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -33248,7 +33248,7 @@
       "area_organizacion": "PROYECTOS",
       "clave_posicion_cloud": "POS-0013",
       "nombre": "AUXILIAR DE PROYECTOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "PROYECTOS",
       "area_clave": "PROY",
       "niveles_asignados": [
@@ -33287,7 +33287,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0829",
       "nombre": "AUXILIAR ENKONTROL CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -34931,7 +34931,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0892",
       "nombre": "AUXILIAR ENKONTROL JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -36267,7 +36267,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0861",
       "nombre": "AUXILIAR ENKONTROL MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -36321,7 +36321,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0835",
       "nombre": "AUXILIAR ENKONTROL PDC - CUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -36367,7 +36367,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0955",
       "nombre": "AUXILIAR ENKONTROL PLAYA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -36420,7 +36420,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0887",
       "nombre": "AUXILIAR ENKONTROL QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -36454,7 +36454,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-0866",
       "nombre": "AUXILIAR ENKONTROL REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -38078,7 +38078,7 @@
       "area_organizacion": "SISTEMAS",
       "clave_posicion_cloud": "POS-1007",
       "nombre": "AUXILIAR ENKONTROL TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "SISTEMAS",
       "area_clave": "SIST",
       "niveles_asignados": [
@@ -38350,7 +38350,7 @@
       "clave_posicion_cloud": "POS-0895",
       "padre": "POS-0895",
       "nombre": "AUXILIAR POSTVENTA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -38462,7 +38462,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0611",
       "nombre": "AUXILIAR POSTVENTA CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -38752,7 +38752,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0596",
       "nombre": "AUXILIAR POSTVENTA CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -38861,7 +38861,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0607",
       "nombre": "AUXILIAR POSTVENTA JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -38960,7 +38960,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0609",
       "nombre": "AUXILIAR POSTVENTA PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -39060,7 +39060,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0608",
       "nombre": "AUXILIAR POSTVENTA REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -39298,7 +39298,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0600",
       "nombre": "AUXILIAR POSTVENTA TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -40369,7 +40369,7 @@
       "area_organizacion": "COSTOS Y PRESPUESTOS",
       "clave_posicion_cloud": "POS-0620",
       "nombre": "AUXILIAR PRESUPUESTO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "COSTOS Y PRESPUESTOS",
       "area_clave": "COST Y PPTO",
       "niveles_asignados": [
@@ -40494,7 +40494,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0456",
       "nombre": "BROKER CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -40656,7 +40656,7 @@
         "VENTAS-CANCUN"
       ],
       "nombre": "BROKER CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "VENT",
       "grupos_detalle": [
         {
@@ -40753,7 +40753,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0453",
       "nombre": "BROKER JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -40883,7 +40883,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0999",
       "nombre": "BROKER LOS CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -41011,7 +41011,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-1032",
       "nombre": "BROKER MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -41173,7 +41173,7 @@
         "VENTAS-PDC"
       ],
       "nombre": "BROKER PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "VENT",
       "grupos_detalle": [
         {
@@ -41217,7 +41217,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0960",
       "nombre": "BROKER QRO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -41377,7 +41377,7 @@
         "VENTAS-QUERETARO"
       ],
       "nombre": "BROKER QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "VENT",
       "grupos_detalle": [
         {
@@ -41506,7 +41506,7 @@
         "BROKERS"
       ],
       "nombre": "BROKER TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "VENT",
       "grupos_detalle": [
         {
@@ -41637,7 +41637,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0883",
       "nombre": "CAPTURISTA ALMACEN ARECAS BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -41713,7 +41713,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0884",
       "nombre": "CAPTURISTA ALMACEN BIENESTAR FLORENCIA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -41879,7 +41879,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0640",
       "nombre": "CAPTURISTA ALMACEN CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -41982,7 +41982,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0889",
       "nombre": "CAPTURISTA ALMACEN CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -42049,7 +42049,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-1030",
       "nombre": "CAPTURISTA ALMACEN QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -42110,7 +42110,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-1031",
       "nombre": "CAPTURISTA ALMACEN TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -42352,7 +42352,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0885",
       "nombre": "CAPTURISTA ALMACEN VISTA LAGUNA BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -42629,7 +42629,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0896",
       "nombre": "CAPTURISTA ALMACÉN BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -42836,7 +42836,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0631",
       "nombre": "CAPTURISTA ALMACÉN JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -43083,7 +43083,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0635",
       "nombre": "CAPTURISTA ALMACÉN MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -43248,7 +43248,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0636",
       "nombre": "CAPTURISTA ALMACÉN PLAYA DEL CARMEN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -43414,7 +43414,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0642",
       "nombre": "CAPTURISTA ALMACÉN QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -43548,7 +43548,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0637",
       "nombre": "CAPTURISTA ALMACÉN REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -43757,7 +43757,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0639",
       "nombre": "CAPTURISTA ALMACÉN TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -44047,7 +44047,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0941",
       "nombre": "CAPTURISTA DE ALMACEN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -44203,7 +44203,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0643",
       "nombre": "CAPTURISTA DE ALMACEN REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -45149,7 +45149,7 @@
         "COMPRADORES-CABOS"
       ],
       "nombre": "COMPRADOR CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "ABAST",
       "grupos_detalle": [
         {
@@ -45701,7 +45701,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0699",
       "nombre": "COMPRADOR FRONTERA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -46495,7 +46495,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0698",
       "nombre": "COMPRADOR JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -47050,7 +47050,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0691",
       "nombre": "COMPRADOR MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -47699,7 +47699,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0697",
       "nombre": "COMPRADOR PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -48609,7 +48609,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0693",
       "nombre": "COMPRADOR QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -49199,7 +49199,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0700",
       "nombre": "COMPRADOR REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -49831,7 +49831,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0689",
       "nombre": "COMPRADOR TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -49909,7 +49909,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0874",
       "nombre": "COMPRAS VELAHOGARES",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -51011,7 +51011,7 @@
       "area_organizacion": "CONTABILIDAD",
       "clave_posicion_cloud": "POS-0847",
       "nombre": "CONTADOR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTABILIDAD",
       "area_clave": "CONTA",
       "niveles_asignados": [
@@ -51414,7 +51414,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0904",
       "nombre": "CONTRALOR DE OBRA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -51671,7 +51671,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0773",
       "nombre": "CONTRALOR DE OBRA CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -52570,7 +52570,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0772",
       "nombre": "CONTRALOR DE OBRA PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -52877,7 +52877,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0771",
       "nombre": "CONTRALOR DE OBRA QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -53163,7 +53163,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0834",
       "nombre": "CONTRALOR DE OBRA REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -54107,7 +54107,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0786",
       "nombre": "CONTRALOR DE OBRA REYNOSA BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -55115,7 +55115,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0710",
       "nombre": "CONTRALOR DE OBRA TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -55506,7 +55506,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0844",
       "nombre": "CONTRALOR DE OBRA TAMPICO - AVA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -55898,7 +55898,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0846",
       "nombre": "CONTRALOR DE OBRA TAMPICO BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -56951,7 +56951,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-1061",
       "nombre": "CONTROL DE MATERIALES",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -57077,7 +57077,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0842",
       "nombre": "COORDINADOR DE MARKETING CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -57215,7 +57215,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0288",
       "nombre": "COORDINADOR DE MARKETING DIGITAL REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -57336,7 +57336,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0476",
       "nombre": "COORDINADOR DE MARKETING MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -57463,7 +57463,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0739",
       "nombre": "COORDINADOR DE MARKETING PDC Y CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -57585,7 +57585,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0475",
       "nombre": "COORDINADOR DE MARKETING QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -57736,7 +57736,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0021",
       "nombre": "COORDINADOR DE POSVENTA PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -57873,7 +57873,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0078",
       "nombre": "COORDINADOR DE POSVENTA QRO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -58036,7 +58036,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0774",
       "nombre": "COORDINADOR DE POSVENTA TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -58143,7 +58143,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0286",
       "nombre": "COORDINADORA DE MARKETING CD JÚAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -58242,7 +58242,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0287",
       "nombre": "COORDINADORA DE MARKETING TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -58551,7 +58551,7 @@
       "area_organizacion": "DIRECCIÓN",
       "clave_posicion_cloud": "POS-0708",
       "nombre": "DIRECCION GENERAL / ACCIONISTAS AV",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "DIRECCIÓN",
       "area_clave": "DIRE",
       "niveles_asignados": [
@@ -58867,7 +58867,7 @@
       "area_organizacion": "DIRECCIÓN",
       "clave_posicion_cloud": "POS-0709",
       "nombre": "DIRECCION GENERAL / ACCIONISTAS EV",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "DIRECCIÓN",
       "area_clave": "DIRE",
       "niveles_asignados": [
@@ -59621,7 +59621,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0577",
       "nombre": "DIRECTOR DE CADENA DE SUMINISTROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -59794,7 +59794,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0470",
       "nombre": "DIRECTOR DE OPERACIONES MARKETING",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -60842,7 +60842,7 @@
       "area_organizacion": "GERENTE DE OBRA",
       "clave_posicion_cloud": "POS-0007",
       "nombre": "DIRECTOR DE PLAZA TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "GERENTE DE OBRA",
       "area_clave": "GEREOBRA",
       "niveles_asignados": [
@@ -61363,7 +61363,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0219",
       "nombre": "DIRECTOR E-BUSINESS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -63035,7 +63035,7 @@
       "area_organizacion": "DIRECCIÓN",
       "clave_posicion_cloud": "POS-0563",
       "nombre": "DIRECTOR GENERAL - ARYVE",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "DIRECCIÓN",
       "area_clave": "DIRE",
       "niveles_asignados": [
@@ -64007,7 +64007,7 @@
       "area_organizacion": "DIRECCIÓN",
       "clave_posicion_cloud": "POS-1053",
       "nombre": "DIRECTOR GENERAL - GH",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "DIRECCIÓN",
       "area_clave": "DIRE",
       "niveles_asignados": [
@@ -64178,7 +64178,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0469",
       "nombre": "DIRECTOR GENERAL DE MARKETING",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -64356,7 +64356,7 @@
       "area_organizacion": "CALL CENTER",
       "clave_posicion_cloud": "POS-0536",
       "nombre": "EJECUTIVA CALL CENTER PDC  Y CUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -64623,7 +64623,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0793",
       "nombre": "ENCARGADO DE OBRA CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -64686,7 +64686,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0857",
       "nombre": "GERENTE ADMINISTRATIVO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -66294,7 +66294,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0578",
       "nombre": "GERENTE DE CONTRALORÍA DE OBRA Y POSVENTA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -66431,7 +66431,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0052",
       "nombre": "GERENTE DE CREDITO JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -66586,7 +66586,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0489",
       "nombre": "GERENTE DE CREDITO PLAYA DEL CARMEN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -66755,7 +66755,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0275",
       "nombre": "GERENTE DE CREDITO QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -66897,7 +66897,7 @@
       "area_organizacion": "GERENTE DE OBRA",
       "clave_posicion_cloud": "POS-0603",
       "nombre": "GERENTE DE OBRA MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "GERENTE DE OBRA",
       "area_clave": "GEREOBRA",
       "niveles_asignados": [
@@ -67115,7 +67115,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0570",
       "nombre": "GERENTE DE OBRA PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -67308,7 +67308,7 @@
       "area_organizacion": "GERENTE DE OBRA",
       "clave_posicion_cloud": "POS-0777",
       "nombre": "GERENTE DE OBRA QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "GERENTE DE OBRA",
       "area_clave": "GEREOBRA",
       "niveles_asignados": [
@@ -67450,7 +67450,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0072",
       "nombre": "GERENTE DE PLAZA CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -67608,7 +67608,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0071",
       "nombre": "GERENTE DE PLAZA JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -67763,7 +67763,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0293",
       "nombre": "GERENTE DE PLAZA QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -67922,7 +67922,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0030",
       "nombre": "GERENTE DE PLAZA REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -68086,7 +68086,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0281",
       "nombre": "GERENTE DE VENTAS CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -68272,7 +68272,7 @@
         "VENTAS-JUAREZ"
       ],
       "nombre": "GERENTE DE VENTAS JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "LIDER",
       "grupos_detalle": [
         {
@@ -68412,7 +68412,7 @@
         "VENTAS-MATAMOROS"
       ],
       "nombre": "GERENTE DE VENTAS MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "VENT",
       "grupos_detalle": [
         {
@@ -68506,7 +68506,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0548",
       "nombre": "GERENTE DE VENTAS PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -68725,7 +68725,7 @@
         "VENTAS-QUERETARO"
       ],
       "nombre": "GERENTE DE VENTAS QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "VENT",
       "grupos_detalle": [
         {
@@ -68843,7 +68843,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0113",
       "nombre": "GERENTE DE VENTAS REYNOSA BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -68984,7 +68984,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0114",
       "nombre": "GERENTE DE VENTAS REYNOSA TRADICIONAL",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -69243,7 +69243,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0294",
       "nombre": "GERENTE DE VENTAS TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -69978,7 +69978,7 @@
       "area_organizacion": "CONTABILIDAD",
       "clave_posicion_cloud": "POS-0077",
       "nombre": "GERENTE FINANCIERO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTABILIDAD",
       "area_clave": "CONTA",
       "niveles_asignados": [
@@ -70082,7 +70082,7 @@
       "area_organizacion": "CALL CENTER",
       "clave_posicion_cloud": "POS-1066",
       "nombre": "HESTLY NALLELY HERNANDEZ AGUILAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -71017,7 +71017,7 @@
       "area_organizacion": "ADMINISTRACIÓN DE PROYECTOS",
       "clave_posicion_cloud": "IMP-999",
       "nombre": "IMPLEMENTACIÓN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ADMINISTRACIÓN DE PROYECTOS",
       "area_clave": "ADMO",
       "niveles_asignados": [
@@ -71125,7 +71125,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0291",
       "nombre": "INTEGRADOR DE VENTAS CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -71257,7 +71257,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0047",
       "nombre": "INTEGRADOR DE VENTAS QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -71386,7 +71386,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-0409",
       "nombre": "INTEGRADOR VENTAS PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "VENTAS",
       "area_clave": "VENT",
       "niveles_asignados": [
@@ -72515,7 +72515,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0576",
       "nombre": "JEFE DE ALMACÉN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -73749,7 +73749,7 @@
       "area_organizacion": "ABASTECIMIENTOS",
       "clave_posicion_cloud": "POS-0579",
       "nombre": "JEFE DE COMPRAS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ABASTECIMIENTOS",
       "area_clave": "ABAST",
       "niveles_asignados": [
@@ -74902,7 +74902,7 @@
       "area_organizacion": "CONTABILIDAD",
       "clave_posicion_cloud": "POS-0574",
       "nombre": "JEFE DE CONTABILIDAD",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTABILIDAD",
       "area_clave": "CONTA",
       "niveles_asignados": [
@@ -76201,7 +76201,7 @@
       "area_organizacion": "CONTROL DE OBRA",
       "clave_posicion_cloud": "POS-0043",
       "nombre": "JEFE DE CONTRALORIA DE OBRA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CONTROL DE OBRA",
       "area_clave": "CONT DE OBRA",
       "niveles_asignados": [
@@ -76567,7 +76567,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0025",
       "nombre": "JEFE DE POSTVENTA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -78005,7 +78005,7 @@
       "area_organizacion": "COSTOS Y PRESPUESTOS",
       "clave_posicion_cloud": "POS-0573",
       "nombre": "JEFE DE PRESUPUESTOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "COSTOS Y PRESPUESTOS",
       "area_clave": "COST Y PPTO",
       "niveles_asignados": [
@@ -78506,7 +78506,7 @@
       "area_organizacion": "PROYECTOS",
       "clave_posicion_cloud": "POS-0031",
       "nombre": "JEFE DE PROYECTOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "PROYECTOS",
       "area_clave": "PROY",
       "niveles_asignados": [
@@ -78614,7 +78614,7 @@
       "area_organizacion": "CALL CENTER",
       "clave_posicion_cloud": "POS-1022",
       "nombre": "LIDER CALL CENTER JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -78755,7 +78755,7 @@
       "area_organizacion": "CALL CENTER",
       "clave_posicion_cloud": "POS-0009",
       "nombre": "LIDER CALL CENTER MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -78898,7 +78898,7 @@
       "area_organizacion": "CALL CENTER",
       "clave_posicion_cloud": "POS-1023",
       "nombre": "LIDER CALL CENTER QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -79039,7 +79039,7 @@
       "clave_posicion_cloud": "POS-0359",
       "padre": "LIDER DE VENTAS",
       "nombre": "LIDER CALL CENTER REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -79184,7 +79184,7 @@
       "clave_posicion_cloud": "POS-1099",
       "padre": "POS-1099",
       "nombre": "LIDER CALL CENTER TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "CALL CENTER",
       "area_clave": "PROSPDIG",
       "niveles_asignados": [
@@ -79383,7 +79383,7 @@
       "usuario_referencia_id": 296,
       "usuario_referencia_nombre": "DULCE SALDAÑA MENDOZA",
       "actualizado_en": "2026-12-01 11:46:48",
-      "fecha_sincronizacion": "2026-12-02T07:50:07"
+      "fecha_sincronizacion": "2026-12-02T15:17:20"
     },
     "LIDER DE VENTA REYNOSA": {
       "categoria": "LIDER DE VENTAS REYNOSA",
@@ -79462,7 +79462,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0014",
       "nombre": "LIDER DE VENTA REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -79592,7 +79592,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0262",
       "nombre": "LIDER DE VENTAS CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -79730,7 +79730,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0097",
       "nombre": "LIDER DE VENTAS CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -79871,7 +79871,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0265",
       "nombre": "LIDER DE VENTAS JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -80011,7 +80011,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0100",
       "nombre": "LIDER DE VENTAS MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -80144,7 +80144,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0099",
       "nombre": "LIDER DE VENTAS PDC",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -80281,7 +80281,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0491",
       "nombre": "LIDER DE VENTAS PDC EN CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -80429,7 +80429,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-0111",
       "nombre": "LIDER DE VENTAS QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -80598,7 +80598,7 @@
         "BROKERS"
       ],
       "nombre": "LIDER DE VENTAS REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "LIDER",
       "grupos_detalle": [
         {
@@ -80699,7 +80699,7 @@
       "area_organizacion": "LIDER DE VENTAS",
       "clave_posicion_cloud": "POS-1034",
       "nombre": "LIDER DE VENTAS REYNOSA TRADICIONAL",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "LIDER DE VENTAS",
       "area_clave": "LIDER",
       "niveles_asignados": [
@@ -80885,7 +80885,7 @@
         "BROKERS"
       ],
       "nombre": "LIDER DE VENTAS TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "LIDER",
       "grupos_detalle": [
         {
@@ -81478,7 +81478,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0074",
       "nombre": "OPERACIONES VULNERABLES",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
@@ -82864,7 +82864,7 @@
       "area_organizacion": "Administrador Ek 10 Construcción",
       "clave_posicion_cloud": "ADMIN_CONS_Ek10",
       "nombre": "POSICIÓN DE ADMINISTRADOR EN EK 10 CONSTRUCCIÓN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "Administrador Ek 10 Construcción",
       "area_clave": "Admin_EK_10",
       "niveles_asignados": [
@@ -82940,7 +82940,7 @@
       "area_organizacion": "VENTAS",
       "clave_posicion_cloud": "POS-1016",
       "nombre": "REGISTROS VELAS RESORTS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07"
+      "fecha_sincronizacion": "2026-12-02T15:17:20"
     },
     "RESIDENTE DE ENTREGAS - REPARACIONES": {
       "categoria": "RESIDENTE DE ENTREGAS - REPARACIONES",
@@ -82952,7 +82952,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0088",
       "nombre": "RESIDENTE DE ENTREGAS - REPARACIONES",
-      "fecha_sincronizacion": "2026-12-02T07:50:07"
+      "fecha_sincronizacion": "2026-12-02T15:17:20"
     },
     "RESIDENTE DE ENTREGAS - REPARACIONES TAMPICO": {
       "categoria": "RESIDENTE DE ENTREGAS - REPARACIONES",
@@ -82977,7 +82977,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0084",
       "nombre": "RESIDENTE DE ENTREGAS - REPARACIONES TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [
@@ -83044,7 +83044,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0798",
       "nombre": "RESIDENTE DE OBRA  CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -83325,7 +83325,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0791",
       "nombre": "RESIDENTE DE OBRA CABOS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -84225,7 +84225,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0778",
       "nombre": "RESIDENTE DE OBRA CANCUN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -85116,7 +85116,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0667",
       "nombre": "RESIDENTE DE OBRA JUAREZ",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -85262,7 +85262,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0602",
       "nombre": "RESIDENTE DE OBRA MATAMOROS",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -85538,7 +85538,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0673",
       "nombre": "RESIDENTE DE OBRA PLAYA DEL CARMEN",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -86506,7 +86506,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0668",
       "nombre": "RESIDENTE DE OBRA QUERETARO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -86601,7 +86601,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-1065",
       "nombre": "RESIDENTE DE OBRA QUERETARO BALLESTA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -86741,7 +86741,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0670",
       "nombre": "RESIDENTE DE OBRA REYNOSA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -87696,7 +87696,7 @@
       "area_organizacion": "RESIDENTE DE OBRA",
       "clave_posicion_cloud": "POS-0657",
       "nombre": "RESIDENTE DE OBRA REYNOSA BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "RESIDENTE DE OBRA",
       "area_clave": "RESID",
       "niveles_asignados": [
@@ -88646,7 +88646,7 @@
       "usuario_referencia_id": 669,
       "usuario_referencia_nombre": "JOSE LUIS TRIGAL ORTEGA",
       "actualizado_en": "2026-12-01 11:46:48",
-      "fecha_sincronizacion": "2026-12-02T07:50:07"
+      "fecha_sincronizacion": "2026-12-02T15:17:20"
     },
     "RESIDENTE DE OBRA TAMPICO BIENESTAR": {
       "total_clasificadores": 930,
@@ -89628,7 +89628,7 @@
         "RESIDENTE DE OBRA-TAMPICO"
       ],
       "nombre": "RESIDENTE DE OBRA TAMPICO BIENESTAR",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_clave": "RESID",
       "grupos_detalle": [
         {
@@ -89672,7 +89672,7 @@
       "area_organizacion": "POST - VENTAS",
       "clave_posicion_cloud": "POS-0042",
       "nombre": "RESIDENTE / SUPERVISOR DE OBRA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "POST - VENTAS",
       "area_clave": "POST - VTS",
       "niveles_asignados": [],
@@ -89822,7 +89822,7 @@
       "area_organizacion": "MARKETING",
       "clave_posicion_cloud": "POS-0296",
       "nombre": "SEARCH SPECIALIST",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "MARKETING",
       "area_clave": "MARK",
       "niveles_asignados": [
@@ -91287,7 +91287,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0632",
       "nombre": "SUPERVISOR ADMINISTRATIVO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -91682,7 +91682,7 @@
       "area_organizacion": "OBRA",
       "clave_posicion_cloud": "POS-0877",
       "nombre": "SUPERVISOR DE OBRA - AVA",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "OBRA",
       "area_clave": "OBRA",
       "niveles_asignados": [
@@ -92543,7 +92543,7 @@
       "area_organizacion": "ALMACEN",
       "clave_posicion_cloud": "POS-0633",
       "nombre": "SUPERVISOR OPERATIVO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "ALMACEN",
       "area_clave": "ALMA",
       "niveles_asignados": [
@@ -93143,7 +93143,7 @@
       "area_organizacion": "TITULACIÓN",
       "clave_posicion_cloud": "POS-0594",
       "nombre": "TITULACIÓN TAMPICO",
-      "fecha_sincronizacion": "2026-12-02T07:50:07",
+      "fecha_sincronizacion": "2026-12-02T15:17:20",
       "area_organizacional": "TITULACIÓN",
       "area_clave": "TITU",
       "niveles_asignados": [
